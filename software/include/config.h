@@ -1,7 +1,16 @@
 #ifndef __CONFIG__
 #define __CONFIG__
 
-#define BUZZER_BIT 3 // PA3 (TM2PWM)
+#define BUZZER_BIT 3 // PA3: piezo terminal 1
+
+// Bridge drive: the second piezo terminal on PA0 is driven in antiphase, so the piezo sees
+// +VDD / -VDD instead of 0 / +VDD: twice the voltage swing, about +6 dB. Needs the 11-bit
+// PWM generators (PFS154). On chips without them PA3 drives the piezo alone and its second
+// terminal goes to GND.
+#if defined(PWMG0C) && defined(PWMG2C)
+#define BUZZER_BRIDGE 1
+#define BUZZER2_BIT 0 // PA0: piezo terminal 2
+#endif
 
 // Melody select, read once at boot with internal pull-ups.
 // Pin tied to GND = 1, open = 0; all open selects melody 0.

@@ -21,6 +21,41 @@ void delay_ms(uint8_t time) {
   }
 }
 
+#if BUZZER_BRIDGE
+// Two identical PWM generators from IHRC: PWMG2 drives PA3, PWMG0 drives PA0 inverted.
+// The note table holds Timer2 bounds B (period 128 * (B + 1) IHRC clocks). A PWMG period
+// is 64 * (CB + 1) clocks, so CB = 2B + 1 gives the same frequency, and the duty value
+// DB = B with DB0 = 1 gives exactly 50 %. Stopped generators leave both pins low.
+void tone(uint8_t pitch) {
+  PWMG2C = 0;
+  PWMG0C = 0;
+
+  if (pitch != R) {
+    uint8_t b = note_tm2b[pitch];
+    uint16_t cb = 2 * b + 1;
+    uint8_t cubh = cb >> 2;                           // bound bits [10:3]
+    uint8_t cubl = (uint8_t)(cb << 6);                // bound bits [2:1] in [7:6]
+    uint8_t dth = b >> 2;                             // duty bits [10:3]
+    uint8_t dtl = (uint8_t)((b << 6) | (1 << 5));     // duty bits [2:1] and DB0 = 1
+
+    PWMG2S = PWMG2S_PRESCALE_DIV64;
+    PWMG0S = PWMG0S_PRESCALE_DIV64;
+    PWMG2CUBH = cubh;
+    PWMG2CUBL = cubl;
+    PWMG0CUBH = cubh;
+    PWMG0CUBL = cubl;
+    PWMG2DTL = dtl;                                   // low byte must be written first
+    PWMG2DTH = dth;
+    PWMG0DTL = dtl;
+    PWMG0DTH = dth;
+
+    // Start both with cleared counters, one instruction apart (< 1 counter step)
+    PWMG2C = (uint8_t)(PWMG2C_ENABLE | PWMG2C_RESET_COUNTER | PWMG2C_OUT_PA3 | PWMG2C_CLK_IHRC);
+    PWMG0C = (uint8_t)(PWMG0C_ENABLE | PWMG0C_RESET_COUNTER | PWMG0C_INVERT_OUT | PWMG0C_OUT_PA0 |
+                       PWMG0C_CLK_IHRC);
+  }
+}
+#else
 void tone(uint8_t pitch) {
   if (pitch == R) {
     // TM2B = 0 would still toggle the output at ~62 kHz, so stop the timer
@@ -32,6 +67,7 @@ void tone(uint8_t pitch) {
     TM2C = (uint8_t)(TM2C_MODE_PERIOD | TM2C_OUT_PA3 | TM2C_CLK_IHRC);
   }
 }
+#endif
 
 void playMelody(uint8_t number) {
   uint8_t i = 0;
@@ -106,7 +142,11 @@ void main() {
   // All pins: digital input off (floating pins neither leak nor wake the chip),
   // no pull-ups; the buzzer pin is an output driven low, also while asleep
   PA = 0;
+#if BUZZER_BRIDGE
+  PAC = (1 << BUZZER_BIT) | (1 << BUZZER2_BIT);
+#else
   PAC = (1 << BUZZER_BIT);
+#endif
 #ifdef PBDIER
   PBDIER = 0;
 #endif

@@ -24,7 +24,8 @@ PFS parts can be reprogrammed. PMS parts are one-time programmable.
 
 | Pin | Function |
 |---|---|
-| PA3 | Buzzer output (Timer2 square wave) |
+| PA3 | Piezo terminal 1 |
+| PA0 | Piezo terminal 2, driven in antiphase (PFS154 only) |
 | PA5 | Melody select bit 0 |
 | PA6 | Melody select bit 1 |
 | PA7 | Melody select bit 2 |
@@ -32,8 +33,13 @@ PFS parts can be reprogrammed. PMS parts are one-time programmable.
 All other pins are left as inputs with digital input disabled, so they draw no
 current even if they are floating.
 
-The buzzer pin is driven low while silent. A piezo buzzer can be connected
-directly between PA3 and GND. A magnetic buzzer needs a transistor driver.
+The piezo sits between PA3 and PA0 (through a series resistor) and is driven as a
+bridge: while one pin is high the other is low, so the piezo sees +VDD and −VDD,
+twice the voltage swing of a single pin, about 6 dB louder. Both pins are low
+while silent, so the piezo has no voltage across it between notes and during sleep.
+
+Chips without the 11-bit PWM generators (PMS150C/G, PFS122) drive PA3 only; there the
+piezo goes between PA3 and GND. A magnetic buzzer needs a transistor driver.
 
 ## Melody selection
 
@@ -86,7 +92,7 @@ These settings are in [software/include/config.h](software/include/config.h):
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `BUZZER_BIT` | 3 | Buzzer pin (PA3 is Timer2's output pin) |
+| `BUZZER_BIT`, `BUZZER2_BIT` | 3, 0 | Piezo pins. `BUZZER_BRIDGE` (set automatically on PFS154) enables the second, antiphase pin |
 | `SEL0_BIT`, `SEL1_BIT`, `SEL2_BIT` | 5, 6, 7 | Melody select pins on port A |
 | `PAUSE_SECONDS` | 10 | Pause between melodies |
 | `NOTE_GAP_MS` | 25 | Silence at the end of each note, so that repeated notes are heard separately |
@@ -117,7 +123,7 @@ even on the 1K-word chips.
 ## How it works
 
 1. **Startup.** The low-voltage reset is set to 1.8 V, the system clock is set to 1 MHz from the calibrated IHRC, and the select pins are read.
-2. **Play.** Timer2 is clocked from IHRC 16 MHz and generates a square wave on PA3 at `125000 / (TM2B + 1)` Hz. Note timing uses busy-wait delays.
+2. **Play.** Two identical 11-bit PWM generators clocked from IHRC 16 MHz produce the note at `125000 / (B + 1)` Hz with 50 % duty: PWMG2 on PA3 and PWMG0 on PA0 with its output inverted. Both counters are cleared together, so the outputs stay in exact antiphase. On chips without them, Timer2 generates the square wave on PA3. Note timing uses busy-wait delays.
 3. **Pause.** The system clock is switched to ILRC and IHRC is turned off. The CPU then enters `stopexe` sleep. Timer16, clocked from ILRC/64, wakes it about every 1.2 s until the pause is over.
 4. **Battery empty.** Below 1.8 V the chip resets cleanly. If the voltage recovers, it starts again from step 1.
 
