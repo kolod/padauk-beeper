@@ -33,8 +33,8 @@ format (`.dch`, `.dip`, `.eli`).
 |---|---|---|---|
 | U1 | Padauk PFS154-S08 | SOIC-8 3.9 × 4.9 mm | Firmware in [../software](../software) |
 | BT1 | Keystone 3034 | SMD, bottom side | CR2032 holder. The negative contact is a Ø17.8 mm pad on the PCB under the cell |
-| BZ1 | Murata PKLCS1212E4001-R1 | 12 × 12 mm SMD | Piezo sounder, 4 kHz resonance |
-| R1 | 330 Ω | 0603 | Limits current pulses into the piezo's capacitance and keeps it from loading PA3 during programming |
+| BZ1 | Murata PKLCS1212E4001-R1 | 12 × 12 mm SMD | Piezo sounder, 4 kHz resonance. Driven as a bridge between PA3 and PA0 |
+| R1 | 680 Ω | 0805 | Limits the current pulses into the piezo's capacitance (bridge drive switches 2·VDD: about 7 mA peak) and keeps the piezo from loading PA3 during programming |
 | C1 | 100 nF | 0603 | Decoupling next to U1 |
 | C2 | 10 µF | 0805 | Buffer for the coin cell |
 | JP1–JP3 | Solder jumper | 1.0 × 1.5 mm pads, 0.3 mm gap | Melody select. No paste, so they stay open after reflow |
@@ -46,10 +46,10 @@ format (`.dch`, `.dip`, `.eli`).
 | 2 | PA7 | JP3 (select bit 2) |
 | 3 | PA6 | JP2 (select bit 1), J1.5 |
 | 4 | PA5 | JP1 (select bit 0), J1.4 |
-| 5 | PA3 | R1 → BZ1, J1.2 |
+| 5 | PA3 | R1 → BZ1.1, J1.2 |
 | 6 | PA4 | J1.3 (programming only) |
-| 7 | PA0 | not connected |
-| 8 | GND | BT1 −, C1, C2, BZ1, JP1–JP3, J1.6 |
+| 7 | PA0 | BZ1.2 (antiphase piezo drive) |
+| 8 | GND | BT1 −, C1, C2, JP1–JP3, J1.6 |
 
 Bridging a jumper ties its pin to GND and selects bit = 1 (see the melody table in the
 [main README](../README.md)).
