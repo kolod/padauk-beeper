@@ -64,63 +64,121 @@ const uint8_t note_tm2b[32] = {
 
 const uint8_t duration_16ths[8] = { 1, 2, 3, 4, 6, 8, 12, 16 };
 
-// One note = 1 byte: pitch << 3 | duration (never 0)
+// One note = 1 byte: pitch << 3 | duration. The byte 0 ends a melody, so N(R, D16)
+// (a one 16th rest) is not allowed; the note gap already separates repeated notes.
 #define N(pitch, dur) (uint8_t)(((pitch) << 3) | (dur))
 
 // Each melody: length of a 16th note in ms (> NOTE_GAP_MS), notes..., 0
 const uint8_t melodies[] = {
-  // 0: Ode to Joy (Beethoven)
+  // 0: Ode to Joy (Beethoven), full theme
   100,
   N(E6, D4), N(E6, D4), N(F6, D4), N(G6, D4), N(G6, D4), N(F6, D4), N(E6, D4), N(D6, D4),
   N(C6, D4), N(C6, D4), N(D6, D4), N(E6, D4), N(E6, D4D), N(D6, D8), N(D6, D2),
+  N(E6, D4), N(E6, D4), N(F6, D4), N(G6, D4), N(G6, D4), N(F6, D4), N(E6, D4), N(D6, D4),
+  N(C6, D4), N(C6, D4), N(D6, D4), N(E6, D4), N(D6, D4D), N(C6, D8), N(C6, D2),
+  N(D6, D4), N(D6, D4), N(E6, D4), N(C6, D4), N(D6, D4), N(E6, D8), N(F6, D8), N(E6, D4), N(C6, D4),
+  N(D6, D4), N(E6, D8), N(F6, D8), N(E6, D4), N(D6, D4), N(C6, D4), N(D6, D4), N(G5, D2),
+  N(E6, D4), N(E6, D4), N(F6, D4), N(G6, D4), N(G6, D4), N(F6, D4), N(E6, D4), N(D6, D4),
+  N(C6, D4), N(C6, D4), N(D6, D4), N(E6, D4), N(D6, D4D), N(C6, D8), N(C6, D2D),
   0,
 
-  // 1: Jingle Bells (chorus)
+  // 1: Jingle Bells (chorus, twice)
   75,
   N(E6, D4), N(E6, D4), N(E6, D2), N(E6, D4), N(E6, D4), N(E6, D2),
   N(E6, D4), N(G6, D4), N(C6, D4D), N(D6, D8), N(E6, D1),
+  N(F6, D4), N(F6, D4), N(F6, D4D), N(F6, D8), N(F6, D4), N(E6, D4), N(E6, D4), N(E6, D8), N(E6, D8),
+  N(G6, D4), N(G6, D4), N(F6, D4), N(D6, D4), N(C6, D1),
+  N(E6, D4), N(E6, D4), N(E6, D2), N(E6, D4), N(E6, D4), N(E6, D2),
+  N(E6, D4), N(G6, D4), N(C6, D4D), N(D6, D8), N(E6, D1),
+  N(F6, D4), N(F6, D4), N(F6, D4D), N(F6, D8), N(F6, D4), N(E6, D4), N(E6, D4), N(E6, D8), N(E6, D8),
+  N(G6, D4), N(G6, D4), N(F6, D4), N(D6, D4), N(C6, D1),
   0,
 
-  // 2: Happy Birthday
+  // 2: Happy Birthday, sung twice
   110,
   N(G5, D8D), N(G5, D16), N(A5, D4), N(G5, D4), N(C6, D4), N(B5, D2),
   N(G5, D8D), N(G5, D16), N(A5, D4), N(G5, D4), N(D6, D4), N(C6, D2),
+  N(G5, D8D), N(G5, D16), N(G6, D4), N(E6, D4), N(C6, D4), N(B5, D4), N(A5, D2),
+  N(F6, D8D), N(F6, D16), N(E6, D4), N(C6, D4), N(D6, D4), N(C6, D2),
+  N(G5, D8D), N(G5, D16), N(A5, D4), N(G5, D4), N(C6, D4), N(B5, D2),
+  N(G5, D8D), N(G5, D16), N(A5, D4), N(G5, D4), N(D6, D4), N(C6, D2),
+  N(G5, D8D), N(G5, D16), N(G6, D4), N(E6, D4), N(C6, D4), N(B5, D4), N(A5, D2),
+  N(F6, D8D), N(F6, D16), N(E6, D4), N(C6, D4), N(D6, D4), N(C6, D2D),
   0,
 
-  // 3: Fur Elise (Beethoven)
+  // 3: Fur Elise (Beethoven), main theme
   110,
-  N(E6, D16), N(Ds6, D16), N(E6, D16), N(Ds6, D16), N(E6, D16), N(B5, D16), N(D6, D16), N(C6, D16),
-  N(A5, D8), N(R, D16), N(C5, D16), N(E5, D16), N(A5, D16),
-  N(B5, D8), N(R, D16), N(E5, D16), N(Gs5, D16), N(B5, D16),
-  N(C6, D4),
+  N(E6, D16), N(Ds6, D16),
+  N(E6, D16), N(Ds6, D16), N(E6, D16), N(B5, D16), N(D6, D16), N(C6, D16),
+  N(A5, D8D), N(C5, D16), N(E5, D16), N(A5, D16),
+  N(B5, D8D), N(E5, D16), N(Gs5, D16), N(B5, D16),
+  N(C6, D8D), N(E5, D16), N(E6, D16), N(Ds6, D16),
+  N(E6, D16), N(Ds6, D16), N(E6, D16), N(B5, D16), N(D6, D16), N(C6, D16),
+  N(A5, D8D), N(C5, D16), N(E5, D16), N(A5, D16),
+  N(B5, D8D), N(E5, D16), N(C6, D16), N(B5, D16),
+  N(A5, D4D),
+  N(E6, D16), N(Ds6, D16),
+  N(E6, D16), N(Ds6, D16), N(E6, D16), N(B5, D16), N(D6, D16), N(C6, D16),
+  N(A5, D8D), N(C5, D16), N(E5, D16), N(A5, D16),
+  N(B5, D8D), N(E5, D16), N(Gs5, D16), N(B5, D16),
+  N(C6, D8D), N(E5, D16), N(E6, D16), N(Ds6, D16),
+  N(E6, D16), N(Ds6, D16), N(E6, D16), N(B5, D16), N(D6, D16), N(C6, D16),
+  N(A5, D8D), N(C5, D16), N(E5, D16), N(A5, D16),
+  N(B5, D8D), N(E5, D16), N(C6, D16), N(B5, D16),
+  N(A5, D2D),
   0,
 
-  // 4: Korobeiniki (Tetris theme)
+  // 4: Korobeiniki (Tetris theme), A B A
   90,
+  N(E6, D4), N(B5, D8), N(C6, D8), N(D6, D4), N(C6, D8), N(B5, D8),
+  N(A5, D4), N(A5, D8), N(C6, D8), N(E6, D4), N(D6, D8), N(C6, D8),
+  N(B5, D4D), N(C6, D8), N(D6, D4), N(E6, D4),
+  N(C6, D4), N(A5, D4), N(A5, D2),
+  N(D6, D4D), N(F6, D8), N(A6, D4), N(G6, D8), N(F6, D8),
+  N(E6, D4D), N(C6, D8), N(E6, D4), N(D6, D8), N(C6, D8),
+  N(B5, D4), N(B5, D8), N(C6, D8), N(D6, D4), N(E6, D4),
+  N(C6, D4), N(A5, D4), N(A5, D2),
   N(E6, D4), N(B5, D8), N(C6, D8), N(D6, D4), N(C6, D8), N(B5, D8),
   N(A5, D4), N(A5, D8), N(C6, D8), N(E6, D4), N(D6, D8), N(C6, D8),
   N(B5, D4D), N(C6, D8), N(D6, D4), N(E6, D4),
   N(C6, D4), N(A5, D4), N(A5, D2),
   0,
 
-  // 5: Twinkle, Twinkle, Little Star
+  // 5: Twinkle, Twinkle, Little Star, full
   100,
   N(C6, D4), N(C6, D4), N(G6, D4), N(G6, D4), N(A6, D4), N(A6, D4), N(G6, D2),
   N(F6, D4), N(F6, D4), N(E6, D4), N(E6, D4), N(D6, D4), N(D6, D4), N(C6, D2),
+  N(G6, D4), N(G6, D4), N(F6, D4), N(F6, D4), N(E6, D4), N(E6, D4), N(D6, D2),
+  N(G6, D4), N(G6, D4), N(F6, D4), N(F6, D4), N(E6, D4), N(E6, D4), N(D6, D2),
+  N(C6, D4), N(C6, D4), N(G6, D4), N(G6, D4), N(A6, D4), N(A6, D4), N(G6, D2),
+  N(F6, D4), N(F6, D4), N(E6, D4), N(E6, D4), N(D6, D4), N(D6, D4), N(C6, D1),
   0,
 
-  // 6: Symphony No. 5 opening (Beethoven)
+  // 6: Symphony No. 5 (Beethoven), opening motif and its sequences
   70,
+  N(G5, D8), N(G5, D8), N(G5, D8), N(Ds5, D1), N(R, D4),
+  N(F5, D8), N(F5, D8), N(F5, D8), N(D5, D1), N(R, D2),
+  N(G5, D8), N(G5, D8), N(G5, D8), N(Ds5, D1), N(R, D4),
+  N(As5, D8), N(As5, D8), N(As5, D8), N(G5, D1), N(R, D4),
+  N(C6, D8), N(C6, D8), N(C6, D8), N(A5, D1), N(R, D4),
   N(G5, D8), N(G5, D8), N(G5, D8), N(Ds5, D1), N(R, D4),
   N(F5, D8), N(F5, D8), N(F5, D8), N(D5, D1),
   0,
 
-  // 7: Gran Vals (Tarrega), the classic phone ringtone
+  // 7: Gran Vals (Tarrega), the classic phone ringtone, three times
   80,
   N(E6, D8), N(D6, D8), N(Fs5, D4), N(Gs5, D4),
   N(Cs6, D8), N(B5, D8), N(D5, D4), N(E5, D4),
   N(B5, D8), N(A5, D8), N(Cs5, D4), N(E5, D4),
-  N(A5, D2),
+  N(A5, D2), N(R, D2),
+  N(E6, D8), N(D6, D8), N(Fs5, D4), N(Gs5, D4),
+  N(Cs6, D8), N(B5, D8), N(D5, D4), N(E5, D4),
+  N(B5, D8), N(A5, D8), N(Cs5, D4), N(E5, D4),
+  N(A5, D2), N(R, D2),
+  N(E6, D8), N(D6, D8), N(Fs5, D4), N(Gs5, D4),
+  N(Cs6, D8), N(B5, D8), N(D5, D4), N(E5, D4),
+  N(B5, D8), N(A5, D8), N(Cs5, D4), N(E5, D4),
+  N(A5, D1),
   0,
 };
 

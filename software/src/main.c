@@ -70,7 +70,7 @@ void tone(uint8_t pitch) {
 #endif
 
 void playMelody(uint8_t number) {
-  uint8_t i = 0;
+  uint16_t i = 0;  // the melody table is longer than 255 bytes
 
   // Skip to the selected melody: each one ends with 0
   while (number) {
