@@ -15,7 +15,7 @@
 <MaskPaste TopMask="Open" BotMask="Open" TopPaste="No Solder" BotPaste="No Solder" />
 </PadStyle>
 <PadStyle Name="PadT3" Type="Surface">
-<MainStack Shape="Rectangle" Width="1.2" Height="4" Corner="0" />
+<MainStack Shape="Rectangle" Width="1.2" Height="3.99999" Corner="0" />
 </PadStyle>
 <PadStyle Name="PadT4" Type="Surface">
 <MainStack Shape="Rectangle" Width="1.11" Height="1.47" Corner="22.5225" />
@@ -26,18 +26,24 @@
 <PadStyle Name="PadT5" Type="Through" HoleType="Round" Hole="0.16667">
 <MainStack Shape="Ellipse" Width="-0.33333" Height="-0.33333" XOff="0" YOff="0" />
 </PadStyle>
-<PadStyle Name="PadT6" Type="Through" HoleType="Round" Hole="1">
-<MainStack Shape="Rectangle" Width="1.7" Height="1.7" XOff="0" YOff="0" Corner="0" />
+<PadStyle Name="PadT6" Type="Through" HoleType="Round" Hole="1.2">
+<MainStack Shape="Obround" Width="1.8" Height="1.8" XOff="0" YOff="0" />
+<Terminals>
+<Terminal Shape="Rectangle" X="0" Y="0" Angle="0" Width="0.64" Height="0.64" Corner="0" />
+</Terminals>
 </PadStyle>
-<PadStyle Name="PadT7" Type="Through" HoleType="Round" Hole="1">
-<MainStack Shape="Ellipse" Width="1.7" Height="1.7" XOff="0" YOff="0" />
+<PadStyle Name="PadT7" Type="Through" HoleType="Round" Hole="1.2">
+<MainStack Shape="Rectangle" Width="1.8" Height="1.8" XOff="0" YOff="0" Corner="0" />
+<Terminals>
+<Terminal Shape="Rectangle" X="0" Y="0" Angle="0" Width="0.64" Height="0.64" Corner="0" />
+</Terminals>
 </PadStyle>
-<PadStyle Name="PadT8" Type="Through" HoleType="Round" Hole="0">
-<MainStack Shape="D-shape" Width="1.5" Height="1" XOff="0" YOff="0" />
+<PadStyle Name="PadT8" Type="Surface">
+<MainStack Shape="D-shape" Width="1.5" Height="1" />
 <MaskPaste CustomSwell="0" CustomShrink="0" />
 </PadStyle>
-<PadStyle Name="PadT9" Type="Through" HoleType="Round" Hole="0">
-<MainStack Shape="D-shape" Width="1.5" Height="1" XOff="0" YOff="0" />
+<PadStyle Name="PadT9" Type="Surface">
+<MainStack Shape="D-shape" Width="1.5" Height="1" />
 <MaskPaste TopMask="Open" BotMask="Open" TopPaste="No Solder" BotPaste="No Solder" />
 </PadStyle>
 <PadStyle Name="PadT10" Type="Surface">
@@ -52,13 +58,17 @@
 <Terminal Shape="Rectangle" X="0" Y="-0.1575" Angle="0" Width="0.41" Height="0.835" Corner="0" />
 </Terminals>
 </PadStyle>
-<PadStyle Name="PadT12" Type="Surface">
-<MainStack Shape="D-shape" Width="2" Height="1.5" />
+<PadStyle Name="PadT12" Type="Through" HoleType="Round" Hole="0">
+<MainStack Shape="D-shape" Width="1.5" Height="1" XOff="0" YOff="0" />
+<MaskPaste CustomSwell="0" CustomShrink="0" />
 </PadStyle>
 <PadStyle Name="PadT13" Type="Surface">
-<MainStack Shape="Rectangle" Width="0.9" Height="0.95" Corner="25" />
+<MainStack Shape="D-shape" Width="2" Height="1.5" />
 </PadStyle>
 <PadStyle Name="PadT14" Type="Surface">
+<MainStack Shape="Rectangle" Width="0.9" Height="0.95" Corner="25" />
+</PadStyle>
+<PadStyle Name="PadT15" Type="Surface">
 <MainStack Shape="Rectangle" Width="1" Height="1.45" Corner="25" />
 </PadStyle>
 </PadStyles>
@@ -69,11 +79,11 @@
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT1" DefStyle="N" X="10.985" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT1" DefStyle="N" X="-10.985" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>+</Note>
 </Pad>
-<Pad Id="2" Style="PadT1" DefStyle="N" X="-10.985" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT1" DefStyle="N" X="10.985" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>+</Note>
 </Pad>
@@ -91,87 +101,87 @@
 </Shape>
 <Shape Id="2" Type="Polygon" Locked="N" Layer="Top Courtyard" AllLayers="N">
 <Points>
-<Point X="11.87" Y="-2.79" />
-<Point X="11.87" Y="2.79" />
-<Point X="10.88" Y="2.79" />
-<Point X="10.88" Y="3.64" />
-<Point X="9.44" Y="7.62" />
-<Point X="-9.43" Y="7.63" />
-<Point X="-10.88" Y="3.64" />
-<Point X="-10.88" Y="2.79" />
-<Point X="-11.87" Y="2.79" />
 <Point X="-11.87" Y="-2.79" />
-<Point X="-10.88" Y="-2.79" />
-<Point X="-10.88" Y="-5.5" />
-<Point X="-8.74" Y="-7.64" />
-<Point X="8.74" Y="-7.64" />
-<Point X="10.88" Y="-5.5" />
+<Point X="-11.87" Y="2.79" />
+<Point X="-10.88" Y="2.79" />
+<Point X="-10.88" Y="3.64" />
+<Point X="-9.44" Y="7.62" />
+<Point X="9.43" Y="7.63" />
+<Point X="10.88" Y="3.64" />
+<Point X="10.88" Y="2.79" />
+<Point X="11.87" Y="2.79" />
+<Point X="11.87" Y="-2.79" />
 <Point X="10.88" Y="-2.79" />
+<Point X="10.88" Y="-5.5" />
+<Point X="8.74" Y="-7.64" />
+<Point X="-8.74" Y="-7.64" />
+<Point X="-10.88" Y="-5.5" />
+<Point X="-10.88" Y="-2.79" />
 </Points>
 </Shape>
 </Shapes>
 <Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
 <Filename>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Keystone 3034.STEP</Path>
-<Var>%projectdir%\3d_models\Keystone 3034.STEP</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Keystone 3034.STEP</Var>
 </Filename>
 <Rotate X="90" Y="0" Z="-180" />
 <Offset X="0" Y="7.4" Z="-3.85" />
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType1" Id="1" RefDes="BZ" Mounting="SMD" Width="12.9" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType1" Id="1" RefDes="BZ" Mounting="SMD" Width="12.7" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>Buzzer_Murata_PKLCS1212E</Name>
 <Value>PKLCS1212E4001</Value>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT3" DefStyle="N" X="-5.6" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT3" DefStyle="N" X="-5.59999" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>1</Note>
 </Pad>
-<Pad Id="2" Style="PadT3" DefStyle="N" X="5.6" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT3" DefStyle="N" X="5.59999" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>2</Note>
 </Pad>
 </Pads>
 <Shapes>
-<Shape Id="1" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
+<Shape Id="1" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.11999" AllLayers="N">
 <Points>
-<Point X="-6.35" Y="2.6" />
+<Point X="-6.35" Y="2.59999" />
 <Point X="-6.35" Y="6.35" />
 <Point X="6.35" Y="6.35" />
-<Point X="6.35" Y="2.6" />
+<Point X="6.35" Y="2.59999" />
 </Points>
 </Shape>
-<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
+<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.11999" AllLayers="N">
 <Points>
-<Point X="-6.35" Y="-2.6" />
+<Point X="-6.35" Y="-2.59999" />
 <Point X="-6.35" Y="-6.35" />
 <Point X="6.35" Y="-6.35" />
-<Point X="6.35" Y="-2.6" />
+<Point X="6.35" Y="-2.59999" />
 </Points>
 </Shape>
-<Shape Id="3" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
+<Shape Id="3" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.11999" AllLayers="N">
 <Points>
-<Point X="-6" Y="-6" />
-<Point X="6" Y="6" />
+<Point X="-5.99999" Y="-5.99999" />
+<Point X="5.99999" Y="5.99999" />
 </Points>
 </Shape>
-<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
+<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.11999" AllLayers="N">
 <Points>
-<Point X="-6.45" Y="-6.25" />
-<Point X="6.45" Y="6.25" />
+<Point X="-6.35" Y="6.35" />
+<Point X="6.35" Y="-6.35" />
 </Points>
 </Shape>
 </Shapes>
 <Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
 <Filename>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Path>
-<Var>%projectdir%\3d_models\Murata PKLCS1212E4001-R1.STEP</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Var>
 </Filename>
 <Rotate X="90" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="-0.001" />
+<Offset X="0" Y="0" Z="-0.00099" />
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
@@ -262,54 +272,86 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType4" Id="4" RefDes="J" Mounting="Through" Width="15.8" Height="3" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>PinHeader_1x06_P2.54mm</Name>
+<Pattern PatternStyle="PatType4" Id="4" RefDes="J" Mounting="Through" Width="21.02002" Height="3.67" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
+<Name>HDRV8W74P254_8X1_2032X254H880</Name>
+<Name_Description>Header, Vertical, Non-Shrouded, 8 pin, 0.74mm lead width, 2.54mm in column pitch, 8 columns x 1 rows, 20.32mm body length x 2.54mm body width, 8.8mm height</Name_Description>
 <Value>PDK ICP</Value>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT0" />
+<Origin X="0" Y="-0.21501" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
+<RecoveryCode Generator="Y" Model="Y">[N;Header (Vertical);1;N;Y;0;0;0;Y;Y;Y;Y;101;Default;|0;0;0;0;1;8;1;2.54;;0;;;8.8;;;0.54;0.64;0.74;0.1;-0.1;20.12;20.32;20.52;0.2;-0.2;2.34;2.54;2.74;0.2;-0.2;1.2;1.8|0;2|;;;;0.5||||||||||||||4934475;15461355;16119285;N]</RecoveryCode>
+<DefPad Style="PadT6" />
 <Pads>
-<Pad Id="1" Style="PadT6" DefStyle="N" X="-6.35" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT7" DefStyle="N" X="-8.89" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>VDD</Note>
 </Pad>
-<Pad Id="2" Style="PadT7" DefStyle="N" X="-3.81" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT6" DefStyle="Y" X="-6.35" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
 <Number>2</Number>
-<Note>PA3</Note>
+<Note>PA5/VPP</Note>
 </Pad>
-<Pad Id="3" Style="PadT7" DefStyle="N" X="-1.27" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="3" Style="PadT6" DefStyle="Y" X="-3.81" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
 <Number>3</Number>
+<Note>PA6/ICPDA</Note>
+</Pad>
+<Pad Id="4" Style="PadT6" DefStyle="Y" X="-1.27" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>4</Number>
+<Note>PA7</Note>
+</Pad>
+<Pad Id="5" Style="PadT6" DefStyle="Y" X="1.27" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>5</Number>
+<Note>PA3/ICPCK</Note>
+</Pad>
+<Pad Id="6" Style="PadT6" DefStyle="Y" X="3.81" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>6</Number>
 <Note>PA4</Note>
 </Pad>
-<Pad Id="4" Style="PadT7" DefStyle="N" X="1.27" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>4</Number>
-<Note>PA6</Note>
+<Pad Id="7" Style="PadT6" DefStyle="Y" X="6.35" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>7</Number>
+<Note>PA0</Note>
 </Pad>
-<Pad Id="5" Style="PadT7" DefStyle="N" X="3.81" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>5</Number>
-<Note>PA5</Note>
-</Pad>
-<Pad Id="6" Style="PadT7" DefStyle="N" X="6.35" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>6</Number>
+<Pad Id="8" Style="PadT6" DefStyle="Y" X="8.89" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>8</Number>
 <Note>GND</Note>
 </Pad>
 </Pads>
 <Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
+<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Outline" LineWidth="0.05001" AllLayers="N">
 <Points>
-<Point X="-7.62" Y="-1.27" />
-<Point X="7.62" Y="1.27" />
+<Point X="-10.26" Y="1.15499" />
+<Point X="10.26" Y="-1.58501" />
 </Points>
 </Shape>
-<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
+<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.11999" AllLayers="N" PadId="0">
 <Points>
-<Point X="-7.9" Y="-1.5" />
-<Point X="7.9" Y="1.5" />
+<Point X="-10.26" Y="1.15499" />
+<Point X="10.26" Y="-1.58501" />
+</Points>
+</Shape>
+<Shape Id="3" Type="FillObround" Locked="N" Layer="Top Silk" AllLayers="N" PadId="0">
+<Points>
+<Point X="-9.14001" Y="1.835" />
+<Point X="-8.63999" Y="1.335" />
+</Points>
+</Shape>
+<Shape Id="4" Type="Polyline" Locked="N" Layer="Top Assy" LineWidth="0.11999" AllLayers="N" PadId="0">
+<Points>
+<Point X="-9.34667" Y="1.15499" />
+<Point X="10.26" Y="1.15499" />
+<Point X="10.26" Y="-1.58501" />
+<Point X="-10.26" Y="-1.58501" />
+<Point X="-10.26" Y="0.24168" />
+<Point X="-9.34667" Y="1.15499" />
+</Points>
+</Shape>
+<Shape Id="5" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.05001" AllLayers="N" PadId="0">
+<Points>
+<Point X="-10.51001" Y="1.405" />
+<Point X="10.51001" Y="-1.835" />
 </Points>
 </Shape>
 </Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="Wings" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
+<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="-0.21501" AutoHeight="8.80001" AutoColor="4934475" Type="IPC-7351" KeepPins="N">
 <Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="0" />
+<Offset X="0" Y="0" Z="-0.05001" />
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
@@ -578,17 +620,71 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType9" Id="9" RefDes="JP" Mounting="SMD" Width="3.3" Height="2.5" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</Name>
-<Value>Open</Value>
+<Pattern PatternStyle="PatType9" Id="9" Mounting="SMD" Width="12.9" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Name>Buzzer_Murata_PKLCS1212E</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT8" />
+<DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT8" DefStyle="Y" X="-0.65" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT3" DefStyle="N" X="-5.6" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>1</Note>
 </Pad>
-<Pad Id="2" Style="PadT8" DefStyle="Y" X="0.65" Y="0" Angle="4.71239" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT3" DefStyle="N" X="5.6" Y="0" Angle="0" Locked="N" Side="Top">
+<Number>2</Number>
+<Note>2</Note>
+</Pad>
+</Pads>
+<Shapes>
+<Shape Id="1" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
+<Points>
+<Point X="-6.35" Y="2.6" />
+<Point X="-6.35" Y="6.35" />
+<Point X="6.35" Y="6.35" />
+<Point X="6.35" Y="2.6" />
+</Points>
+</Shape>
+<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
+<Points>
+<Point X="-6.35" Y="-2.6" />
+<Point X="-6.35" Y="-6.35" />
+<Point X="6.35" Y="-6.35" />
+<Point X="6.35" Y="-2.6" />
+</Points>
+</Shape>
+<Shape Id="3" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
+<Points>
+<Point X="-6" Y="-6" />
+<Point X="6" Y="6" />
+</Points>
+</Shape>
+<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
+<Points>
+<Point X="-6.45" Y="-6.25" />
+<Point X="6.45" Y="6.25" />
+</Points>
+</Shape>
+</Shapes>
+<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
+<Filename>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Path>
+<Var>%projectdir%\3d_models\Murata PKLCS1212E4001-R1.STEP</Var>
+</Filename>
+<Rotate X="90" Y="0" Z="0" />
+<Offset X="0" Y="0" Z="-0.001" />
+<Zoom X="1" Y="1" Z="1" />
+</Model3D>
+</Pattern>
+<Pattern PatternStyle="PatType10" Id="10" RefDes="JP" Mounting="SMD" Width="3.3" Height="2.5" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Name>SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</Name>
+<Value>Open</Value>
+<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
+<DefPad Style="PadT12" />
+<Pads>
+<Pad Id="1" Style="PadT12" DefStyle="Y" X="-0.65" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Number>1</Number>
+<Note>1</Note>
+</Pad>
+<Pad Id="2" Style="PadT12" DefStyle="Y" X="0.65" Y="0" Angle="4.71239" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>2</Note>
 </Pad>
@@ -613,7 +709,7 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType10" Id="10" RefDes="BT" Mounting="SMD" Width="23.74" Height="20" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType11" Id="11" RefDes="BT" Mounting="SMD" Width="23.74" Height="20" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>BatteryHolder_Keystone_3034_1x20mm</Name>
 <Value>CR2032</Value>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
@@ -670,16 +766,16 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType11" Id="11" RefDes="J" Mounting="None" Width="4" Height="2.8" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType12" Id="12" RefDes="J" Mounting="None" Width="4" Height="2.8" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>Jumper2</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT12" />
+<DefPad Style="PadT13" />
 <Pads>
-<Pad Id="1" Style="PadT12" DefStyle="Y" X="-0.9" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT13" DefStyle="Y" X="-0.9" Y="0" Angle="1.5708" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>1</Note>
 </Pad>
-<Pad Id="2" Style="PadT12" DefStyle="Y" X="0.9" Y="0" Angle="4.71239" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT13" DefStyle="Y" X="0.9" Y="0" Angle="4.71239" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>2</Note>
 </Pad>
@@ -710,7 +806,7 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType12" Id="12" RefDes="NetPort" Mounting="Through" Width="0" Height="0" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType13" Id="13" RefDes="NetPort" Mounting="Through" Width="0" Height="0" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Category Index="0" />
 <Origin X="0" Y="0" Cross="N" Circle="N" Common="Show" Courtyard="Show" />
 <DefPad Style="PadT5" />
@@ -720,17 +816,17 @@
 <Zoom X="0" Y="0" Z="0" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType13" Id="13" RefDes="C" Mounting="SMD" Width="2.96" Height="1.46" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType14" Id="14" RefDes="C" Mounting="SMD" Width="2.96" Height="1.46" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>C_0603_1608Metric</Name>
 <Value>100nF</Value>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT13" DefStyle="N" X="-0.775" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT14" DefStyle="N" X="-0.775" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>1</Note>
 </Pad>
-<Pad Id="2" Style="PadT13" DefStyle="N" X="0.775" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT14" DefStyle="N" X="0.775" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>2</Note>
 </Pad>
@@ -755,17 +851,17 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType14" Id="14" RefDes="C" Mounting="SMD" Width="3.36" Height="1.9" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType15" Id="15" RefDes="C" Mounting="SMD" Width="3.36" Height="1.9" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>C_0805_2012Metric</Name>
 <Value>10uF</Value>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT14" DefStyle="N" X="-0.95" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT15" DefStyle="N" X="-0.95" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>1</Note>
 </Pad>
-<Pad Id="2" Style="PadT14" DefStyle="N" X="0.95" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT15" DefStyle="N" X="0.95" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>2</Note>
 </Pad>
@@ -790,17 +886,17 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType15" Id="15" RefDes="R" Mounting="SMD" Width="2.96" Height="1.46" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType16" Id="16" RefDes="R" Mounting="SMD" Width="2.96" Height="1.46" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>R_0603_1608Metric</Name>
 <Value>330</Value>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT13" DefStyle="N" X="-0.775" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT14" DefStyle="N" X="-0.775" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 <Note>1</Note>
 </Pad>
-<Pad Id="2" Style="PadT13" DefStyle="N" X="0.775" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT14" DefStyle="N" X="0.775" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 <Note>2</Note>
 </Pad>
@@ -830,10 +926,10 @@
 <Components>
 <Component Id="0">
 <Part Id="0" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="0" Height="0" LockTypeChange="N">
-<Pattern Style="PatType1" />
-<Name>Buzzer_Murata_PKLCS1212E</Name>
+<Pattern Style="PatType7" />
+<Name>SOIC8P127_490X600X175L83X41N</Name>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_patterns.libxml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_patterns.libxml</Path>
 <Var>%projectdir%\beeper_patterns.libxml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
@@ -848,7 +944,7 @@
 <Pattern Style="PatType8" />
 <Name>BatteryHolder_Keystone_3034_1x20mm</Name>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_patterns.libxml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_patterns.libxml</Path>
 <Var>%projectdir%\beeper_patterns.libxml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
@@ -860,10 +956,10 @@
 </Component>
 <Component Id="2">
 <Part Id="0" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="0" Height="0" LockTypeChange="N">
-<Pattern Style="PatType7" />
-<Name>SOIC8P127_490X600X175L83X41N</Name>
+<Pattern Style="PatType9" />
+<Name>Buzzer_Murata_PKLCS1212E</Name>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_patterns.libxml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_patterns.libxml</Path>
 <Var>%projectdir%\beeper_patterns.libxml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
@@ -874,14 +970,184 @@
 </Part>
 </Component>
 <Component Id="3">
+<Part Id="0" RefDes="BZ" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="5.08" LockTypeChange="N">
+<Pattern Style="PatType1" />
+<Name>PKLCS1212E4001-R1</Name>
+<PartName>Part 1</PartName>
+<Value>PKLCS1212E4001</Value>
+<LibPath>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
+</LibPath>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="0" Y="2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="90" PadId="1" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>1</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="0" Y="-2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="270" PadId="2" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>2</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-2.54" Y="-2.54" />
+<Point X="2.54" Y="2.54" />
+</Points>
+</Shape>
+<Shape Id="1" Type="Text" FontVector="Y" FontMono="N" FontSize="5" FontSizeFloat="5" FontColor="9830400" TextShow="Any Text" FontWidth="-2" FontScale="1" HorzAlign="Center" VertAlign="Center" TextAlign="Center" LineSpacing="1.2" TextWidth="2.2897" TextHeight="2.4675">
+<TextLines>
+<TextLine>BZ</TextLine>
+</TextLines>
+<Points>
+<Point X="0" Y="0" />
+</Points>
+</Shape>
+</Shapes>
+</Part>
+</Component>
+<Component Id="4">
+<Part Id="0" RefDes="J" PartType="Normal" Type="IC-2 Sides" Int1="8" Int2="0" Width="12.7" Height="22.86" LockTypeChange="N">
+<Pattern Style="PatType4" />
+<Name>PDK ICP</Name>
+<PartName>Part 1</PartName>
+<Value>PDK ICP</Value>
+<LibPath>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
+</LibPath>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="-6.35" Y="8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="1" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>VDD</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="-6.35" Y="6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="2" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA7</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="2" X="-6.35" Y="3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="3" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA6/ICPDA</Name>
+<PadNumber>3</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="3" X="-6.35" Y="1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="4" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA5/VPP</Name>
+<PadNumber>4</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="4" X="-6.35" Y="-1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="5" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA3/ICPCK</Name>
+<PadNumber>5</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="5" X="-6.35" Y="-3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="6" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA4</Name>
+<PadNumber>6</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="6" X="-6.35" Y="-6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="7" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA0</Name>
+<PadNumber>7</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="7" X="-6.35" Y="-8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="8" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>GND</Name>
+<PadNumber>8</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-6.35" Y="11.43" />
+<Point X="6.35" Y="-11.43" />
+</Points>
+</Shape>
+</Shapes>
+</Part>
+</Component>
+<Component Id="5">
+<Part Id="0" RefDes="J" PartType="Normal" Type="IC-2 Sides" Int1="8" Int2="0" Width="12.7" Height="22.86" LockTypeChange="N">
+<Pattern Style="PatType4" />
+<Name>PinHeader_1x06 (programming)</Name>
+<PartName>Part 1</PartName>
+<Value>PDK ICP</Value>
+<LibPath>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
+</LibPath>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="-6.35" Y="8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="1" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>VDD</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="-6.35" Y="6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="2" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA7</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="2" X="-6.35" Y="3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="3" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA6/ICPDA</Name>
+<PadNumber>3</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="3" X="-6.35" Y="1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="4" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA5/VPP</Name>
+<PadNumber>4</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="4" X="-6.35" Y="-1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="5" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA3/ICPCK</Name>
+<PadNumber>5</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="5" X="-6.35" Y="-3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="6" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA4</Name>
+<PadNumber>6</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="6" X="-6.35" Y="-6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="7" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA0</Name>
+<PadNumber>7</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="7" X="-6.35" Y="-8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="8" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>GND</Name>
+<PadNumber>8</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-6.35" Y="11.43" />
+<Point X="6.35" Y="-11.43" />
+</Points>
+</Shape>
+</Shapes>
+</Part>
+</Component>
+<Component Id="6">
 <Part Id="0" RefDes="JP" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="3.8" LockTypeChange="N">
-<Pattern Style="PatType9" />
+<Pattern Style="PatType10" />
 <Name>SolderJumper_Open</Name>
 <PartName>Part 1</PartName>
 <Value>Open</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
@@ -913,15 +1179,15 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="4">
+<Component Id="7">
 <Part Id="0" RefDes="BT" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="1.27" LockTypeChange="N">
-<Pattern Style="PatType10" />
+<Pattern Style="PatType11" />
 <Name>Keystone 3034 (CR2032)</Name>
 <PartName>Part 1</PartName>
 <Value>CR2032</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
@@ -958,49 +1224,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="5">
-<Part Id="0" RefDes="BZ" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="5.08" LockTypeChange="N">
-<Pattern Style="PatType1" />
-<Name>PKLCS1212E4001-R1</Name>
-<PartName>Part 1</PartName>
-<Value>PKLCS1212E4001</Value>
-<LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
-</LibPath>
-<Origin X="0" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Pins>
-<Pin Id="0" X="0" Y="2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="90" PadId="1" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>1</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="1" X="0" Y="-2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="270" PadId="2" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>2</Name>
-<PadNumber>2</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Rectangle" LineWidth="0.25">
-<Points>
-<Point X="-2.54" Y="-2.54" />
-<Point X="2.54" Y="2.54" />
-</Points>
-</Shape>
-<Shape Id="1" Type="Text" FontVector="Y" FontMono="N" FontSize="5" FontSizeFloat="5" FontColor="9830400" TextShow="Any Text" FontWidth="-2" FontScale="1" HorzAlign="Center" VertAlign="Center" TextAlign="Center" LineSpacing="1.2" TextWidth="2.2897" TextHeight="2.4675">
-<TextLines>
-<TextLine>BZ</TextLine>
-</TextLines>
-<Points>
-<Point X="0" Y="0" />
-</Points>
-</Shape>
-</Shapes>
-</Part>
-</Component>
-<Component Id="6">
+<Component Id="8">
 <Part Id="0" RefDes="U" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="15.24" Height="15.24" LockTypeChange="N">
 <Pattern Style="PatType7" />
 <Name>PFS154-S08</Name>
@@ -1008,7 +1232,7 @@
 <Value>PFS154-S08</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
@@ -1064,9 +1288,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="7">
+<Component Id="9">
 <Part Id="0" RefDes="J" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="2.032" LockTypeChange="Y">
-<Pattern Style="PatType11" />
+<Pattern Style="PatType12" />
 <Name>jumper2</Name>
 <PartName>Part 1</PartName>
 <LibPath>
@@ -1134,61 +1358,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="8">
-<Part Id="0" RefDes="J" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="6.35" Height="17.78" LockTypeChange="N">
-<Pattern Style="PatType4" />
-<Name>PinHeader_1x06 (programming)</Name>
-<PartName>Part 1</PartName>
-<Value>PDK ICP</Value>
-<LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
-</LibPath>
-<Origin X="-3.175" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Pins>
-<Pin Id="0" X="-3.175" Y="6.35" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="1" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>VDD</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="1" X="-3.175" Y="3.81" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="2" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA3</Name>
-<PadNumber>2</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="2" X="-3.175" Y="1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="3" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA4</Name>
-<PadNumber>3</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="3" X="-3.175" Y="-3.81" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="5" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA5</Name>
-<PadNumber>5</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="4" X="-3.175" Y="-1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="4" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA6</Name>
-<PadNumber>4</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="5" X="-3.175" Y="-6.35" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="6" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>GND</Name>
-<PadNumber>6</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Rectangle" LineWidth="0.25">
-<Points>
-<Point X="-3.175" Y="-8.89" />
-<Point X="3.175" Y="8.89" />
-</Points>
-</Shape>
-</Shapes>
-</Part>
-</Component>
-<Component Id="9">
+<Component Id="10">
 <Part Id="0" RefDes="C" PartType="Normal" ShowNumbers="Show" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.54" LockTypeChange="Y">
 <Pattern Style="PatType2" />
 <Name>CAP_0805_N</Name>
@@ -1245,7 +1415,7 @@
 </AddFields>
 </Part>
 </Component>
-<Component Id="10">
+<Component Id="11">
 <Part Id="0" RefDes="R" PartType="Normal" ShowNumbers="Show" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2.54" LockTypeChange="Y">
 <Pattern Style="PatType6" />
 <Name>RES_0805_N</Name>
@@ -1284,9 +1454,9 @@
 </AddFields>
 </Part>
 </Component>
-<Component Id="11">
+<Component Id="12">
 <Part Id="0" RefDes="NetPort" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.032" LockTypeChange="Y">
-<Pattern Style="PatType12" />
+<Pattern Style="PatType13" />
 <Name>GND</Name>
 <PartName>Part 1</PartName>
 <Origin X="0" Y="0" />
@@ -1328,9 +1498,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="12">
+<Component Id="13">
 <Part Id="0" RefDes="NetPort" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="5.08" Height="1" LockTypeChange="Y">
-<Pattern Style="PatType12" />
+<Pattern Style="PatType13" />
 <Name>VDD</Name>
 <PartName>Part 1</PartName>
 <Origin X="0" Y="0" />
@@ -1360,9 +1530,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="13">
+<Component Id="14">
 <Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.01" Height="1.27" LockTypeChange="N">
-<Pattern Style="PatType13" />
+<Pattern Style="PatType14" />
 <Name>C_0603</Name>
 <PartName>Part 1</PartName>
 <Value>100nF</Value>
@@ -1396,9 +1566,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="14">
+<Component Id="15">
 <Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.01" Height="1.27" LockTypeChange="N">
-<Pattern Style="PatType14" />
+<Pattern Style="PatType15" />
 <Name>C_0805</Name>
 <PartName>Part 1</PartName>
 <Value>10uF</Value>
@@ -1432,9 +1602,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="15">
+<Component Id="16">
 <Part Id="0" RefDes="R" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="1.8" Height="5.08" LockTypeChange="N">
-<Pattern Style="PatType15" />
+<Pattern Style="PatType16" />
 <Name>R_0603</Name>
 <PartName>Part 1</PartName>
 <Value>330</Value>
@@ -1462,9 +1632,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="16">
+<Component Id="17">
 <Part Id="0" RefDes="NL" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2" LockTypeChange="N">
-<Pattern Style="PatType12" />
+<Pattern Style="PatType13" />
 <Name>NetLabelR</Name>
 <PartName>Part 1</PartName>
 <Origin X="-1.27" Y="0" />
@@ -1495,9 +1665,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component Id="17">
+<Component Id="18">
 <Part Id="0" RefDes="NL" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2" LockTypeChange="N">
-<Pattern Style="PatType12" />
+<Pattern Style="PatType13" />
 <Name>NetLabelL</Name>
 <PartName>Part 1</PartName>
 <Origin X="1.27" Y="0" />
@@ -1551,9 +1721,9 @@
 <SheetSettings>
 <DisplayTitles>N</DisplayTitles>
 <DisplaySheet>N</DisplaySheet>
-<Xpos>-1.64274</Xpos>
-<Ypos>-3.25195</Ypos>
-<Scale>759.49967</Scale>
+<Xpos>-3.49795</Xpos>
+<Ypos>1.23589</Ypos>
+<Scale>1111.98347</Scale>
 <SheetWidth>208.775</SheetWidth>
 <SheetHeight>297.001</SheetHeight>
 <LeftMargin>20</LeftMargin>
@@ -1598,7 +1768,7 @@
 <Grid>
 <Visible>Y</Visible>
 <Snap>Y</Snap>
-<Size>1</Size>
+<Size>0.15875</Size>
 <YSize>0.65</YSize>
 <YIdentical>Y</YIdentical>
 </Grid>
@@ -1641,7 +1811,7 @@
 <ShowCompFiducials>Y</ShowCompFiducials>
 <LayerPanel TopAssy="N" TopMask="N" TopPaste="N" BotAssy="N" BotMask="N" BotPaste="N" TopTerminals="N" BotTerminals="N" TopCourtyard="Y" BotCourtyard="Y" TopOutline="N" BotOutline="N" TopDimensions="Y" BotDimensions="Y" />
 <RelatedSchem>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper.dchxml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper.dchxml</Path>
 <Var>%projectdir%\beeper.dchxml</Var>
 </RelatedSchem>
 <SchemNetClasses>N</SchemNetClasses>
@@ -1650,16 +1820,20 @@
 <LockNetStructure>N</LockNetStructure>
 <FlipTextAuto>Y</FlipTextAuto>
 <JumperLayer>Silk</JumperLayer>
-<ProjectDir>C:\Users\alexa\Projects\aram\beeper\soft\hardware</ProjectDir>
+<ProjectDir>C:\Users\alexa\Projects\aram\beeper\hardware</ProjectDir>
 </Settings>
 <ProjectLibs Sorted="N">
 <Libs>
 <Lib>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
+</Lib>
+<Lib>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
 <Var>%projectdir%\beeper_library.elixml</Var>
 </Lib>
 <Lib>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_patterns.libxml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_patterns.libxml</Path>
 <Var>%projectdir%\beeper_patterns.libxml</Var>
 </Lib>
 </Libs>
@@ -1736,7 +1910,7 @@
 <LastDRC Name="Last DRC" AllLayers="Y" CheckClearance="Y" CheckSize="N" CheckJumpers="N" CheckCopperPours="Y" CheckClassToClass="Y" CheckSilk="N" CheckLength="Y" CheckKeepouts="N" CheckSameNet="N" CheckSameComponentPads="Y" CheckCourtyard="N" SilkClearance="0.12">
 <LayClearances>
 <LayClearance Lay="0" SameTraceToTrace="0" SameSmdToVia="0" SameSmdToPad="0" SameSmdToSmd="0">
-<ClearanceDetails TraceToTrace="0.15233" TraceToVia="0.15233" TraceToPad="0.15233" TraceToSmd="0.15233" TraceToCopper="0.15233" TraceToDrill="0.15233" TraceToBoard="0.3" ViaToVia="0.15233" ViaToPad="0.15233" ViaToSmd="0.15233" ViaToCopper="0.15233" ViaToDrill="0.15233" ViaToBoard="0.3" PadToPad="0.15233" PadToSmd="0.15233" PadToCopper="0.15233" PadToDrill="0.15233" PadToBoard="0.3" SmdToSmd="0.15233" SmdToCopper="0.15233" SmdToDrill="0.15233" SmdToBoard="0.3" CopperToCopper="0.15233" CopperToDrill="0.15233" CopperToBoard="0.3" DrillToDrill="0.15233" DrillToBoard="0.3" />
+<ClearanceDetails TraceToTrace="0.15233" TraceToVia="0.15233" TraceToPad="0.15233" TraceToSmd="0.15233" TraceToCopper="0.15233" TraceToDrill="0.15233" TraceToBoard="0.152" ViaToVia="0.15233" ViaToPad="0.15233" ViaToSmd="0.15233" ViaToCopper="0.15233" ViaToDrill="0.15233" ViaToBoard="0.3" PadToPad="0.15233" PadToSmd="0.15233" PadToCopper="0.15233" PadToDrill="0.15233" PadToBoard="0.3" SmdToSmd="0.15233" SmdToCopper="0.15233" SmdToDrill="0.15233" SmdToBoard="0.3" CopperToCopper="0.15233" CopperToDrill="0.15233" CopperToBoard="0.3" DrillToDrill="0.15233" DrillToBoard="0.3" />
 </LayClearance>
 </LayClearances>
 <LaySizes>
@@ -1748,16 +1922,16 @@
 <Name/>
 </MainLengthRule>
 <Components>
-<Component Id="0" UpdateId="1" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType0" X="0.025" Y="-0.4425" Side="Bottom" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin" Locked="Y">
+<Component Id="0" UpdateId="1" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType0" X="0.025" Y="0" Side="Bottom" Flip="Y" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin">
 <RefDes>BT1</RefDes>
 <Name>Keystone 3034 (CR2032)</Name>
 <Value>CR2032</Value>
 <LibPath>
-<Path/>
-<Var/>
+<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
-<Silk Show="Common" Align="Position" Horz="Center" Vert="Bottom" X="0" Y="-11.9075" Angle="0" />
+<Silk Show="Common" Align="Position" Horz="Center" Vert="Bottom" X="10.37676" Y="-5.9075" Angle="0" />
 <Assy Show="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 </RefDesMarking>
 <NameMarking>
@@ -1797,11 +1971,11 @@
 <Name>PKLCS1212E4001-R1</Name>
 <Value>PKLCS1212E4001</Value>
 <LibPath>
-<Path/>
-<Var/>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
-<Silk Show="Common" Align="Position" Horz="Center" Vert="Bottom" X="1.8948" Y="6.45" Angle="0" />
+<Silk Show="Common" Align="Position" Horz="Center" Vert="Bottom" X="3.57926" Y="6.29125" Angle="0" />
 <Assy Show="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 </RefDesMarking>
 <NameMarking>
@@ -1936,16 +2110,16 @@
 <Name>MtHole</Name>
 <Value/>
 </Component>
-<Component Id="5" UpdateId="9" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType4" X="0" Y="11" Side="Top" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin">
+<Component Id="5" UpdateId="9" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType4" X="0" Y="10.78499" Angle="3.14159" Side="Top" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin">
 <RefDes>J1</RefDes>
-<Name>PinHeader_1x06 (programming)</Name>
+<Name>PDK ICP</Name>
 <Value>PDK ICP</Value>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
 <Var>%projectdir%\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
-<Silk Show="Common" Align="Position" Horz="Center" Vert="Bottom" X="9.15537" Y="-1.23377" Angle="0" />
+<Silk Show="Common" Align="Position" Horz="Center" Vert="Bottom" X="10.10787" Y="-3.61502" Angle="0" />
 <Assy Show="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 </RefDesMarking>
 <NameMarking>
@@ -1972,19 +2146,25 @@
 <Pad Id="1" NetId="8" DefStyle="N" InternalConnection="-1">
 <Note>VDD</Note>
 </Pad>
-<Pad Id="2" NetId="3" DefStyle="N" InternalConnection="-1">
-<Note>PA3</Note>
+<Pad Id="2" NetId="5" DefStyle="Y" InternalConnection="-1">
+<Note>PA5/VPP</Note>
 </Pad>
-<Pad Id="3" NetId="4" DefStyle="N" InternalConnection="-1">
+<Pad Id="3" NetId="6" DefStyle="Y" InternalConnection="-1">
+<Note>PA6/ICPDA</Note>
+</Pad>
+<Pad Id="4" NetId="7" DefStyle="Y" InternalConnection="-1">
+<Note>PA7</Note>
+</Pad>
+<Pad Id="5" NetId="3" DefStyle="Y" InternalConnection="-1">
+<Note>PA3/ICPCK</Note>
+</Pad>
+<Pad Id="6" NetId="4" DefStyle="Y" InternalConnection="-1">
 <Note>PA4</Note>
 </Pad>
-<Pad Id="4" NetId="6" DefStyle="N" InternalConnection="-1">
-<Note>PA6</Note>
+<Pad Id="7" NetId="2" DefStyle="Y" InternalConnection="-1">
+<Note>PA0</Note>
 </Pad>
-<Pad Id="5" NetId="5" DefStyle="N" InternalConnection="-1">
-<Note>PA5</Note>
-</Pad>
-<Pad Id="6" NetId="1" DefStyle="N" InternalConnection="-1">
+<Pad Id="8" NetId="1" DefStyle="Y" InternalConnection="-1">
 <Note>GND</Note>
 </Pad>
 </Pads>
@@ -1994,8 +2174,8 @@
 <Name>SolderJumper_Open</Name>
 <Value>S0</Value>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
 <Silk Show="Hide" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2035,8 +2215,8 @@
 <Name>SolderJumper_Open</Name>
 <Value>S1</Value>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
 <Silk Show="Hide" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2076,8 +2256,8 @@
 <Name>SolderJumper_Open</Name>
 <Value>S2</Value>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
 <Silk Show="Hide" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2112,7 +2292,7 @@
 </Pad>
 </Pads>
 </Component>
-<Component Id="9" UpdateId="4" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType6" X="-3" Y="8" Angle="6.28319" Side="Top" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin">
+<Component Id="9" UpdateId="4" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType6" X="-0.89" Y="8.255" Angle="0" Side="Top" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin" Locked="Y">
 <RefDes>R1</RefDes>
 <Name>RES_0805_N</Name>
 <Value>680</Value>
@@ -2161,7 +2341,7 @@
 </Pad>
 </Pads>
 </Component>
-<Component Id="10" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-9.69" Y="0">
+<Component Id="10" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-10.96" Y="0">
 <RefDes>StaticVia1</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2169,7 +2349,7 @@
 <Pad Id="1" NetId="8" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="11" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-9.69" Y="0.75">
+<Component Id="11" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-10.96" Y="0.635">
 <RefDes>StaticVia2</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2177,7 +2357,7 @@
 <Pad Id="1" NetId="8" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="12" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-9.69" Y="-0.75">
+<Component Id="12" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-10.96" Y="-0.635">
 <RefDes>StaticVia3</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2185,7 +2365,7 @@
 <Pad Id="1" NetId="8" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="13" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-1" Y="0">
+<Component Id="13" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0" Y="0">
 <RefDes>StaticVia4</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2193,7 +2373,7 @@
 <Pad Id="1" NetId="1" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="14" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0" Y="1">
+<Component Id="14" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-0.9525" Y="0">
 <RefDes>StaticVia5</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2201,7 +2381,7 @@
 <Pad Id="1" NetId="1" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="15" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="1" Y="0">
+<Component Id="15" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0.9525" Y="0">
 <RefDes>StaticVia6</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2209,7 +2389,7 @@
 <Pad Id="1" NetId="1" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="16" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0" Y="-1">
+<Component Id="16" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0" Y="0.9525">
 <RefDes>StaticVia7</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2217,7 +2397,7 @@
 <Pad Id="1" NetId="1" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="17" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0" Y="0">
+<Component Id="17" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="0" Y="-0.9525">
 <RefDes>StaticVia8</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2225,7 +2405,7 @@
 <Pad Id="1" NetId="1" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="18" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="9.2325" Y="5.59">
+<Component Id="18" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="9.04875" Y="4.28625">
 <RefDes>StaticVia9</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2233,7 +2413,7 @@
 <Pad Id="1" NetId="2" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="19" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="9.2325" Y="4.955">
+<Component Id="19" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="9.04875" Y="4.92125">
 <RefDes>StaticVia10</RefDes>
 <Name>Static Via</Name>
 <Value/>
@@ -2241,29 +2421,13 @@
 <Pad Id="1" NetId="2" DefStyle="Y" />
 </Pads>
 </Component>
-<Component Id="20" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-10.135" Y="5.59">
-<RefDes>StaticVia11</RefDes>
-<Name>Static Via</Name>
-<Value/>
-<Pads>
-<Pad Id="1" NetId="2" DefStyle="Y" />
-</Pads>
-</Component>
-<Component Id="21" UpdateId="-1" OriginCommon="Hide" OriginCourtyard="Show" Type="Via" ViaStyle="0" X="-10.135" Y="4.955">
-<RefDes>StaticVia12</RefDes>
-<Name>Static Via</Name>
-<Value/>
-<Pads>
-<Pad Id="1" NetId="2" DefStyle="Y" />
-</Pads>
-</Component>
-<Component Id="22" UpdateId="0" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType7" X="-9.58" Y="0" Angle="6.28319" Side="Top" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin">
+<Component Id="20" UpdateId="0" OriginCommon="Hide" OriginCourtyard="Show" PatternStyle="PatType7" X="-9.58" Y="0" Angle="6.28319" Side="Top" MarkingFontSize="5" MarkingFontSizeFloat="5" GridAlign="Origin">
 <RefDes>U1</RefDes>
 <Name>PFS154-S08</Name>
 <Value>PFS154-S08</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking>
 <Silk Show="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2318,14 +2482,15 @@
 </Component>
 </Components>
 <Ratlines>
-<Ratline Id="0" Hidden="Y" X1="0.025" Y1="-0.4425" X2="0" Y2="-1" Comp1="0" Pad1="3" Comp2="16" Pad2="1" />
-<Ratline Id="1" Hidden="Y" X1="0" Y1="0" X2="-1" Y2="0" Comp1="17" Pad1="1" Comp2="13" Pad2="1" />
-<Ratline Id="2" Hidden="Y" X1="0" Y1="0" X2="0" Y2="1" Comp1="17" Pad1="1" Comp2="14" Pad2="1" />
-<Ratline Id="3" Hidden="Y" X1="0" Y1="-1" X2="0" Y2="-11.15" Comp1="16" Pad1="1" Comp2="7" Pad2="2" />
-<Ratline Id="4" Hidden="Y" X1="-1" Y1="0" X2="-11.405" Y2="2.425" Comp1="13" Pad1="1" Comp2="22" Pad2="8" />
-<Ratline Id="5" Hidden="Y" X1="0" Y1="1" X2="6.35" Y2="11" Comp1="14" Pad1="1" Comp2="5" Pad2="6" />
-<Ratline Id="6" Hidden="Y" X1="-10.96" Y1="-0.4425" X2="-9.69" Y2="-0.75" Comp1="0" Pad1="1" Comp2="12" Pad2="1" />
-<Ratline Id="7" Hidden="Y" X1="-9.69" Y1="0.75" X2="-6.35" Y2="11" Comp1="11" Pad1="1" Comp2="5" Pad2="1" />
+<Ratline Id="0" Hidden="Y" X1="0" Y1="-0.9525" X2="0" Y2="-11.15" Comp1="17" Pad1="1" Comp2="7" Pad2="2" />
+<Ratline Id="1" Hidden="Y" X1="0" Y1="-11.15" X2="3" Y2="-11.15" Comp1="7" Pad1="2" Comp2="6" Pad2="2" />
+<Ratline Id="2" Hidden="Y" X1="0" Y1="-11.15" X2="-3" Y2="-11.15" Comp1="7" Pad1="2" Comp2="8" Pad2="2" />
+<Ratline Id="3" Hidden="Y" X1="-3" Y1="-11.15" X2="-7.69" Y2="-11.1" Comp1="8" Pad1="2" Comp2="3" Pad2="2" />
+<Ratline Id="4" Hidden="Y" X1="-7.69" Y1="-11.1" X2="-10.18998" Y2="-11.1" Comp1="3" Pad1="2" Comp2="2" Pad2="2" />
+<Ratline Id="5" Hidden="Y" X1="-0.9525" Y1="0" X2="-11.40501" Y2="2.42499" Comp1="14" Pad1="1" Comp2="20" Pad2="8" />
+<Ratline Id="6" Hidden="Y" X1="-11.40501" Y1="2.42499" X2="-8.89" Y2="11" Comp1="20" Pad1="8" Comp2="5" Pad2="8" />
+<Ratline Id="7" Hidden="Y" X1="11.01" Y1="0" X2="8.89" Y2="11" Comp1="0" Pad1="1" Comp2="5" Pad2="1" />
+<Ratline Id="8" Hidden="Y" X1="-10.96" Y1="0" X2="-10.96" Y2="0" Comp1="0" Pad1="2" Comp2="10" Pad2="1" />
 </Ratlines>
 <Nets>
 <Net Id="0" HiddenId="3" NetClass="0">
@@ -2337,10 +2502,10 @@
 <Traces>
 <Trace Id="0" Connected1="Pad" Object1="1" SubObject1="1" Point1="-1" Connected2="Pad" Object2="9" SubObject2="2" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="0" Y="5.6" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="0" Y="7" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-1" Y="8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-2.105" Y="8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="0" X="-0.00001" Y="5.59999" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-0.00001" Y="7.00001" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="0.005" Y="7.00501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="0.005" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2348,58 +2513,60 @@
 <Net Id="1" HiddenId="1" NetClass="0">
 <Name>GND</Name>
 <Pads>
-<Item Comp="8" Pad="2" />
-<Item Comp="7" Pad="2" />
-<Item Comp="6" Pad="2" />
-<Item Comp="2" Pad="2" />
-<Item Comp="3" Pad="2" />
+<Item Comp="14" Pad="1" />
+<Item Comp="13" Pad="1" />
 <Item Comp="0" Pad="3" />
 <Item Comp="15" Pad="1" />
+<Item Comp="16" Pad="1" />
 <Item Comp="17" Pad="1" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="8" SubObject1="2" Point1="-1" Connected2="Pad" Object2="7" SubObject2="2" Point2="0" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="14" SubObject1="1" Point1="-1" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-3" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="0" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="0" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-0.9525" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="1" Connected1="Pad" Object1="6" SubObject1="2" Point1="-1" Connected2="Pad" Object2="7" SubObject2="2" Point2="0" PairSeparateTrace="-1">
+<Trace Id="1" Connected1="Pad" Object1="0" SubObject1="3" Point1="0" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="3" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="0" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="0" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="0.025" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="2" Connected1="Pad" Object1="2" SubObject1="2" Point1="-1" Connected2="Pad" Object2="3" SubObject2="2" Point2="0" PairSeparateTrace="-1">
+<Trace Id="2" Connected1="Pad" Object1="15" SubObject1="1" Point1="-1" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-10.18998" Y="-11.1" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.18998" Y="-11.025" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-7.615" Y="-11.025" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-7.615" Y="-11.1" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="4" X="-7.69" Y="-11.1" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="0.9525" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="3" Connected1="Pad" Object1="3" SubObject1="2" Point1="-1" Connected2="Pad" Object2="8" SubObject2="2" Point2="0" PairSeparateTrace="-1">
+<Trace Id="3" Connected1="Pad" Object1="0" SubObject1="3" Point1="0" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-7.69" Y="-11.1" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-3.05" Y="-11.1" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-3" Y="-11.15" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="0.025" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="4" Connected1="Pad" Object1="0" SubObject1="3" Point1="0" Connected2="Pad" Object2="15" SubObject2="1" Point2="0" PairSeparateTrace="-1">
+<Trace Id="4" Connected1="Pad" Object1="16" SubObject1="1" Point1="-1" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="0.025" Y="-0.4425" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="1.5" Y="0.5" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="1" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="0" Y="0.9525" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="5" Connected1="Pad" Object1="17" SubObject1="1" Point1="0" Connected2="Pad" Object2="0" SubObject2="3" Point2="0" PairSeparateTrace="-1">
+<Trace Id="5" Connected1="Pad" Object1="0" SubObject1="3" Point1="0" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
-<Point Id="1" X="0" Y="-0.4425" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="0.025" Y="-0.4425" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="0.025" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+</Points>
+</Trace>
+<Trace Id="6" Connected1="Pad" Object1="17" SubObject1="1" Point1="-1" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
+<Points>
+<Point Id="0" X="0" Y="-0.9525" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+</Points>
+</Trace>
+<Trace Id="7" Connected1="Pad" Object1="0" SubObject1="3" Point1="0" Connected2="Pad" Object2="13" SubObject2="1" Point2="0" PairSeparateTrace="-1">
+<Points>
+<Point Id="0" X="0.025" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2407,76 +2574,58 @@
 <Net Id="2" HiddenId="8" NetClass="0">
 <Name>PA0</Name>
 <Pads>
-<Item Comp="22" Pad="7" />
+<Item Comp="20" Pad="7" />
+<Item Comp="5" Pad="7" />
 <Item Comp="1" Pad="2" />
 <Item Comp="18" Pad="1" />
 <Item Comp="19" Pad="1" />
-<Item Comp="20" Pad="1" />
-<Item Comp="21" Pad="1" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="22" SubObject1="7" Point1="-1" Connected2="Pad" Object2="1" SubObject2="2" Point2="-1" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="20" SubObject1="7" Point1="-1" Connected2="Pad" Object2="5" SubObject2="7" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-10.135" Y="2.425" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.135" Y="4.955" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-10.135" Y="5.59" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-10.135" Y="6.225" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-<Point Id="4" X="-6.63" Y="9.73" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="5" X="5.7275" Y="9.73" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="6" X="9.2325" Y="6.225" Lay="1" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="3" PairSubPoint="0" />
-<Point Id="7" X="9.2325" Y="5.59" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="8" X="9.2325" Y="4.955" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="9" X="9.2325" Y="0.5925" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="10" X="3.04" Y="-5.6" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="11" X="0" Y="-5.6" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-10.13501" Y="2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-10.13501" Y="4.46999" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-6.35" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-6.35" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="1" Connected1="Pad" Object1="18" SubObject1="1" Point1="0" Connected2="Trace" Object2="2" SubObject2="0" Point2="7" PairSeparateTrace="-1">
+<Trace Id="1" Connected1="Pad" Object1="1" SubObject1="2" Point1="-1" Connected2="Pad" Object2="5" SubObject2="7" Point2="-1" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="9.2325" Y="5.59" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="1" X="9.2325" Y="5.59" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="0" X="0.00001" Y="-5.59999" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="5.35376" Y="-5.59999" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="9.04875" Y="-1.905" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="9.04875" Y="3.65125" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="1" PairSubPoint="0" />
+<Point Id="4" X="9.04875" Y="4.28625" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="5" X="9.04875" Y="4.92125" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="6" X="9.04875" Y="7.52176" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
+<Point Id="7" X="7.04551" Y="9.525" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="4" PairSubPoint="0" />
+<Point Id="8" X="-4.92125" Y="9.525" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="4" PairSubPoint="0" />
+<Point Id="9" X="-6.35" Y="10.95375" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="4" PairSubPoint="0" />
+<Point Id="10" X="-6.35" Y="11" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="2" Connected1="Pad" Object1="19" SubObject1="1" Point1="0" Connected2="Trace" Object2="2" SubObject2="0" Point2="8" PairSeparateTrace="-1">
+<Trace Id="2" Connected1="Pad" Object1="18" SubObject1="1" Point1="0" Connected2="Trace" Object2="2" SubObject2="1" Point2="4" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="9.2325" Y="4.955" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="1" X="9.2325" Y="4.955" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="0" X="9.04875" Y="4.28625" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
+<Point Id="1" X="9.04875" Y="4.28625" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="3" Connected1="Pad" Object1="20" SubObject1="1" Point1="0" Connected2="Trace" Object2="2" SubObject2="0" Point2="2" PairSeparateTrace="-1">
+<Trace Id="3" Connected1="Pad" Object1="19" SubObject1="1" Point1="0" Connected2="Trace" Object2="2" SubObject2="1" Point2="5" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-10.135" Y="5.59" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.135" Y="5.59" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="9.04875" Y="4.92125" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
+<Point Id="1" X="9.04875" Y="4.92125" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="4" Connected1="Pad" Object1="21" SubObject1="1" Point1="0" Connected2="Trace" Object2="2" SubObject2="0" Point2="1" PairSeparateTrace="-1">
+<Trace Id="4" Connected1="Pad" Object1="19" SubObject1="1" Point1="-1" Connected2="Pad" Object2="18" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-10.135" Y="4.955" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.135" Y="4.955" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="9.04875" Y="4.92125" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="9.04875" Y="4.28625" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="5" Connected1="Pad" Object1="20" SubObject1="1" Point1="-1" Connected2="Trace" Object2="2" SubObject2="0" Point2="3" PairSeparateTrace="-1">
+<Trace Id="5" Connected1="Pad" Object1="18" SubObject1="1" Point1="-1" Connected2="Trace" Object2="2" SubObject2="1" Point2="3" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-10.135" Y="5.59" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.135" Y="6.225" Lay="1" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
-</Points>
-</Trace>
-<Trace Id="6" Connected1="Pad" Object1="21" SubObject1="1" Point1="-1" Connected2="Pad" Object2="20" SubObject2="1" Point2="0" PairSeparateTrace="-1">
-<Points>
-<Point Id="0" X="-10.135" Y="4.955" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.135" Y="5.59" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-</Points>
-</Trace>
-<Trace Id="7" Connected1="Pad" Object1="19" SubObject1="1" Point1="-1" Connected2="Pad" Object2="18" SubObject2="1" Point2="0" PairSeparateTrace="-1">
-<Points>
-<Point Id="0" X="9.2325" Y="4.955" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="9.2325" Y="5.59" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-</Points>
-</Trace>
-<Trace Id="8" Connected1="Pad" Object1="18" SubObject1="1" Point1="-1" Connected2="Trace" Object2="2" SubObject2="0" Point2="6" PairSeparateTrace="-1">
-<Points>
-<Point Id="0" X="9.2325" Y="5.59" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="9.2325" Y="6.225" Lay="1" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="9.04875" Y="4.28625" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="9.04875" Y="3.65125" Lay="0" Width="0.3" ShieldGroup="-1" ViaStyle="0" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2484,24 +2633,25 @@
 <Net Id="3" HiddenId="2" NetClass="0">
 <Name>PA3</Name>
 <Pads>
-<Item Comp="5" Pad="2" />
+<Item Comp="20" Pad="5" />
 <Item Comp="9" Pad="1" />
-<Item Comp="22" Pad="5" />
+<Item Comp="5" Pad="5" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="5" SubObject1="2" Point1="-1" Connected2="Pad" Object2="9" SubObject2="1" Point2="0" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="20" SubObject1="5" Point1="-1" Connected2="Pad" Object2="9" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-3.81" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-3.81" Y="8.085" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-3.895" Y="8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-7.59501" Y="2.42501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-7.59501" Y="4.46999" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-3.81" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-1.785" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="1" Connected1="Pad" Object1="9" SubObject1="1" Point1="-1" Connected2="Pad" Object2="22" SubObject2="5" Point2="0" PairSeparateTrace="-1">
+<Trace Id="1" Connected1="Pad" Object1="5" SubObject1="5" Point1="-1" Connected2="Pad" Object2="9" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-3.895" Y="8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-3.895" Y="4.375" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-5.845" Y="2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="3" X="-7.595" Y="2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="0" X="-1.27" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-1.27" Y="9.8425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-1.785" Y="9.3275" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-1.785" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2509,19 +2659,16 @@
 <Net Id="4" HiddenId="4" NetClass="0">
 <Name>PA4</Name>
 <Pads>
-<Item Comp="5" Pad="3" />
-<Item Comp="22" Pad="6" />
+<Item Comp="20" Pad="6" />
+<Item Comp="5" Pad="6" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="5" SubObject1="3" Point1="-1" Connected2="Pad" Object2="22" SubObject2="6" Point2="0" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="20" SubObject1="6" Point1="-1" Connected2="Pad" Object2="5" SubObject2="6" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-1.27" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-3" Y="9.27" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-3" Y="4.3175" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-6.6825" Y="0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="4" X="-8.325" Y="0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
-<Point Id="5" X="-8.865" Y="1.175" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
-<Point Id="6" X="-8.865" Y="2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="2" PairSubPoint="0" />
+<Point Id="0" X="-8.86501" Y="2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-8.86501" Y="4.46999" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-3.81" Y="9.525" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-3.81" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2530,30 +2677,32 @@
 <Name>PA5</Name>
 <Pads>
 <Item Comp="6" Pad="1" />
-<Item Comp="22" Pad="4" />
-<Item Comp="5" Pad="5" />
+<Item Comp="20" Pad="4" />
+<Item Comp="5" Pad="2" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="6" SubObject1="1" Point1="-1" Connected2="Pad" Object2="22" SubObject2="4" Point2="0" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="6" SubObject1="1" Point1="-1" Connected2="Pad" Object2="20" SubObject2="4" Point2="0" PairSeparateTrace="-1">
 <Points>
 <Point Id="0" X="3" Y="-9.85" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="3" Y="-7.5" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="2.5" Y="-7" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="3" Y="-8.3975" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="1.6025" Y="-7" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 <Point Id="3" X="-6.5" Y="-7" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="4" X="-7.595" Y="-5.905" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="5" X="-7.595" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="4" X="-7.59499" Y="-5.90501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="5" X="-7.59499" Y="-2.42499" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="1" Connected1="Pad" Object1="22" SubObject1="4" Point1="-1" Connected2="Pad" Object2="5" SubObject2="5" Point2="0" PairSeparateTrace="-1">
+<Trace Id="1" Connected1="Pad" Object1="20" SubObject1="4" Point1="-1" Connected2="Pad" Object2="5" SubObject2="2" Point2="-1" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-7.595" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-7.595" Y="-1.05927" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-7.17073" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-6.0475" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="4" X="-1.92" Y="3.4925" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="5" X="2.97" Y="3.4925" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="6" X="3.81" Y="4.3325" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="7" X="3.81" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="7" PairSubPoint="0" />
+<Point Id="0" X="-7.59499" Y="-2.42499" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-7.59499" Y="-1.08624" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-7.14375" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-4.1275" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="4" X="-0.9525" Y="2.54" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="5" X="3.4925" Y="2.54" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="6" X="4.7625" Y="3.81" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="7" X="4.7625" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="5" PairSubPoint="0" />
+<Point Id="8" X="6.35" Y="9.8425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="9" X="6.35" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2562,31 +2711,30 @@
 <Name>PA6</Name>
 <Pads>
 <Item Comp="7" Pad="1" />
-<Item Comp="22" Pad="3" />
-<Item Comp="5" Pad="4" />
+<Item Comp="20" Pad="3" />
+<Item Comp="5" Pad="3" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="7" SubObject1="1" Point1="-1" Connected2="Pad" Object2="22" SubObject2="3" Point2="0" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="7" SubObject1="1" Point1="-1" Connected2="Pad" Object2="20" SubObject2="3" Point2="0" PairSeparateTrace="-1">
 <Points>
 <Point Id="0" X="0" Y="-9.85" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="0" Y="-8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-0.5" Y="-7.5" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="0" Y="-8.5725" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-1.0725" Y="-7.5" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 <Point Id="3" X="-7.5" Y="-7.5" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="4" X="-8.865" Y="-6.135" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="5" X="-8.865" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="4" X="-8.86499" Y="-6.13501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="5" X="-8.86499" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="1" Connected1="Pad" Object1="22" SubObject1="3" Point1="-1" Connected2="Pad" Object2="5" SubObject2="4" Point2="0" PairSeparateTrace="-1">
+<Trace Id="1" Connected1="Pad" Object1="20" SubObject1="3" Point1="-1" Connected2="Pad" Object2="5" SubObject2="3" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-8.865" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-8.865" Y="-1.04" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-7.825" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-6.365" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="4" X="-2.175" Y="4.19" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="5" X="2.3975" Y="4.19" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="6" X="2.8425" Y="4.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="7" X="2.8425" Y="9.4275" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="5" PairSubPoint="0" />
-<Point Id="8" X="1.27" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="7" PairSubPoint="0" />
+<Point Id="0" X="-8.86499" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-8.86499" Y="-1.08624" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-7.77875" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-4.445" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="4" X="-1.27" Y="3.175" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="5" X="2.8575" Y="3.175" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="6" X="3.81" Y="4.1275" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="7" X="3.81" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="7" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2595,17 +2743,32 @@
 <Name>PA7</Name>
 <Pads>
 <Item Comp="8" Pad="1" />
-<Item Comp="22" Pad="2" />
+<Item Comp="20" Pad="2" />
+<Item Comp="5" Pad="4" />
 </Pads>
 <Traces>
-<Trace Id="0" Connected1="Pad" Object1="8" SubObject1="1" Point1="-1" Connected2="Pad" Object2="22" SubObject2="2" Point2="0" PairSeparateTrace="-1">
+<Trace Id="0" Connected1="Pad" Object1="8" SubObject1="1" Point1="-1" Connected2="Pad" Object2="20" SubObject2="2" Point2="0" PairSeparateTrace="-1">
 <Points>
 <Point Id="0" X="-3" Y="-9.85" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-3" Y="-8.5" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-3.5" Y="-8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-3" Y="-8.7475" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-3.7475" Y="-8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 <Point Id="3" X="-8.5" Y="-8" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
-<Point Id="4" X="-10.135" Y="-6.365" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
-<Point Id="5" X="-10.135" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="4" X="-10.13499" Y="-6.36501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="5" X="-10.13499" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+</Points>
+</Trace>
+<Trace Id="1" Connected1="Pad" Object1="20" SubObject1="2" Point1="-1" Connected2="Pad" Object2="5" SubObject2="4" Point2="0" PairSeparateTrace="-1">
+<Points>
+<Point Id="0" X="-10.13499" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-10.13499" Y="-1.08624" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-8.41375" Y="0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-4.7625" Y="0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="4" X="-1.5875" Y="3.81" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="1" PairSubPoint="0" />
+<Point Id="5" X="2.2225" Y="3.81" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="6" X="2.8575" Y="4.445" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="3" PairSubPoint="0" />
+<Point Id="7" X="2.8575" Y="8.255" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="5" PairSubPoint="0" />
+<Point Id="8" X="1.27" Y="9.8425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="5" PairSubPoint="0" />
+<Point Id="9" X="1.27" Y="11" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="7" PairSubPoint="0" />
 </Points>
 </Trace>
 </Traces>
@@ -2616,7 +2779,7 @@
 <Item Comp="11" Pad="1" />
 <Item Comp="10" Pad="1" />
 <Item Comp="12" Pad="1" />
-<Item Comp="22" Pad="1" />
+<Item Comp="20" Pad="1" />
 <Item Comp="0" Pad="1" />
 <Item Comp="0" Pad="2" />
 <Item Comp="3" Pad="1" />
@@ -2625,32 +2788,34 @@
 <Traces>
 <Trace Id="0" Connected1="Pad" Object1="11" SubObject1="1" Point1="-1" Connected2="Pad" Object2="10" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-9.69" Y="0.75" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-9.69" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-10.96" Y="0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-10.96" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 <Trace Id="1" Connected1="Pad" Object1="10" SubObject1="1" Point1="-1" Connected2="Pad" Object2="12" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-9.69" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-9.69" Y="-0.75" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-10.96" Y="0" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-10.96" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="2" Connected1="Pad" Object1="22" SubObject1="1" Point1="-1" Connected2="Pad" Object2="12" SubObject2="1" Point2="-1" PairSeparateTrace="-1">
+<Trace Id="2" Connected1="Pad" Object1="20" SubObject1="1" Point1="-1" Connected2="Pad" Object2="12" SubObject2="1" Point2="-1" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-11.405" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-11.405" Y="-0.965" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-11.19" Y="-0.75" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="-9.69" Y="-0.75" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-11.40499" Y="-2.42501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-11.40499" Y="-0.96499" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="-11.075" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="-10.96" Y="-0.635" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 <Trace Id="3" Connected1="Pad" Object1="0" SubObject1="1" Point1="-1" Connected2="Pad" Object2="0" SubObject2="2" Point2="-1" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-10.96" Y="-0.4425" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-10.96" Y="-3.54" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="2" X="-4.5" Y="-10" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="3" X="4.5" Y="-10" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="4" X="11.01" Y="-3.49" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="5" X="11.01" Y="-0.4425" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="11.01" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="11.01" Y="-2.09647" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="2" X="4.1" Y="-9.00647" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="3" X="4.1" Y="-11.35563" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="4" X="3.45563" Y="-12" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="5" X="-3.45563" Y="-12" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="6" X="-10.96" Y="-4.49563" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="7" X="-10.96" Y="0" Lay="1" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
 <Trace Id="4" Connected1="Pad" Object1="3" SubObject1="1" Point1="-1" Connected2="Pad" Object2="2" SubObject2="1" Point2="0" PairSeparateTrace="-1">
@@ -2662,10 +2827,10 @@
 <Point Id="4" X="-10.19002" Y="-9.4" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
 </Trace>
-<Trace Id="5" Connected1="Pad" Object1="22" SubObject1="1" Point1="-1" Connected2="Pad" Object2="2" SubObject2="1" Point2="0" PairSeparateTrace="-1">
+<Trace Id="5" Connected1="Pad" Object1="20" SubObject1="1" Point1="-1" Connected2="Pad" Object2="2" SubObject2="1" Point2="0" PairSeparateTrace="-1">
 <Points>
-<Point Id="0" X="-11.405" Y="-2.425" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
-<Point Id="1" X="-11.405" Y="-6.535" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="0" X="-11.40499" Y="-2.42501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
+<Point Id="1" X="-11.40499" Y="-6.53501" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 <Point Id="2" X="-10.19002" Y="-7.74998" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 <Point Id="3" X="-10.19002" Y="-9.4" Lay="0" Width="0.3" ShieldGroup="-1" PairPoint="-1" PairSubPoint="0" />
 </Points>
@@ -2674,7 +2839,7 @@
 </Net>
 </Nets>
 <CopperPours>
-<CopperPour Id="0" NetId="8" Lay="1" Priority="0" Poured="Y" Type="Solid" Clearance="0.33" UseNetClearance="Y" BoardClearance="0.3" LineWidth="0.635" LineSpacing="0.635" MinimumArea="1" Spoke="4 spoke" SpokeWidth="0.5" ViaDirect="Y" SMD_Separate="Y" SMD_Spoke="4 spoke" SMD_SpokeWidth="0.3" RatlineMode="Automaticaly" SnapToBoard="N" IslandRegion="Y" IslandInternal="Y" IslandConnection="Y" RegionsDone="Y">
+<CopperPour Id="0" NetId="8" Lay="1" Priority="0" Poured="Y" Type="Solid" Clearance="0.3" UseNetClearance="Y" BoardClearance="0.3" LineWidth="0.45" LineSpacing="0.635" MinimumArea="1" Spoke="4 spoke" SpokeWidth="0.5" ViaDirect="Y" SMD_Separate="Y" SMD_Spoke="4 spoke" SMD_SpokeWidth="0.3" RatlineMode="Automaticaly" SnapToBoard="N" IslandRegion="N" IslandInternal="Y" IslandConnection="Y" RegionsDone="Y">
 <Points>
 <Point X="-10.98033" Y="-12.7" />
 <Point X="10.98033" Y="-12.7" />
@@ -2706,36 +2871,36 @@
 <Point X="-11.4393" Y="-12.6396" />
 </Points>
 </CopperPour>
-<CopperPour Id="1" NetId="1" Lay="0" Priority="0" Poured="Y" Type="Solid" Clearance="0.3" UseNetClearance="Y" BoardClearance="0.3" LineWidth="0.635" LineSpacing="0.635" MinimumArea="1" Spoke="4 spoke" SpokeWidth="0.5" ViaDirect="Y" SMD_Separate="Y" SMD_Spoke="4 spoke" SMD_SpokeWidth="0.3" RatlineMode="Automaticaly" SnapToBoard="N" IslandRegion="N" IslandInternal="Y" IslandConnection="Y" RegionsDone="Y">
+<CopperPour Id="1" NetId="1" Lay="0" Priority="0" Poured="Y" Type="Solid" Clearance="0.3" UseNetClearance="Y" BoardClearance="0.3" LineWidth="0.45" LineSpacing="0.635" MinimumArea="1" Spoke="4 spoke" SpokeWidth="0.5" ViaDirect="Y" SMD_Separate="Y" SMD_Spoke="4 spoke" SMD_SpokeWidth="0.3" RatlineMode="Automaticaly" SnapToBoard="Y" IslandRegion="N" IslandInternal="Y" IslandConnection="Y" RegionsDone="Y">
 <Points>
-<Point X="-10.98033" Y="-12.7" />
+<Point X="-10.98034" Y="-12.7" />
 <Point X="10.98033" Y="-12.7" />
-<Point X="11.43933" Y="-12.63957" />
-<Point X="11.8487" Y="-12.47" />
-<Point X="12.20027" Y="-12.20027" />
-<Point X="12.47" Y="-11.84873" />
-<Point X="12.6396" Y="-11.43933" />
-<Point X="12.70003" Y="-10.98037" />
-<Point X="12.7" Y="10.98033" />
-<Point X="12.63957" Y="11.43933" />
-<Point X="12.47" Y="11.8487" />
-<Point X="12.20027" Y="12.20023" />
-<Point X="11.84873" Y="12.46997" />
-<Point X="11.43933" Y="12.63953" />
+<Point X="11.43931" Y="-12.63956" />
+<Point X="11.84869" Y="-12.46999" />
+<Point X="12.20023" Y="-12.20024" />
+<Point X="12.46999" Y="-11.8487" />
+<Point X="12.63958" Y="-11.43933" />
+<Point X="12.70003" Y="-10.98036" />
+<Point X="12.7" Y="10.98034" />
+<Point X="12.63957" Y="11.43931" />
+<Point X="12.47" Y="11.84868" />
+<Point X="12.20025" Y="12.20022" />
+<Point X="11.84872" Y="12.46997" />
+<Point X="11.43934" Y="12.63954" />
 <Point X="10.98037" Y="12.69997" />
-<Point X="-10.98033" Y="12.7" />
-<Point X="-11.43933" Y="12.63957" />
-<Point X="-11.8487" Y="12.47" />
-<Point X="-12.20027" Y="12.20027" />
-<Point X="-12.47" Y="11.8487" />
-<Point X="-12.63957" Y="11.4393" />
-<Point X="-12.69997" Y="10.9803" />
+<Point X="-10.98034" Y="12.7" />
+<Point X="-11.43932" Y="12.63957" />
+<Point X="-11.8487" Y="12.46999" />
+<Point X="-12.20024" Y="12.20023" />
+<Point X="-12.46999" Y="11.84868" />
+<Point X="-12.63955" Y="11.4393" />
+<Point X="-12.69997" Y="10.98031" />
 <Point X="-12.7" Y="-10.98033" />
-<Point X="-12.63957" Y="-11.43933" />
-<Point X="-12.47" Y="-11.84873" />
-<Point X="-12.20023" Y="-12.20027" />
-<Point X="-11.84867" Y="-12.47003" />
-<Point X="-11.4393" Y="-12.6396" />
+<Point X="-12.63956" Y="-11.43932" />
+<Point X="-12.46998" Y="-11.8487" />
+<Point X="-12.20022" Y="-12.20025" />
+<Point X="-11.84867" Y="-12.47001" />
+<Point X="-11.43929" Y="-12.63959" />
 </Points>
 </CopperPour>
 </CopperPours>
@@ -2755,9 +2920,19 @@
 <Point X="4" Y="-4" />
 </Points>
 </Shape>
+<Shape Id="2" Type="Text" AllLayers="N" Layer="Top Silk" LayId="0" Angle="1.5708" HorzAlign="Center" VertAlign="Center" TextAlign="Left" Inverted="N" FontVector="Y" FontMono="N" FontSize="5" FontSizeFloat="5" FontWidth="-2" FontScale="1" LineSpacing="1.2" TextWidth="12.2085" TextHeight="4.93852">
+<Points>
+<Point X="9" Y="0" />
+</Points>
+<FontName>Tahoma</FontName>
+<TextLines>
+<TextLine>Designed in </TextLine>
+<TextLine>Ukraine</TextLine>
+</TextLines>
+</Shape>
 </Shapes>
 <Dimensions>
-<Dimension Id="0" Type="Vertical" X1="-6.35" Y1="11" X2="-11" Y2="13" XD="-16" YD="11" Layer="Top Dimension" NonSignal="0" Angle="0" ArrowSize="1" ExternalRadius="0" Units="Common" ShowUnits="N" Connected1="Pad" Object1="5" SubObject1="1" Point1="0" Connected2="Board Outline" Object2="0" SubObject2="0" Point2="7" FontVector="Y" FontMono="N" FontSize="4" FontSizeFloat="4" FontWidth="-2" FontScale="1" TextWidth="0" TextHeight="1.974">
+<Dimension Id="0" Type="Vertical" X1="6.35" Y1="11" X2="-11" Y2="13" XD="-16" YD="11" Layer="Top Dimension" NonSignal="0" Angle="0" ArrowSize="1" ExternalRadius="0" Units="Common" ShowUnits="N" Connected1="Pad" Object1="5" SubObject1="2" Point1="0" Connected2="Board Outline" Object2="0" SubObject2="0" Point2="7" FontVector="Y" FontMono="N" FontSize="4" FontSizeFloat="4" FontWidth="-2" FontScale="1" TextWidth="0" TextHeight="1.974">
 <FontName>Tahoma</FontName>
 <PointerText/>
 </Dimension>
@@ -2780,24 +2955,20 @@
 </Dimensions>
 <CopperPourFills>
 <Fill Id="0">
-<L>-12.08133 11.75083 -7.79187 11.75083 0 7.5697 11.75083 12.08157 11.75083 0 -12.2978 11.11917 -7.79187 11.11917 0 7.78663 11.11917 12.29803 11.11917 0 -12.31877 10.4875 -7.79187 10.4875 0 7.6932 10.4875 12.319 10.4875 0 -12.31877 9.85583 -7.79187 9.85583 0 7.18233 9.85583 12.319 9.85583 0 -12.31877 9.22417 -8.15873 9.22417 0 7.25617 9.22417 12.319 9.22417 0 -12.31877 8.5925 -8.79037 8.5925 0 -6.7443 8.5925 -2.73373 8.5925 0 2.7841 8.5925 5.84173 8.5925 0 7.88827 8.5925 12.319 8.5925 0 -12.31877 7.96083 -9.422 7.96083 0 -7.37593 7.96083 -4.3142 7.96083 0 4.3641 7.96083 6.47383 7.96083 0 8.5199 7.96083 12.319 7.96083 0 -12.31877 7.32917 -10.0541 7.32917 0 -8.00757 7.32917 -5.37697 7.32917 0 5.42687 7.32917 7.10547 7.32917 0 9.15153 7.32917 12.319 7.32917 0 -12.31877 6.6975 -10.87897 6.6975 0 -8.63967 6.6975 -6.19637 6.6975 0 6.24627 6.6975 7.7371 6.6975 0 9.9764 6.6975 12.319 6.6975 0 -12.31877 6.06583 -11.0116 6.06583 0 -9.25857 6.06583 -6.86037 6.06583 0 6.91027 6.06583 8.356 6.06583 0 10.10903 6.06583 12.319 6.06583 0 -12.31877 5.43417 -11.01203 5.43417 0 -9.25763 5.43417 -7.41133 5.43417 0 7.4617 5.43417 8.35507 5.43417 0 10.10993 5.43417 12.319 5.43417 0 -12.31877 4.8025 -11.01297 4.8025 0 -9.2572 4.8025 -7.87343 4.8025 0 7.92337 4.8025 8.35463 4.8025 0 10.1104 4.8025 12.319 4.8025 0 -12.31877 4.17083 -10.4661 4.17083 0 -9.80407 4.17083 -8.26127 4.17083 0 8.31117 4.17083 8.9015 4.17083 0 9.56353 4.17083 12.319 4.17083 0 -12.31877 3.53917 -8.58483 3.53917 0 8.6352 3.53917 12.319 3.53917 0 -12.31877 2.9075 -8.8519 2.9075 0 8.9018 2.9075 12.319 2.9075 0 -9.73297 2.27583 -9.06653 2.27583 0 9.11643 2.27583 9.78287 2.27583 0 -9.73297 1.64417 -9.23333 1.64417 0 9.28323 1.64417 9.78287 1.64417 0 -9.73297 1.0125 -9.3541 1.0125 0 9.404 1.0125 9.78287 1.0125 0 -9.73297 -1.51417 -9.40607 -1.51417 0 9.45597 -1.51417 9.78287 -1.51417 0 -9.73297 -2.14583 -9.31173 -2.14583 0 9.3621 -2.14583 9.78287 -2.14583 0 -9.73297 -2.7775 -9.17317 -2.7775 0 9.2231 -2.7775 9.78287 -2.7775 0 -9.73297 -3.40917 -8.98817 -3.40917 0 9.03807 -3.40917 9.78287 -3.40917 0 -12.31877 -4.04083 -8.75347 -4.04083 0 8.80337 -4.04083 12.319 -4.04083 0 -12.31877 -4.6725 -8.46497 -4.6725 0 8.5149 -4.6725 12.319 -4.6725 0 -12.31877 -5.30417 -8.1168 -5.30417 0 8.1667 -5.30417 12.319 -5.30417 0 -12.31877 -5.93583 -7.70117 -5.93583 0 7.75153 -5.93583 12.319 -5.93583 0 -12.31877 -6.5675 -7.2067 -6.5675 0 7.25663 -6.5675 7.8638 -6.5675 0 10.13637 -6.5675 12.319 -6.5675 0 -12.31877 -7.19917 -6.61473 -7.19917 0 11.01913 -7.19917 12.319 -7.19917 0 -12.31877 -7.83083 -5.89603 -7.83083 0 5.94593 -7.83083 6.54903 -7.83083 0 11.45113 -7.83083 12.319 -7.83083 0 -12.31877 -8.4625 -4.99597 -8.4625 0 5.04587 -8.4625 6.333 -8.4625 0 11.66717 -8.4625 12.319 -8.4625 0 -12.31877 -9.09417 -3.786 -9.09417 0 3.83637 -9.09417 6.2797 -9.09417 0 11.7205 -9.09417 12.319 -9.09417 0 -12.31877 -9.72583 -1.68647 -9.72583 0 1.73683 -9.72583 6.37903 -9.72583 0 11.62113 -9.72583 12.319 -9.72583 0 -12.31877 -10.3575 6.65063 -10.3575 0 11.34907 -10.3575 12.319 -10.3575 0 -12.31513 -10.98917 7.1729 -10.98917 0 10.82727 -10.98917 12.31537 -10.98917 0 -12.15743 -11.62083 8.49043 -11.62083 0 9.5093 -11.62083 12.15723 -11.62083 0 -11.4807 -12.2525 11.48047 -12.2525 0</L>
-<P r="0">-12.04573 2.626 -9.7965 2.626 -9.7965 -3.511 -12.1235 -3.511 -12.1235 2.626 -12.04573 2.626</P>
-<P r="0">9.92427 2.626 12.1735 2.626 12.1735 -3.511 9.8465 -3.511 9.8465 2.626 9.92427 2.626</P>
-<P r="0">9.4506 -0.6758 9.44197 -0.90887 9.42753 -1.14167 9.40737 -1.374 9.38147 -1.6058 9.34983 -1.83687 9.3125 -2.06707 9.26947 -2.2963 9.22077 -2.5244 9.16647 -2.7512 9.10657 -2.9766 9.0411 -3.20047 8.97013 -3.42263 8.8937 -3.64297 8.8118 -3.86137 8.72457 -4.07763 8.632 -4.2917 8.53413 -4.50343 8.4311 -4.71263 8.3229 -4.91927 8.20963 -5.12313 8.09137 -5.32413 7.96813 -5.52217 7.84007 -5.71707 7.70723 -5.90877 7.56967 -6.0971 7.4275 -6.282 7.2808 -6.4633 7.12967 -6.64093 6.97417 -6.81477 6.81443 -6.9847 6.65053 -7.15063 6.48257 -7.31247 6.31067 -7.47007 6.13493 -7.6234 5.95543 -7.77233 5.77233 -7.91677 5.5857 -8.05663 5.39567 -8.19187 5.20237 -8.32233 5.00587 -8.44797 4.80633 -8.56873 4.60387 -8.6845 4.3986 -8.79523 4.19067 -8.90087 3.98017 -9.0013 3.76727 -9.0965 3.55207 -9.18643 3.33473 -9.271 3.11533 -9.35017 2.89407 -9.42387 2.67103 -9.4921 2.4464 -9.55477 2.22027 -9.61187 1.9928 -9.66337 1.76413 -9.70923 1.5344 -9.7494 1.30373 -9.7839 1.07227 -9.81267 0.8402 -9.8357 0.6076 -9.85297 0.37467 -9.8645 0.1415 -9.87027 -0.0917 -9.87027 -0.32487 -9.8645 -0.5578 -9.85297 -0.7904 -9.83567 -1.02247 -9.81263 -1.25393 -9.78387 -1.4846 -9.74937 -1.71433 -9.70917 -1.943 -9.66333 -2.17047 -9.61183 -2.3966 -9.55473 -2.62123 -9.49203 -2.84427 -9.4238 -3.06553 -9.3501 -3.2849 -9.27093 -3.50227 -9.18637 -3.71747 -9.09643 -3.93037 -9.00123 -4.14087 -8.90077 -4.3488 -8.79513 -4.55403 -8.6844 -4.7565 -8.56863 -4.95603 -8.44787 -5.15253 -8.3222 -5.34583 -8.19173 -5.53587 -8.05653 -5.7225 -7.91667 -5.9056 -7.7722 -6.0851 -7.62327 -6.26083 -7.46993 -6.43273 -7.31233 -6.60067 -7.1505 -6.76457 -6.98457 -6.9243 -6.8146 -7.07977 -6.64077 -7.23093 -6.46317 -7.37763 -6.28183 -7.5198 -6.09697 -7.65733 -5.9086 -7.7902 -5.7169 -7.91827 -5.522 -8.04147 -5.32397 -8.15973 -5.12297 -8.273 -4.91907 -8.3812 -4.71247 -8.48423 -4.50323 -8.58207 -4.29153 -8.67463 -4.07747 -8.7619 -3.86117 -8.84377 -3.64277 -8.9202 -3.42243 -8.99117 -3.20027 -9.05663 -2.9764 -9.11653 -2.751 -9.17083 -2.5242 -9.2195 -2.2961 -9.26253 -2.06687 -9.29987 -1.83667 -9.3315 -1.6056 -9.3574 -1.3738 -9.37757 -1.14147 -9.39197 -0.90867 -9.40063 -0.6756 -9.4035 -0.4424 -9.4006 -0.2092 -9.39197 0.02387 -9.37753 0.25667 -9.35737 0.489 -9.33147 0.7208 -9.29983 0.95187 -9.2625 1.18207 -9.21947 1.4113 -9.17077 1.6394 -9.11647 1.8662 -9.05657 2.0916 -8.9911 2.31547 -8.92013 2.53763 -8.8437 2.75797 -8.7618 2.97637 -8.67457 3.19263 -8.582 3.4067 -8.48413 3.61843 -8.3811 3.82763 -8.2729 4.03427 -8.15963 4.23813 -8.04137 4.43913 -7.91813 4.63717 -7.79007 4.83207 -7.65723 5.02377 -7.51967 5.2121 -7.3775 5.397 -7.2308 5.5783 -7.07967 5.75593 -6.92417 5.92977 -6.76443 6.0997 -6.60053 6.26563 -6.43257 6.42747 -6.26067 6.58507 -6.08493 6.7384 -5.90543 6.88733 -5.72233 7.03177 -5.5357 7.17163 -5.34567 7.30687 -5.15237 7.43733 -4.95587 7.56297 -4.75633 7.68373 -4.55387 7.7995 -4.3486 7.91023 -4.14067 8.01587 -3.93017 8.1163 -3.71727 8.2115 -3.50207 8.30143 -3.28473 8.386 -3.06533 8.46517 -2.84407 8.53887 -2.62103 8.6071 -2.3964 8.66977 -2.17027 8.72687 -1.9428 8.77837 -1.71413 8.82423 -1.4844 8.8644 -1.25373 8.8989 -1.02227 8.92767 -0.7902 8.9507 -0.5576 8.96797 -0.32467 8.9795 -0.0915 8.98527 0.1417 8.98527 0.37487 8.9795 0.6078 8.96797 0.8404 8.95067 1.07247 8.92763 1.30393 8.89887 1.5346 8.86437 1.76433 8.82417 1.993 8.77833 2.22047 8.72683 2.4466 8.66973 2.67123 8.60703 2.89427 8.5388 3.11553 8.4651 3.3349 8.38593 3.55227 8.30137 3.76747 8.21143 3.98037 8.11623 4.19087 8.01577 4.3988 7.91013 4.60403 7.7994 4.8065 7.68363 5.00603 7.56287 5.20253 7.4372 5.39583 7.30673 5.58587 7.17153 5.7725 7.03167 5.9556 6.8872 6.1351 6.73827 6.31083 6.58493 6.48273 6.42733 6.65067 6.2655 6.81457 6.09957 6.9743 5.9296 7.12977 5.75577 7.28093 5.57817 7.42763 5.39683 7.5698 5.21197 7.70733 5.0236 7.8402 4.8319 7.96827 4.637 8.09147 4.43897 8.20973 4.23797 8.323 4.03407 8.4312 3.82747 8.53423 3.61823 8.63207 3.40653 8.72463 3.19247 8.8119 2.97617 8.89377 2.75777 8.9702 2.53743 9.04117 2.31527 9.10663 2.0914 9.16653 1.866 9.22083 1.6392 9.2695 1.4111 9.31253 1.18187 9.34987 0.95167 9.3815 0.7206 9.4074 0.4888 9.42757 0.25647 9.44197 0.02367 9.45063 -0.2094 9.4535 -0.4425 9.4506 -0.6758</P>
-<P r="0">11.64827 -9.23303 11.61787 -9.46297 11.56757 -9.68937 11.4977 -9.9105 11.40887 -10.12473 11.30167 -10.3304 11.17693 -10.52593 11.03567 -10.70987 10.8789 -10.8808 10.70783 -11.0374 10.52377 -11.17847 10.3281 -11.303 10.12233 -11.40997 9.908 -11.49863 9.68677 -11.56827 9.46033 -11.61833 9.23037 -11.6485 8.99867 -11.6585 8.76697 -11.64827 8.53703 -11.61787 8.31063 -11.56757 8.0895 -11.4977 7.87527 -11.40887 7.6696 -11.30167 7.47407 -11.17693 7.29013 -11.03567 7.1192 -10.8789 6.9626 -10.70783 6.82153 -10.52377 6.697 -10.3281 6.59003 -10.12233 6.50137 -9.908 6.43173 -9.68677 6.38167 -9.46033 6.3515 -9.23037 6.3415 -8.99867 6.35173 -8.76697 6.38213 -8.53703 6.43243 -8.31063 6.5023 -8.0895 6.59113 -7.87527 6.69833 -7.6696 6.82307 -7.47407 6.96433 -7.29013 7.1211 -7.1192 7.29217 -6.9626 7.47623 -6.82153 7.6719 -6.697 7.87767 -6.59003 8.092 -6.50137 8.31323 -6.43173 8.53967 -6.38167 8.76963 -6.3515 9.00133 -6.3415 9.23303 -6.35173 9.46297 -6.38213 9.68937 -6.43243 9.9105 -6.5023 10.12473 -6.59113 10.3304 -6.69833 10.52593 -6.82307 10.70987 -6.96433 10.8808 -7.1211 11.0374 -7.29217 11.17847 -7.47623 11.303 -7.6719 11.40997 -7.87767 11.49863 -8.092 11.56827 -8.31323 11.61833 -8.53967 11.6485 -8.76963 11.6585 -9 11.64827 -9.23303</P>
-<P r="0">-7.65073 12.3785 -4.9715 12.3785 -4.9715 11.74237 -4.95253 11.7713 -4.80573 11.9533 -4.6303 12.10787 -4.43127 12.23057 -4.21437 12.31787 -3.98583 12.36723 -3.75227 12.3773 -3.52033 12.34773 -3.29673 12.27937 -3.0879 12.17423 -2.89983 12.0353 -2.73797 11.8666 -2.60693 11.67293 -2.54243 11.53047 -2.52643 11.5671 -2.41253 11.7713 -2.26573 11.9533 -2.0903 12.10787 -1.89127 12.23057 -1.67437 12.31787 -1.44583 12.36723 -1.21227 12.3773 -0.98033 12.34773 -0.75673 12.27937 -0.5479 12.17423 -0.35983 12.0353 -0.19797 11.8666 -0.06693 11.67293 -0.00243 11.53047 0.01357 11.5671 0.12747 11.7713 0.27427 11.9533 0.4497 12.10787 0.64873 12.23057 0.86563 12.31787 1.09417 12.36723 1.32773 12.3773 1.55967 12.34773 1.78327 12.27937 1.9921 12.17423 2.18017 12.0353 2.34203 11.8666 2.47307 11.67293 2.53757 11.53047 2.55357 11.5671 2.66747 11.7713 2.81427 11.9533 2.9897 12.10787 3.18873 12.23057 3.40563 12.31787 3.63417 12.36723 3.86773 12.3773 4.09967 12.34773 4.32327 12.27937 4.5321 12.17423 4.72017 12.0353 4.88203 11.8666 5.01307 11.67293 5.07757 11.53047 5.09357 11.5671 5.20747 11.7713 5.35427 11.9533 5.5297 12.10787 5.72873 12.23057 5.94563 12.31787 6.17417 12.36723 6.40773 12.3773 6.63967 12.34773 6.86327 12.27937 7.0721 12.17423 7.26017 12.0353 7.42203 11.8666 7.55307 11.67293 7.6495 11.45993 7.70853 11.2337 7.7285 11 7.7088 10.76777 7.65 10.54147 7.55383 10.32837 7.423 10.1346 7.2613 9.9657 7.0734 9.82657 6.8647 9.7212 6.73567 9.6816 9.37623 7.0408 9.57367 6.98 9.77257 6.8533 9.9277 6.67567 10.0265 6.46157 10.061 6.2283 10.02837 5.99473 9.99357 5.91773 10.0265 5.82657 10.061 5.5933 10.02837 5.35973 9.99357 5.28273 10.0265 5.19157 10.061 4.9583 10.02837 4.72473 9.93123 4.50983 9.77753 4.33103 9.57967 4.20273 9.35367 4.1354 9.11783 4.13447 8.89133 4.2 8.69243 4.3267 8.5373 4.50433 8.4385 4.71843 8.404 4.9517 8.43663 5.18527 8.47143 5.26227 8.4385 5.35343 8.404 5.5867 8.43663 5.82027 8.47143 5.89727 8.4385 5.98843 8.4262 6.0716 5.4465 9.05147 -6.34917 9.0515 -9.3192 6.08127 -9.33913 5.99473 -9.37393 5.91773 -9.341 5.82657 -9.3065 5.5933 -9.33913 5.35973 -9.37393 5.28273 -9.341 5.19157 -9.3065 4.9583 -9.33913 4.72473 -9.43627 4.50983 -9.58997 4.33103 -9.78783 4.20273 -10.01383 4.1354 -10.24967 4.13447 -10.47617 4.2 -10.67507 4.3267 -10.8302 4.50433 -10.929 4.71843 -10.9635 4.9517 -10.93087 5.18527 -10.89607 5.26227 -10.929 5.35343 -10.9635 5.5867 -10.93087 5.82027 -10.89607 5.89727 -10.929 5.98843 -10.9635 6.2217 -10.93087 6.45527 -10.83373 6.67017 -10.68003 6.84897 -10.48217 6.97727 -10.28287 7.03663 -7.69813 9.6214 -7.7285 9.6215 -7.7285 12.3785 -7.65073 12.3785</P>
-<P r="0">-9.32813 6.07233 -9.33913 5.99473 -9.37393 5.91773 -9.32813 6.07233</P>
-<P r="0">-10.8961 5.91713 -10.929 5.98843 -10.9635 6.2217 -10.93087 6.45527 -10.83373 6.67017 -10.68003 6.84897 -10.48217 6.97727 -10.28287 7.03663</P>
-<P r="0">-10.95957 -12.3825 10.9595 -12.3825 11.35643 -12.33023 11.68863 -12.19263 11.97387 -11.97377 12.1927 -11.68857 12.3303 -11.3564 12.3825 -10.95977 12.3825 10.95953 12.33023 11.35643 12.19263 11.68863 11.9738 11.97383 11.68857 12.19267 11.35643 12.33023 10.95977 12.38243 -10.95953 12.3825 -11.35643 12.33023 -11.68863 12.19263 -11.97387 11.97377 -12.19267 11.68857 -12.33023 11.3564 -12.38243 10.95973 -12.3825 -10.95953 -12.33023 -11.35643 -12.19263 -11.68867 -11.97377 -11.97383 -11.6885 -12.19273 -11.35637 -12.3303 -10.95973 -12.38247</P>
-<S>-10.96 2.6251 -10.96 -3.5101 0.3 0 -12.12263 -0.4425 -9.79737 -0.4425 0.3 0 11.01 2.6251 11.01 -3.5101 0.3 0 9.84737 -0.4425 12.17263 -0.4425 0.3 0 -6.35 12.3776 -6.35 11 0.5 0 -7.7276 11 -6.35 11 0.5 0</S>
+<L>-12.00351 12.02833 -9.78462 12.02833 0 -7.99526 12.02833 -7.24458 12.02833 0 -5.45522 12.02833 -4.70455 12.02833 0 -2.91518 12.02833 -2.16495 12.02833 0 -0.37514 12.02833 0.37509 12.02833 0 2.1649 12.02833 2.91513 12.02833 0 4.70494 12.02833 5.45517 12.02833 0 7.24498 12.02833 7.53027 12.02833 0 10.24952 12.02833 12.00346 12.02833 0 -12.29223 11.58167 -10.13531 11.58167 0 10.26885 11.58167 12.29218 11.58167 0 -12.40781 11.135 -10.26231 11.135 0 10.26885 11.135 12.40776 11.135 0 -12.42978 10.68833 -10.23199 10.68833 0 10.26885 10.68833 12.43017 10.68833 0 -12.42978 10.24167 -10.03248 10.24167 0 -7.74741 10.24167 -7.49244 10.24167 0 10.26885 10.24167 12.43017 10.24167 0 -12.42978 9.795 -9.50733 9.795 0 -8.27255 9.795 -6.96729 9.795 0 10.14361 9.795 12.43017 9.795 0 -12.42978 9.34833 -5.61553 9.34833 0 8.09312 9.34833 12.43017 9.34833 0 -12.42978 8.90167 -2.82764 8.90167 0 8.5396 8.90167 12.43017 8.90167 0 -12.42978 8.455 -3.97417 8.455 0 8.98653 8.455 12.43017 8.455 0 -12.42978 8.00833 -4.81485 8.00833 0 9.43301 8.00833 12.43017 8.00833 0 -12.42978 7.56167 -5.49205 7.56167 0 9.67647 7.56167 12.43017 7.56167 0 -12.42978 7.115 -6.06158 7.115 0 9.67779 7.115 12.43017 7.115 0 -12.42978 6.66833 -6.55113 6.66833 0 9.67779 6.66833 12.43017 6.66833 0 -12.42978 6.22167 -6.97784 6.22167 0 9.67779 6.22167 12.43017 6.22167 0 -12.42978 5.775 -7.35313 5.775 0 9.67779 5.775 12.43017 5.775 0 -12.42978 5.32833 -7.6836 5.32833 0 9.70459 5.32833 12.43017 5.32833 0 -12.42978 4.88167 -7.97583 4.88167 0 9.82676 4.88167 12.43017 4.88167 0 -12.42978 4.435 -8.23292 4.435 0 9.8127 4.435 12.43017 4.435 0 -12.42978 3.98833 -8.45879 3.98833 0 9.76436 3.98833 12.43017 3.98833 0 -12.42978 3.54167 -8.65611 3.54167 0 9.81973 3.54167 12.43017 3.54167 0 -12.42978 3.095 -8.82574 3.095 0 9.57276 3.095 12.43017 3.095 0 -12.42978 2.64833 -12.07417 2.64833 0 -9.8458 2.64833 -8.97032 2.64833 0 9.02037 2.64833 9.89584 2.64833 0 12.12378 2.64833 12.43017 2.64833 0 -12.42978 2.20167 -12.07417 2.20167 0 -9.8458 2.20167 -9.09073 2.20167 0 9.14078 2.20167 9.89584 2.20167 0 12.12378 2.20167 12.43017 2.20167 0 -12.42978 1.755 -12.07417 1.755 0 -9.8458 1.755 -9.18741 1.755 0 9.23746 1.755 9.89584 1.755 0 12.12378 1.755 12.43017 1.755 0 -12.42978 1.30833 -12.07417 1.30833 0 -9.8458 1.30833 -9.26167 1.30833 0 9.31172 1.30833 9.89584 1.30833 0 12.12378 1.30833 12.43017 1.30833 0 -12.42978 0.86167 -12.07417 0.86167 0 -9.8458 0.86167 -9.31397 0.86167 0 9.36402 0.86167 9.89584 0.86167 0 12.12378 0.86167 12.43017 0.86167 0 -12.42978 0.415 -12.07417 0.415 0 -9.8458 0.415 -9.34473 0.415 0 9.39478 0.415 9.89584 0.415 0 12.12378 0.415 12.43017 0.415 0 -12.42978 -0.03167 -12.07417 -0.03167 0 -9.8458 -0.03167 -9.35396 -0.03167 0 9.40401 -0.03167 9.89584 -0.03167 0 12.12378 -0.03167 12.43017 -0.03167 0 -12.42978 -0.47833 -12.07417 -0.47833 0 -9.8458 -0.47833 -9.34166 -0.47833 0 9.3917 -0.47833 9.89584 -0.47833 0 12.12378 -0.47833 12.43017 -0.47833 0 -12.42978 -0.925 -12.07417 -0.925 0 -9.8458 -0.925 -9.30826 -0.925 0 9.35787 -0.925 9.89584 -0.925 0 12.12378 -0.925 12.43017 -0.925 0 -12.42978 -1.37167 -12.07417 -1.37167 0 -9.8458 -1.37167 -9.25245 -1.37167 0 9.3025 -1.37167 9.89584 -1.37167 0 12.12378 -1.37167 12.43017 -1.37167 0 -12.42978 -1.81833 -12.07417 -1.81833 0 -9.8458 -1.81833 -9.1751 -1.81833 0 9.22515 -1.81833 9.89584 -1.81833 0 12.12378 -1.81833 12.43017 -1.81833 0 -12.42978 -2.265 -12.07417 -2.265 0 -9.8458 -2.265 -9.07491 -2.265 0 9.12496 -2.265 9.89584 -2.265 0 12.12378 -2.265 12.43017 -2.265 0 -12.42978 -2.71167 -12.07417 -2.71167 0 -9.8458 -2.71167 -8.95142 -2.71167 0 9.00147 -2.71167 9.89584 -2.71167 0 12.12378 -2.71167 12.43017 -2.71167 0 -12.42978 -3.15833 -8.80333 -3.15833 0 8.85337 -3.15833 12.43017 -3.15833 0 -12.42978 -3.605 -8.62974 -3.605 0 8.67979 -3.605 12.43017 -3.605 0 -12.42978 -4.05167 -8.42891 -4.05167 0 8.47896 -4.05167 12.43017 -4.05167 0 -12.42978 -4.49833 -8.19864 -4.49833 0 8.24869 -4.49833 12.43017 -4.49833 0 -12.42978 -4.945 -7.93628 -4.945 0 7.98633 -4.945 12.43017 -4.945 0 -12.42978 -5.39167 -7.63921 -5.39167 0 7.68926 -5.39167 12.43017 -5.39167 0 -12.42978 -5.83833 -7.30259 -5.83833 0 7.35264 -5.83833 12.43017 -5.83833 0 -12.42978 -6.285 -6.92071 -6.285 0 6.97076 -6.285 12.43017 -6.285 0 -12.42978 -6.73167 -6.48609 -6.73167 0 6.53614 -6.73167 7.82558 -6.73167 0 10.17437 -6.73167 12.43017 -6.73167 0 -12.42978 -7.17833 -5.98599 -7.17833 0 6.03604 -7.17833 7.19365 -7.17833 0 10.8063 -7.17833 12.43017 -7.17833 0 -12.42978 -7.625 -5.40372 -7.625 0 5.45376 -7.625 6.8267 -7.625 0 11.17369 -7.625 12.43017 -7.625 0 -12.42978 -8.07167 -4.70762 -8.07167 0 4.75723 -8.07167 6.59731 -8.07167 0 11.40264 -8.07167 12.43017 -8.07167 0 -12.42978 -8.51833 -3.83575 -8.51833 0 3.8858 -8.51833 6.46723 -8.51833 0 11.53272 -8.51833 12.43017 -8.51833 0 -12.42978 -8.965 -2.61846 -8.965 0 2.66851 -8.965 6.42109 -8.965 0 11.57886 -8.965 12.43017 -8.965 0 -12.42978 -9.41167 6.45449 -9.41167 0 11.54546 -9.41167 12.43017 -9.41167 0 -12.42978 -9.85833 6.57094 -9.85833 0 11.42901 -9.85833 12.43017 -9.85833 0 -12.42978 -10.305 6.78276 -10.305 0 11.21719 -10.305 12.43017 -10.305 0 -12.42978 -10.75167 7.12377 -10.75167 0 10.87618 -10.75167 12.43017 -10.75167 0 -12.39946 -11.19833 7.69462 -11.19833 0 10.30533 -11.19833 12.39941 -11.19833 0 -12.26586 -11.645 12.26582 -11.645 0 -11.92705 -12.09167 11.927 -12.09167 0</L>
+<P r="0">10.016 2.974 12.079 2.974 12.079 -2.974 9.941 -2.974 9.941 2.974 10.016 2.974</P>
+<P r="0">-11.954 2.974 -9.891 2.974 -9.891 -2.974 -12.029 -2.974 -12.029 2.974 -11.954 2.974</P>
+<P r="0">11.52402 -9.2247 11.49428 -9.4469 11.44502 -9.66559 11.37663 -9.87908 11.28964 -10.08569 11.18472 -10.2838 11.06271 -10.47186 10.92456 -10.6484 10.77134 -10.81205 10.60426 -10.96151 10.42462 -11.09561 10.23384 -11.21332 10.0334 -11.31371 9.82487 -11.39599 9.60988 -11.45951 9.39012 -11.50379 9.16731 -11.52847 8.94319 -11.53336 8.71951 -11.51843 8.49803 -11.48378 8.28048 -11.4297 8.06856 -11.3566 7.86393 -11.26506 7.66819 -11.15579 7.48287 -11.02965 7.30942 -10.88762 7.14921 -10.73082 7.00348 -10.56048 6.87338 -10.37792 6.75992 -10.18457 6.664 -9.98196 6.58635 -9.77166 6.5276 -9.55532 6.48819 -9.33464 6.46845 -9.11134 6.46851 -8.88716 6.48839 -8.66387 6.52793 -8.44321 6.58681 -8.22691 6.66458 -8.01665 6.76063 -7.8141 6.8742 -7.62082 7.00441 -7.43834 7.15024 -7.26808 7.31055 -7.11138 7.48407 -6.96945 7.66947 -6.84342 7.86527 -6.73427 8.06996 -6.64285 8.28192 -6.56987 8.49951 -6.51592 8.72101 -6.48141 8.94469 -6.4666 9.16881 -6.47163 9.39161 -6.49644 9.61134 -6.54085 9.82629 -6.6045 10.03477 -6.68691 10.23515 -6.78741 10.42587 -6.90523 10.60542 -7.03945 10.77242 -7.18901 10.92554 -7.35274 11.06359 -7.52936 11.18549 -7.7175 11.29028 -7.91567 11.37715 -8.12233 11.44542 -8.33586 11.49455 -8.55458 11.52415 -8.77679 11.534 -9 11.52402 -9.2247</P>
+<P r="0">-5.04327 8.95392 -5.21733 9.02162 -5.3342 9.11205 -5.95362 9.73127 -6.06745 9.69627 -6.29185 9.66727 -6.51792 9.67661 -6.73916 9.72403 -6.9492 9.80815 -7.14201 9.92656 -7.31203 10.07585 -7.45437 10.25172 -7.56495 10.44913 -7.6179 10.59844 -7.63169 10.55704 -7.72465 10.35075 -7.85114 10.16315 -8.00751 9.99962 -8.18927 9.86487 -8.39119 9.76277 -8.60745 9.69627 -8.83185 9.66727 -9.05792 9.67661 -9.27916 9.72403 -9.4892 9.80815 -9.68201 9.92656 -9.85203 10.07585 -9.99437 10.25172 -10.10495 10.44913 -10.18057 10.66238 -10.21906 10.88534 -10.21932 11.1116 -10.18134 11.33465 -10.10621 11.54808 -9.99609 11.74573 -9.85415 11.92194 -9.68447 12.07162 -9.49194 12.19047 -9.28209 12.27508 -9.06096 12.323 -8.83492 12.33286 -8.61045 12.30438 -8.39403 12.23838 -8.19188 12.13674 -8.00981 12.00241 -7.85306 11.83924 -7.72615 11.65192 -7.63271 11.44585 -7.62158 11.40332 -7.56621 11.54808 -7.45609 11.74573 -7.31415 11.92194 -7.14447 12.07162 -6.95194 12.19047 -6.74209 12.27508 -6.52096 12.323 -6.29492 12.33286 -6.07045 12.30438 -5.85403 12.23838 -5.65188 12.13674 -5.46981 12.00241 -5.31306 11.83924 -5.18615 11.65192 -5.09271 11.44585 -5.08158 11.40332 -5.07779 11.40156 -5.02621 11.54808 -4.91609 11.74573 -4.77415 11.92194 -4.60447 12.07162 -4.41194 12.19047 -4.20209 12.27508 -3.98096 12.323 -3.75492 12.33286 -3.53045 12.30438 -3.31403 12.23838 -3.11188 12.13674 -2.92981 12.00241 -2.77306 11.83924 -2.64615 11.65192 -2.55271 11.44585 -2.54158 11.40332 -2.53779 11.40156 -2.48621 11.54808 -2.37609 11.74573 -2.23415 11.92194 -2.06447 12.07162 -1.87194 12.19047 -1.66209 12.27508 -1.44096 12.323 -1.21492 12.33286 -0.99045 12.30438 -0.77403 12.23838 -0.57188 12.13674 -0.38981 12.00241 -0.23306 11.83924 -0.10615 11.65192 -0.01271 11.44585 -0.00158 11.40332 0.00221 11.40156 0.05379 11.54808 0.16391 11.74573 0.30585 11.92194 0.47553 12.07162 0.66806 12.19047 0.87791 12.27508 1.09904 12.323 1.32508 12.33286 1.54955 12.30438 1.76597 12.23838 1.96812 12.13674 2.15019 12.00241 2.30694 11.83924 2.43385 11.65192 2.52729 11.44585 2.53842 11.40332 2.54221 11.40156 2.59379 11.54808 2.70391 11.74573 2.84585 11.92194 3.01553 12.07162 3.20806 12.19047 3.41791 12.27508 3.63904 12.323 3.86508 12.33286 4.08955 12.30438 4.30597 12.23838 4.50812 12.13674 4.69019 12.00241 4.84694 11.83924 4.97385 11.65192 5.06729 11.44585 5.07842 11.40332 5.08221 11.40156 5.13379 11.54808 5.24391 11.74573 5.38585 11.92194 5.55553 12.07162 5.74806 12.19047 5.95791 12.27508 6.17904 12.323 6.40508 12.33286 6.62955 12.30438 6.84597 12.23838 7.04812 12.13674 7.23019 12.00241 7.38694 11.83924 7.51385 11.65192 7.55592 11.55915 7.556 11.9 7.56247 11.97463 7.58167 12.04703 7.61303 12.11506 7.65562 12.17668 7.70818 12.23005 7.76913 12.2736 7.83666 12.30601 7.90876 12.32633 7.98335 12.33395 9.78964 12.334 9.858 12.32864 9.93069 12.31056 9.99919 12.28026 10.06146 12.23862 10.11564 12.1869 10.16013 12.12663 10.19359 12.05961 10.21502 11.98784 10.22379 11.91345 10.224 11.525 10.224 10.10036 10.21864 10.032 10.20056 9.95931 10.17026 9.89081 10.12862 9.82854 10.0769 9.77436 10.01663 9.72987 9.94961 9.69641 9.87784 9.67498 9.80345 9.66621 9.415 9.666 7.99036 9.666 7.92201 9.67136 7.84931 9.68944 7.78081 9.71974 7.71854 9.76138 7.66436 9.8131 7.61987 9.87337 7.58641 9.94039 7.56498 10.01216 7.5562 10.08655 7.556 10.42981 7.51535 10.35075 7.38886 10.16315 7.28701 10.05663 7.34159 10.02839 7.45847 9.93795 9.4617 7.93472 9.57087 7.7834 9.62674 7.60519 9.63275 7.30505 9.63275 5.36597 9.66645 5.31774 9.75313 5.12765 9.78275 4.92125 9.7529 4.71407 9.70632 4.61221 9.75313 4.49265 9.78275 4.28625 9.7529 4.07907 9.70632 3.97721 9.75313 3.85765 9.78275 3.65125 9.7529 3.44407 9.66601 3.25408 9.52911 3.09626 9.35329 2.98341 9.15281 2.92466 8.94389 2.92478 8.88302 2.94269 8.88463 2.93599 8.90572 2.87339 8.97231 2.65879 9.03372 2.44265 9.08991 2.22509 9.14084 2.00624 9.18649 1.78623 9.22683 1.56519 9.26184 1.34323 9.2915 1.1205 9.31579 0.89712 9.33469 0.67322 9.3482 0.44893 9.3563 0.22438 9.359 0 9.35629 -0.22498 9.34817 -0.44953 9.33465 -0.67382 9.31573 -0.89772 9.29143 -1.1211 9.26176 -1.34382 9.22673 -1.56577 9.18638 -1.78682 9.14071 -2.00683 9.08976 -2.22567 9.03356 -2.44322 8.97214 -2.65936 8.90554 -2.87396 8.83378 -3.08689 8.75692 -3.29804 8.67501 -3.50727 8.58808 -3.71447 8.49618 -3.91952 8.39938 -4.12229 8.29773 -4.32268 8.19128 -4.52056 8.0801 -4.71582 7.96425 -4.90835 7.8438 -5.09804 7.71882 -5.28477 7.58938 -5.46843 7.45555 -5.64893 7.31742 -5.82616 7.17507 -6.00001 7.02857 -6.17038 6.87801 -6.33718 6.72348 -6.5003 6.56507 -6.65966 6.40287 -6.81515 6.23697 -6.9667 6.06748 -7.11421 5.89448 -7.2576 5.71808 -7.39678 5.53838 -7.53168 5.35549 -7.66221 5.1695 -7.7883 4.98054 -7.90988 4.7887 -8.02687 4.59411 -8.13922 4.39686 -8.24684 4.19708 -8.34969 3.99489 -8.44769 3.79039 -8.54081 3.58371 -8.62897 3.37497 -8.71213 3.16429 -8.79025 2.95179 -8.86326 2.73759 -8.93115 2.52182 -8.99386 2.30461 -9.05135 2.08607 -9.1036 1.86634 -9.15058 1.64554 -9.19225 1.4238 -9.22859 1.20125 -9.25959 0.97802 -9.28522 0.75424 -9.30547 0.53004 -9.32033 0.30554 -9.32978 0.08088 -9.33383 -0.14382 -9.33247 -0.36841 -9.32571 -0.59278 -9.31353 -0.81679 -9.29596 -1.04031 -9.27301 -1.26321 -9.24468 -1.48537 -9.21099 -1.70665 -9.17197 -1.92693 -9.12762 -2.14607 -9.07799 -2.36396 -9.0231 -2.58047 -8.96298 -2.79546 -8.89767 -3.00882 -8.8272 -3.22042 -8.75162 -3.43015 -8.67096 -3.63787 -8.58528 -3.84346 -8.49462 -4.04682 -8.39904 -4.24781 -8.29859 -4.44633 -8.19334 -4.64226 -8.08333 -4.83548 -7.96864 -5.02589 -7.84934 -5.21337 -7.72548 -5.39781 -7.59715 -5.57911 -7.46442 -5.75716 -7.32735 -5.93187 -7.18605 -6.10312 -7.04058 -6.27082 -6.89103 -6.43487 -6.73748 -6.59518 -6.58003 -6.75165 -6.41877 -6.90419 -6.25379 -7.05272 -6.08518 -7.19715 -5.91305 -7.33739 -5.73749 -7.47336 -5.55861 -7.60499 -5.3765 -7.7322 -5.19128 -7.85491 -5.00305 -7.97306 -4.81192 -8.08657 -4.61801 -8.19538 -4.42141 -8.29943 -4.22226 -8.39865 -4.02066 -8.49299 -3.81672 -8.5824 -3.61058 -8.66681 -3.40234 -8.74619 -3.19214 -8.82049 -2.98008 -8.88966 -2.76629 -8.95367 -2.55091 -9.01247 -2.33404 -9.06603 -2.11582 -9.11433 -1.89638 -9.15733 -1.67583 -9.19501 -1.45432 -9.22734 -1.23196 -9.25432 -1.00889 -9.27591 -0.78523 -9.29212 -0.56112 -9.30293 -0.33668 -9.30833 -0.11205 -9.30832 0.11265 -9.3029 0.33728 -9.29208 0.56171 -9.27586 0.78582 -9.25425 1.00948 -9.22726 1.23255 -9.19491 1.4549 -9.15722 1.67642 -9.11421 1.89696 -9.0659 2.1164 -9.01232 2.33462 -8.9535 2.55148 -8.88948 2.76686 -8.8203 2.98064 -8.74599 3.1927 -8.6666 3.4029 -8.58217 3.61113 -8.49275 3.81727 -8.39839 4.02119 -8.29916 4.22279 -8.1951 4.42194 -8.08627 4.61853 -7.97275 4.81243 -7.85459 5.00356 -7.73187 5.19178 -7.60465 5.37699 -7.47301 5.55909 -7.33702 5.73796 -7.19677 5.91351 -7.05233 6.08563 -6.90379 6.25423 -6.75124 6.4192 -6.59476 6.58046 -6.43444 6.73789 -6.27038 6.89143 -6.10267 7.04097 -5.93141 7.18643 -5.7567 7.32772 -5.57863 7.46477 -5.39733 7.5975 -5.21287 7.72582 -5.02539 7.84966 -4.83497 7.96895 -4.64174 8.08363 -4.44581 8.19362 -4.24728 8.29887 -4.04628 8.3993 -3.84292 8.49487 -3.63732 8.58551 -3.42959 8.67118 -3.21987 8.75182 -3.00826 8.82739 -2.79489 8.89785 -2.65275 8.94102 -4.92076 8.941 -5.04327 8.95392</P>
+<P r="0">-10.96567 -12.475 10.96553 -12.475 11.38066 -12.42035 11.73521 -12.27347 12.03979 -12.0398 12.27345 -11.73528 12.42038 -11.3806 12.47505 -10.96546 12.475 10.96552 12.42035 11.38066 12.27347 11.73521 12.0398 12.03974 11.73528 12.27342 11.38062 12.42031 10.96546 12.47499 -10.96552 12.475 -11.38066 12.42035 -11.73521 12.27347 -12.03979 12.0398 -12.27344 11.73526 -12.42035 11.38059 -12.47499 10.96543 -12.475 -10.96553 -12.42035 -11.38066 -12.27347 -11.73524 -12.03978 -12.03977 -11.73522 -12.27348 -11.38058 -12.42038 -10.96544 -12.47502</P>
+<S>11.01 2.97312 11.01 -2.97312 0.3 0 9.94059 0 12.07941 0 0.3 0 -10.96 2.97312 -10.96 -2.97312 0.3 0 -12.02941 0 -9.89059 0 0.3 0 8.89 12.3347 8.89 9.6653 0.5 0 8.89 11 10.2247 11 0.5 0</S>
 </Fill>
 <Fill Id="1">
-<L>-12.08133 11.75083 -7.79097 11.75083 4 7.56833 11.75083 12.08157 11.75083 4 -12.2978 11.11917 -7.79097 11.11917 4 7.78573 11.11917 12.29803 11.11917 4 -12.31877 10.4875 -7.79097 10.4875 4 7.6923 10.4875 12.319 10.4875 4 -12.31877 9.85583 -7.79097 9.85583 4 4.64073 9.85583 5.51953 9.85583 4 7.1805 9.85583 12.319 9.85583 4 -12.31877 9.22417 -4.55117 9.22417 4 4.55097 9.22417 12.319 9.22417 4 -12.31877 8.5925 -4.96453 8.5925 4 4.55097 8.5925 12.319 8.5925 4 -12.31877 7.96083 -4.9759 7.96083 4 4.55097 7.96083 12.319 7.96083 4 -12.31877 7.32917 -4.94673 7.32917 4 4.55097 7.32917 12.319 7.32917 4 -12.31877 6.6975 -10.87807 6.6975 4 -9.39207 6.6975 -4.63593 6.6975 4 4.55097 6.6975 8.4895 6.6975 4 9.9755 6.6975 12.319 6.6975 4 -12.31877 6.06583 -11.01067 6.06583 4 -9.25947 6.06583 -4.63593 6.06583 4 4.55097 6.06583 8.3569 6.06583 4 10.1081 6.06583 12.319 6.06583 4 -12.31877 5.43417 -11.01113 5.43417 4 -9.259 5.43417 -4.63593 5.43417 4 4.55097 5.43417 8.35643 5.43417 4 10.10857 5.43417 12.319 5.43417 4 -12.31877 4.8025 -11.01203 4.8025 4 -9.2581 4.8025 -4.63593 4.8025 4 4.55097 4.8025 8.35553 4.8025 4 10.10947 4.8025 12.319 4.8025 4 -12.31877 4.17083 -10.8758 4.17083 4 -9.3939 4.17083 -5.12083 4.17083 4 4.53137 4.17083 8.49133 4.17083 4 9.97367 4.17083 12.319 4.17083 4 -6.72013 3.53917 -5.75247 3.53917 4 4.03827 3.53917 8.49133 3.53917 4 9.97367 3.53917 12.319 3.53917 4 3.37517 2.9075 8.49133 2.9075 4 9.97367 2.9075 12.319 2.9075 4 -2.115 2.27583 8.49133 2.27583 4 9.97367 2.27583 12.319 2.27583 4 -2.74663 1.64417 8.49133 1.64417 4 9.97367 1.64417 12.319 1.64417 4 -3.37827 1.0125 8.49133 1.0125 4 9.97367 1.0125 12.319 1.0125 4 -12.31877 0.38083 -10.4939 0.38083 4 -4.00993 0.38083 7.99913 0.38083 4 9.9395 0.38083 12.319 0.38083 4 -12.31877 -0.25083 -11.7116 -0.25083 4 -4.64157 -0.25083 7.3675 -0.25083 4 9.41087 -0.25083 12.319 -0.25083 4 -5.2732 -0.8825 6.73587 -0.8825 4 8.7792 -0.8825 12.319 -0.8825 4 -6.67547 -1.51417 6.10423 -1.51417 4 8.14757 -1.51417 12.319 -1.51417 4 -6.6741 -2.14583 5.4726 -2.14583 4 7.51593 -2.14583 12.319 -2.14583 4 -6.6741 -2.7775 4.84093 -2.7775 4 6.8843 -2.7775 12.319 -2.7775 4 -6.68413 -3.40917 4.2093 -3.40917 4 6.25263 -3.40917 12.319 -3.40917 4 -6.85413 -4.04083 3.57767 -4.04083 4 5.621 -4.04083 12.319 -4.04083 4 -6.85413 -4.6725 -2.5911 -4.6725 4 2.59087 -4.6725 2.94603 -4.6725 4 4.9889 -4.6725 12.319 -4.6725 4 -6.85413 -5.30417 -2.5911 -5.30417 4 4.35727 -5.30417 12.319 -5.30417 4 -6.5424 -5.93583 -2.5911 -5.93583 4 3.72563 -5.93583 12.319 -5.93583 4 3.08897 -6.5675 7.9431 -6.5675 4 10.05663 -6.5675 12.319 -6.5675 4 -12.31877 -7.19917 -11.76263 -7.19917 4 3.6705 -7.19917 7.02297 -7.19917 4 10.97673 -7.19917 12.319 -7.19917 4 -12.31877 -7.83083 -11.131 -7.83083 4 0.71963 -7.83083 2.2588 -7.83083 4 3.74113 -7.83083 6.58367 -7.83083 4 11.4165 -7.83083 12.319 -7.83083 4 -12.31877 -8.4625 -11.1907 -8.4625 4 -2.25993 -8.4625 -0.74083 -8.4625 4 0.74107 -8.4625 2.2588 -8.4625 4 3.74113 -8.4625 6.36443 -8.4625 4 11.63527 -8.4625 12.319 -8.4625 4 -12.31877 -9.09417 -11.5161 -9.09417 4 -6.3642 -9.09417 -4.3411 -9.09417 4 -1.6588 -9.09417 -1.34103 -9.09417 4 1.3408 -9.09417 1.65903 -9.09417 4 4.34087 -9.09417 6.31067 -9.09417 4 11.6895 -9.09417 12.319 -9.09417 4 -12.31877 -9.72583 -11.51563 -9.72583 4 -6.3642 -9.72583 -4.3411 -9.72583 4 -1.6588 -9.72583 -1.34103 -9.72583 4 1.3408 -9.72583 1.65903 -9.72583 4 4.34087 -9.72583 6.4114 -9.72583 4 11.58877 -9.72583 12.319 -9.72583 4 -12.31877 -10.3575 -11.3812 -10.3575 4 -6.49867 -10.3575 -4.3411 -10.3575 4 -1.6588 -10.3575 -1.34103 -10.3575 4 1.3408 -10.3575 1.65903 -10.3575 4 4.34087 -10.3575 6.68663 -10.3575 4 11.31307 -10.3575 12.319 -10.3575 4 -12.31513 -10.98917 -11.5161 -10.98917 4 -6.3642 -10.98917 -4.3411 -10.98917 4 -1.6588 -10.98917 -1.34103 -10.98917 4 1.3408 -10.98917 1.65903 -10.98917 4 4.34087 -10.98917 7.21987 -10.98917 4 10.7803 -10.98917 12.3149 -10.98917 4 -12.15743 -11.62083 -11.48557 -11.62083 4 -6.39473 -11.62083 -4.3411 -11.62083 4 -1.6588 -11.62083 -1.34103 -11.62083 4 1.3408 -11.62083 1.65903 -11.62083 4 4.34087 -11.62083 8.74927 -11.62083 4 9.25043 -11.62083 12.15723 -11.62083 4 -11.4807 -12.2525 11.48047 -12.2525 4</L>
-<P r="4">11.61713 -9.23303 11.5863 -9.46343 11.53523 -9.6902 11.4643 -9.91153 11.3741 -10.12577 11.26533 -10.3312 11.1388 -10.5262 10.99557 -10.70927 10.83667 -10.87893 10.66343 -11.0339 10.47717 -11.17297 10.27933 -11.295 10.0715 -11.3991 9.85527 -11.4844 9.63237 -11.55027 9.4045 -11.59617 9.17347 -11.62177 8.94107 -11.62683 8.70913 -11.61137 8.47947 -11.57543 8.2539 -11.51933 8.03417 -11.44353 7.82197 -11.34863 7.61903 -11.23533 7.42687 -11.10453 7.24703 -10.95723 7.0809 -10.79467 6.9298 -10.61803 6.7949 -10.42873 6.67727 -10.22827 6.5778 -10.01817 6.4973 -9.8001 6.43637 -9.57577 6.3955 -9.34697 6.37503 -9.1154 6.3751 -8.88297 6.39573 -8.65143 6.43673 -8.42263 6.49777 -8.19837 6.57843 -7.98033 6.678 -7.7703 6.79577 -7.5699 6.9308 -7.3807 7.082 -7.20417 7.24823 -7.04167 7.42817 -6.8945 7.6204 -6.76383 7.82343 -6.65067 8.03567 -6.55587 8.25547 -6.4802 8.48107 -6.42427 8.71073 -6.38847 8.9427 -6.37313 9.17507 -6.37833 9.4061 -6.40407 9.63393 -6.45013 9.8568 -6.51613 10.07297 -6.60157 10.28077 -6.7058 10.4785 -6.82797 10.6647 -6.96713 10.83783 -7.1222 10.9966 -7.29197 11.13973 -7.47513 11.26613 -7.6702 11.3748 -7.8757 11.46487 -8.08997 11.53567 -8.31137 11.5866 -8.53817 11.6173 -8.7686 11.6275 -9 11.61713 -9.23303</P>
-<P r="4">-11.2543 -10.27647 -11.30323 -10.33697 -11.34583 -10.402 -11.38173 -10.47097 -11.41057 -10.54317 -11.43203 -10.6179 -11.44593 -10.6944 -11.45213 -10.77197 -11.4525 -10.9399 -11.45247 -11.40407 -11.45057 -11.45963 -11.44123 -11.5368 -11.42423 -11.61267 -11.39973 -11.68647 -11.368 -11.75743 -11.32937 -11.8249 -11.28417 -11.88813 -11.23287 -11.94657 -11.176 -11.99957 -11.1141 -12.04663 -11.04783 -12.08727 -10.97783 -12.1211 -10.9048 -12.14777 -10.82947 -12.167 -10.7526 -12.17863 -10.67497 -12.1825 -9.70497 -12.1825 -9.63467 -12.1793 -9.5577 -12.1684 -9.4822 -12.1499 -9.4089 -12.1239 -9.3386 -12.09077 -9.27193 -12.05073 -9.2096 -12.00427 -9.15223 -11.9518 -9.1004 -11.89387 -9.0546 -11.83103 -9.0153 -11.76397 -8.9829 -11.6933 -8.96937 -11.65683 -8.9577 -11.61973 -8.9479 -11.5821 -8.94 -11.544 -8.9301 -11.59023 -8.9199 -11.62777 -8.90783 -11.66473 -8.87823 -11.73663 -8.8416 -11.8052 -8.7983 -11.86977 -8.74877 -11.9297 -8.6935 -11.98437 -8.63303 -12.03327 -8.56803 -12.07587 -8.49907 -12.11177 -8.42687 -12.14057 -8.35213 -12.16207 -8.27563 -12.17597 -8.19807 -12.18217 -8.0636 -12.1825 -7.20743 -12.1825 -7.1504 -12.1806 -7.07323 -12.17127 -6.99737 -12.15427 -6.92357 -12.12977 -6.8526 -12.09807 -6.78513 -12.0594 -6.7219 -12.0142 -6.66347 -11.9629 -6.61047 -11.90603 -6.5634 -11.84413 -6.52273 -11.77787 -6.4889 -11.70787 -6.46223 -11.63483 -6.443 -11.55953 -6.43137 -11.48263 -6.4275 -11.405 -6.4275 -10.795 -6.42813 -10.76353 -6.43517 -10.6861 -6.4499 -10.60977 -6.47217 -10.53527 -6.50177 -10.46337 -6.5384 -10.3948 -6.5817 -10.33023 -6.64893 -10.2484 -6.51563 -10.06457 -6.44113 -9.84987 -6.4275 -9.70433 -6.4275 -9.09603 -6.4318 -9.01323 -6.48853 -8.79313 -6.54893 -8.6775 -3.7805 -8.67763 -3.6775 -8.78063 -3.67753 -8.8225 -4.2775 -8.8225 -4.2775 -12.1775 -1.7225 -12.1775 -1.7225 -8.8225 -2.3225 -8.8223 -2.3225 -8.50067 -2.33087 -8.39383 -2.3964 -8.19233 -2.40427 -8.1775 -0.7805 -8.17763 -0.6775 -8.2805 -0.67753 -8.8225 -1.2775 -8.8225 -1.2775 -12.1775 1.2775 -12.1775 1.2775 -8.8225 0.6775 -8.82257 0.6775 -8.00067 0.66913 -7.8938 0.6036 -7.69233 0.59587 -7.6775 2.2195 -7.67763 2.3225 -7.78047 2.32247 -8.8225 1.7225 -8.8225 1.7225 -12.1775 4.2775 -12.1775 4.2775 -8.8225 3.6775 -8.8226 3.6775 -7.5007 3.66913 -7.39383 3.6036 -7.19233 3.47907 -7.02093 2.97943 -6.5213 2.89807 -6.45177 2.70927 -6.35563 2.5275 -6.32307 2.52733 -6.2775 3.041 -6.2775 3.25023 -6.24407 3.43903 -6.1475 3.51933 -6.0788 9.71227 0.11413 9.83657 0.28573 9.9018 0.4875 9.91 0.59303 9.91 4.4866 9.93027 4.51013 10.02733 4.72473 10.06 4.958 10.02563 5.191 9.99233 5.2824 10.02733 5.35973 10.06 5.593 10.02563 5.826 9.99233 5.9174 10.02733 5.99473 10.06 6.228 10.02563 6.461 9.927 6.6749 9.77213 6.85233 9.57353 6.97897 9.3473 7.0445 9.11177 7.04363 8.88603 6.97647 8.68833 6.8484 8.53473 6.66987 8.43767 6.45527 8.405 6.222 8.43937 5.989 8.47267 5.8976 8.43767 5.82027 8.405 5.587 8.43937 5.354 8.47267 5.2626 8.43767 5.18527 8.405 4.952 8.43937 4.719 8.538 4.5051 8.555 4.47993 8.55517 0.8733 2.75943 -4.9225 2.5275 -4.92253 2.5275 -4.4725 -2.5275 -4.4725 -2.5273 -6.3225 -6.21937 -6.3225 -6.9175 -5.62457 -6.9175 -3.80917 -6.7658 -3.48657 -6.7375 -3.28943 -6.7375 -1.56 -6.73827 -1.5273 -6.78143 -1.31647 -6.78273 -1.3125 -6.04803 -1.3125 -5.94133 -1.30413 -5.73983 -1.2386 -5.56843 -1.11407 -1.63933 2.815 2.96933 2.815 3.07617 2.82337 3.27767 2.8889 3.44907 3.01343 4.28867 3.85303 4.35823 3.93443 4.45437 4.12323 4.4875 4.3325 4.4873 9.8044 4.53273 9.82733 4.72053 9.96633 4.8821 10.1351 5.01287 10.3287 5.0803 10.4672 5.09487 10.43243 5.129 10.36233 5.167 10.29427 5.20883 10.22847 5.2543 10.16513 5.3033 10.1045 5.35563 10.0467 5.41117 9.992 5.4697 9.9405 5.53107 9.89237 5.59503 9.84783 5.66143 9.80697 5.73003 9.7699 5.8006 9.7368 5.87297 9.70773 5.94683 9.68283 6.022 9.66213 6.0982 9.6457 6.17523 9.63363 6.2528 9.62593 6.3307 9.62263 6.40867 9.62373 6.48643 9.62927 6.56377 9.6392 6.6404 9.65347 6.71613 9.67203 6.79067 9.6949 6.8638 9.7219 6.93527 9.75303 7.0049 9.78813 7.0724 9.82713 7.1376 9.86987 7.20027 9.91623 7.26023 9.96607 7.31727 10.01923 7.3712 10.07553 7.42187 10.13477 7.4691 10.1968 7.51273 10.2614 7.55267 10.32837 7.58873 10.3975 7.62083 10.46853 7.64887 10.5413 7.67277 10.6155 7.6924 10.69097 7.70773 10.7674 7.7187 10.84457 7.7253 10.92227 7.7275 11.0002 7.72527 11.07813 7.71867 11.1558 7.70767 11.233 7.6923 11.30943 7.67263 11.38487 7.64873 11.4591 7.6207 11.53183 7.58857 11.60287 7.55247 11.67197 7.51253 11.73893 7.46887 11.8035 7.42163 11.86553 7.37093 11.92477 7.317 11.98103 7.25993 12.03417 7.19997 12.084 7.13727 12.13037 7.07207 12.1731 7.00453 12.21207 6.93493 12.24713 6.86343 12.27823 6.7903 12.30523 6.71573 12.32807 6.64003 12.34663 6.56337 12.36087 6.48603 12.37077 6.40827 12.37627 6.3303 12.37737 6.25243 12.37403 6.17483 12.36633 6.09783 12.35423 6.0216 12.3378 5.94643 12.31707 5.87257 12.29213 5.80023 12.26303 5.72967 12.22993 5.66107 12.19287 5.5947 12.15197 5.53073 12.1074 5.4694 12.05927 5.41087 12.00773 5.35537 11.953 5.30303 11.8952 5.25407 11.83453 5.20863 11.7712 5.1668 11.7054 5.1288 11.63733 5.0947 11.5672 5.07767 11.52783 5.0123 11.6723 4.88137 11.86583 4.71963 12.03443 4.53173 12.1733 4.32307 12.2784 4.09963 12.3467 3.86787 12.3763 3.63443 12.36627 3.40607 12.31693 3.18933 12.22973 2.99043 12.10717 2.8151 11.95273 2.6684 11.77087 2.55453 11.56687 2.53767 11.52783 2.4723 11.6723 2.34137 11.86583 2.17963 12.03443 1.99173 12.1733 1.78307 12.2784 1.55963 12.3467 1.32787 12.3763 1.09443 12.36627 0.86607 12.31693 0.64933 12.22973 0.45043 12.10717 0.2751 11.95273 0.1284 11.77087 0.01453 11.56687 -0.00233 11.52783 -0.0677 11.6723 -0.19863 11.86583 -0.36037 12.03443 -0.54827 12.1733 -0.75693 12.2784 -0.98037 12.3467 -1.21213 12.3763 -1.44557 12.36627 -1.67393 12.31693 -1.89067 12.22973 -2.08957 12.10717 -2.2649 11.95273 -2.4116 11.77087 -2.52547 11.56687 -2.54233 11.52783 -2.6077 11.6723 -2.73863 11.86583 -2.90037 12.03443 -3.08827 12.1733 -3.29693 12.2784 -3.52037 12.3467 -3.75213 12.3763 -3.98557 12.36627 -4.21393 12.31693 -4.43067 12.22973 -4.62957 12.10717 -4.8049 11.95273 -4.9516 11.77087 -4.9725 11.7388 -4.9725 12.3775 -7.7275 12.3775 -7.7275 9.6225 -4.9725 9.6225 -4.97243 10.26657 -4.95093 10.22813 -4.8041 10.04643 -4.62863 9.89213 -4.48733 9.80523 -4.4875 9.153 -4.63083 9.05887 -4.7827 8.8901 -4.87933 8.68463 -4.9125 8.46 -4.9125 7.54 -4.8953 7.37733 -4.8159 7.16463 -4.67823 6.9838 -4.5725 6.8973 -4.5724 4.65573 -6.1255 3.1025 -6.7375 3.10267 -6.7375 3.29 -6.73827 3.3227 -6.78133 3.53333 -6.8865 3.72087 -7.04377 3.86743 -7.23843 3.9592 -7.43547 3.9875 -7.755 3.9875 -7.7877 3.98673 -7.99833 3.94367 -8.186 3.83837 -8.31377 3.86743 -8.50843 3.9592 -8.70547 3.9875 -9.025 3.9875 -9.0577 3.98673 -9.26833 3.94367 -9.45587 3.8385 -9.4575 3.83703 -9.4575 4.4866 -9.43723 4.51013 -9.34017 4.72473 -9.3075 4.958 -9.34187 5.191 -9.37517 5.2824 -9.34017 5.35973 -9.3075 5.593 -9.34187 5.826 -9.37517 5.9174 -9.34017 5.99473 -9.3075 6.228 -9.34187 6.461 -9.4405 6.6749 -9.59537 6.85233 -9.79397 6.97897 -10.0202 7.0445 -10.25573 7.04363 -10.48147 6.97647 -10.67917 6.8484 -10.83277 6.66987 -10.92983 6.45527 -10.9625 6.222 -10.92813 5.989 -10.89483 5.8976 -10.92983 5.82027 -10.9625 5.587 -10.92813 5.354 -10.8951 5.28233 -10.89483 5.2626 -10.92983 5.18527 -10.9625 4.952 -10.92813 4.719 -10.8295 4.5051 -10.81243 4.48553 -10.8125 4.03583 -10.81767 3.84127 -10.88167 3.8854 -10.9502 3.92213 -11.02237 3.951 -11.0973 3.9717 -11.17417 3.9839 -11.25167 3.9875 -11.57173 3.98747 -11.6493 3.9824 -11.72583 3.9687 -11.80037 3.9466 -11.87197 3.91633 -11.93977 3.87827 -12.0029 3.83293 -12.0606 3.78083 -12.11213 3.72263 -12.15687 3.65907 -12.19427 3.5909 -12.22383 3.519 -12.24523 3.44427 -12.25817 3.36763 -12.2625 3.29 -12.26237 1.5465 -12.25653 1.469 -12.24213 1.3926 -12.2193 1.3183 -12.18833 1.247 -12.14963 1.17957 -12.10367 1.11687 -12.051 1.0597 -11.9923 1.0087 -11.9283 0.9646 -11.8598 0.92787 -11.78763 0.89897 -11.7127 0.8783 -11.63583 0.8661 -11.55833 0.8625 -11.245 0.8625 -11.16943 0.8666 -11.09273 0.8793 -11.01793 0.9005 -10.94597 0.92983 -10.8777 0.96703 -10.814 1.0116 -10.68623 0.98257 -10.4967 0.89227 -10.51663 0.78767 -10.49377 0.55323 -10.4233 0.36627 -10.48483 0.23027 -10.5175 -0.003 -10.50727 -0.0724 -11.191 -0.0725 -11.40023 -0.10593 -11.58903 -0.2025 -11.66937 -0.27123 -11.88477 -0.48663 -12.00907 -0.65823 -12.0743 -0.86 -12.0825 -0.96543 -12.0825 -1.015 -12.11713 -1.1338 -12.22073 -1.3222 -12.26197 -1.5334 -12.2625 -1.67373 -12.2625 -3.29 -12.26173 -3.3227 -12.21867 -3.53333 -12.11337 -3.721 -12.0825 -3.75753 -12.0825 -6.53433 -12.07413 -6.64117 -12.0086 -6.84267 -11.88407 -7.01407 -10.86753 -8.0305 -10.86753 -8.34177 -11.0504 -8.41413 -11.23113 -8.55163 -11.3644 -8.73543 -11.4389 -8.95017 -11.45253 -9.0957 -11.4525 -9.70503 -11.4353 -9.86767 -11.35577 -10.08057 -11.2543 -10.27647</P>
-<P r="4">-10.8951 5.91733 -10.92813 5.989 -10.9625 6.222 -10.92983 6.45527 -10.83277 6.66987 -10.67917 6.8484 -10.48147 6.97647 -10.25573 7.04363 -10.0202 7.0445 -9.79397 6.97897 -9.59537 6.85233 -9.4405 6.6749 -9.34187 6.461 -9.3075 6.225 -9.34017 5.99473 -9.37517 5.9174</P>
-<P r="4">-10.95957 -12.3825 10.9595 -12.3825 11.35643 -12.33023 11.68863 -12.19263 11.97387 -11.9738 12.1927 -11.68857 12.3303 -11.3564 12.3825 -10.95977 12.3825 10.95953 12.33023 11.35643 12.19263 11.68863 11.9738 11.97383 11.68857 12.19267 11.35643 12.3302 10.95977 12.38243 -10.95953 12.3825 -11.35643 12.33023 -11.68863 12.19263 -11.97387 11.9738 -12.19267 11.68857 -12.33027 11.3564 -12.38243 10.95973 -12.3825 -10.95953 -12.33023 -11.35643 -12.19263 -11.68867 -11.97377 -11.97383 -11.6885 -12.19273 -11.35637 -12.3303 -10.9593 -12.38253</P>
-<S>-11.4525 -11.10003 -10.18997 -11.1 0.3 4 -10.18997 -12.18207 -10.18997 -11.1 0.3 4 -7.69 -11.1 -6.42747 -11.1 0.3 4 -7.69 -12.18207 -7.69 -11.1 0.3 4 6.35 12.3766 6.35 9.6234 0.5 4 6.35 11 7.7266 11 0.5 4 4.2766 -11.15 1.7234 -11.15 0.3 4 3 -11.15 3 -12.17687 0.3 4 1.2766 -11.15 -1.2766 -11.15 0.3 4 0 -11.15 0 -12.17687 0.3 4 -1.7234 -11.15 -4.2766 -11.15 0.3 4 -3 -11.15 -3 -12.17687 0.3 4 -11.405 0.86227 -11.405 3.98773 0.3 4 -11.405 2.425 -12.26227 2.425 0.3 4</S>
+<L>-12.00351 12.02833 -9.78462 12.02833 1 -7.99526 12.02833 -7.24459 12.02833 1 -5.45522 12.02833 -4.70455 12.02833 1 -2.91518 12.02833 -2.16495 12.02833 1 -0.37514 12.02833 0.37509 12.02833 1 2.1649 12.02833 2.91513 12.02833 1 4.70494 12.02833 5.45517 12.02833 1 7.24498 12.02833 7.53027 12.02833 1 10.24952 12.02833 12.00346 12.02833 1 -12.29223 11.58167 -10.13531 11.58167 1 10.26885 11.58167 12.29218 11.58167 1 -12.40781 11.135 -10.26231 11.135 1 10.26885 11.135 12.40776 11.135 1 -12.42978 10.68833 -10.23199 10.68833 1 10.26885 10.68833 12.43017 10.68833 1 -12.42978 10.24167 -10.03248 10.24167 1 -7.74741 10.24167 -7.49244 10.24167 1 10.26885 10.24167 12.43017 10.24167 1 -12.42978 9.795 -9.50733 9.795 1 -8.27255 9.795 -6.97916 9.795 1 6.97691 9.795 7.63618 9.795 1 10.14361 9.795 12.43017 9.795 1 -12.42978 9.34833 -6.97916 9.34833 1 6.72686 9.34833 12.43017 9.34833 1 -12.42978 8.90167 -6.97916 8.90167 1 6.27994 8.90167 12.43017 8.90167 1 -12.42978 8.455 -7.0209 8.455 1 5.83345 8.455 12.43017 8.455 1 -12.42978 8.00833 -7.46739 8.00833 1 5.39136 8.00833 12.43017 8.00833 1 -12.42978 7.56167 -7.91431 7.56167 1 5.39136 7.56167 12.43017 7.56167 1 -12.42978 7.115 -8.3608 7.115 1 5.39136 7.115 12.43017 7.115 1 -12.42978 6.66833 -8.80772 6.66833 1 5.39136 6.66833 12.43017 6.66833 1 -12.42978 6.22167 -9.2542 6.22167 1 5.39136 6.22167 12.43017 6.22167 1 -12.42978 5.775 -9.70069 5.775 1 5.39136 5.775 12.43017 5.775 1 -12.42978 5.32833 -10.14761 5.32833 1 5.39136 5.32833 8.39291 5.32833 1 9.70459 5.32833 12.43017 5.32833 1 -12.42978 4.88167 -10.5941 4.88167 1 5.39136 4.88167 8.27075 4.88167 1 9.82676 4.88167 12.43017 4.88167 1 -12.42978 4.435 -10.76417 4.435 1 5.39136 4.435 8.28481 4.435 1 9.8127 4.435 12.43017 4.435 1 -12.42978 3.98833 -10.76417 3.98833 1 5.39136 3.98833 8.33271 3.98833 1 9.76436 3.98833 12.43017 3.98833 1 -12.42978 3.54167 -12.15899 3.54167 1 5.32632 3.54167 8.27778 3.54167 1 9.81973 3.54167 12.43017 3.54167 1 4.91851 3.095 8.41972 3.095 1 9.67779 3.095 12.43017 3.095 1 4.47159 2.64833 8.41972 2.64833 1 9.67779 2.64833 12.43017 2.64833 1 4.0251 2.20167 8.41972 2.20167 1 9.67779 2.20167 12.43017 2.20167 1 -0.86645 1.755 8.41972 1.755 1 9.67779 1.755 12.43017 1.755 1 -12.42978 1.30833 -12.15899 1.30833 1 -1.31337 1.30833 8.41972 1.30833 1 9.67779 1.30833 12.43017 1.30833 1 -12.42978 0.86167 -11.70328 0.86167 1 -1.75986 0.86167 8.41972 0.86167 1 9.67779 0.86167 12.43017 0.86167 1 -12.42978 0.415 -11.70547 0.415 1 -2.20678 0.415 8.41972 0.415 1 9.67779 0.415 12.43017 0.415 1 -12.42978 -0.03167 -11.73843 -0.03167 1 -2.65327 -0.03167 8.41972 -0.03167 1 9.67779 -0.03167 12.43017 -0.03167 1 -12.42978 -0.47833 -11.78941 -0.47833 1 -3.09975 -0.47833 8.41972 -0.47833 1 9.67779 -0.47833 12.43017 -0.47833 1 -12.42978 -0.925 -12.03243 -0.925 1 -3.54667 -0.925 8.41972 -0.925 1 9.67779 -0.925 12.43017 -0.925 1 -12.42978 -1.37167 -12.18404 -1.37167 1 -6.81621 -1.37167 8.41972 -1.37167 1 9.67779 -1.37167 12.43017 -1.37167 1 -6.78588 -1.81833 8.26459 -1.81833 1 9.67779 -1.81833 12.43017 -1.81833 1 -6.78588 -2.265 7.81767 -2.265 1 9.55342 -2.265 12.43017 -2.265 1 -6.78588 -2.71167 7.37119 -2.71167 1 9.11309 -2.71167 12.43017 -2.71167 1 -6.78588 -3.15833 6.9247 -3.15833 1 8.66617 -3.15833 12.43017 -3.15833 1 -12.42978 -3.605 -12.12515 -3.605 1 -6.87465 -3.605 6.47778 -3.605 1 8.21968 -3.605 12.43017 -3.605 1 -12.42978 -4.05167 -12.03418 -4.05167 1 -6.96606 -4.05167 6.03129 -4.05167 1 7.7732 -4.05167 12.43017 -4.05167 1 -12.42978 -4.49833 -12.03418 -4.49833 1 -6.96606 -4.49833 5.58437 -4.49833 1 7.32627 -4.49833 12.43017 -4.49833 1 -12.42978 -4.945 -12.03418 -4.945 1 -6.96606 -4.945 -2.47916 -4.945 1 2.47911 -4.945 5.13789 -4.945 1 6.87979 -4.945 12.43017 -4.945 1 -12.42978 -5.39167 -12.03418 -5.39167 1 -6.96606 -5.39167 -2.47916 -5.39167 1 6.43287 -5.39167 12.43017 -5.39167 1 -12.42978 -5.83833 -12.03418 -5.83833 1 -6.79072 -5.83833 -2.47916 -5.83833 1 5.98638 -5.83833 12.43017 -5.83833 1 -12.42978 -6.285 -12.03418 -6.285 1 -6.34423 -6.285 -2.47916 -6.285 1 2.47911 -6.285 12.43017 -6.285 1 -12.42978 -6.73167 -11.99991 -6.73167 1 2.20489 -6.73167 7.82558 -6.73167 1 10.17437 -6.73167 12.43017 -6.73167 1 -12.42978 -7.17833 -11.63252 -7.17833 1 2.65181 -7.17833 7.19365 -7.17833 1 10.8063 -7.17833 12.43017 -7.17833 1 -12.42978 -7.625 -11.18604 -7.625 1 -0.07675 -7.625 1.35639 -7.625 1 3.0983 -7.625 6.8267 -7.625 1 11.17369 -7.625 12.43017 -7.625 1 -12.42978 -8.07167 -10.8191 -8.07167 1 0.37017 -8.07167 1.80332 -8.07167 1 3.52984 -8.07167 6.59731 -8.07167 1 11.40264 -8.07167 12.43017 -8.07167 1 -12.42978 -8.51833 -11.08804 -8.51833 1 -2.41772 -8.51833 -0.92525 -8.51833 1 0.62637 -8.51833 2.2498 -8.51833 1 3.62916 -8.51833 6.46723 -8.51833 1 11.53272 -8.51833 12.43017 -8.51833 1 -12.42978 -8.965 -11.3917 -8.965 1 -6.48837 -8.965 -3.65337 -8.965 1 -2.37114 -8.965 -0.62906 -8.965 1 0.62901 -8.965 2.37109 -8.965 1 3.62916 -8.965 6.42109 -8.965 1 11.57886 -8.965 12.43017 -8.965 1 -12.42978 -9.41167 -11.40401 -9.41167 1 -6.47607 -9.41167 -4.00098 -9.41167 1 -1.99892 -9.41167 -1.00127 -9.41167 1 1.00123 -9.41167 1.99887 -9.41167 1 4.00093 -9.41167 6.45449 -9.41167 1 11.54546 -9.41167 12.43017 -9.41167 1 -12.42978 -9.85833 -11.38643 -9.85833 1 -6.49321 -9.85833 -4.20093 -9.85833 1 -1.79897 -9.85833 -1.20079 -9.85833 1 1.20074 -9.85833 1.79892 -9.85833 1 4.20088 -9.85833 6.57094 -9.85833 1 11.42901 -9.85833 12.43017 -9.85833 1 -12.42978 -10.305 -11.19703 -10.305 1 -9.18266 -10.305 -8.69742 -10.305 1 -6.68261 -10.305 -4.22906 -10.305 1 -1.77084 -10.305 -1.22891 -10.305 1 1.22886 -10.305 1.7708 -10.305 1 4.22901 -10.305 6.78276 -10.305 1 11.21719 -10.305 12.43017 -10.305 1 -12.42978 -10.75167 -11.40269 -10.75167 1 -6.47739 -10.75167 -4.22906 -10.75167 1 -1.77084 -10.75167 -1.22891 -10.75167 1 1.22886 -10.75167 1.7708 -10.75167 1 4.22901 -10.75167 7.12377 -10.75167 1 10.87618 -10.75167 12.43017 -10.75167 1 -12.39946 -11.19833 -11.40401 -11.19833 1 -6.47607 -11.19833 -4.19083 -11.19833 1 -1.80908 -11.19833 -1.19068 -11.19833 1 1.19063 -11.19833 1.80947 -11.19833 1 4.19078 -11.19833 7.69462 -11.19833 1 10.30533 -11.19833 12.39941 -11.19833 1 -12.26586 -11.645 -11.3605 -11.645 1 -6.51958 -11.645 -3.95748 -11.645 1 -2.04243 -11.645 -0.95777 -11.645 1 0.95772 -11.645 2.04238 -11.645 1 3.95787 -11.645 12.26582 -11.645 1 -11.92705 -12.09167 11.927 -12.09167 1</L>
+<P r="1">11.52402 -9.2247 11.49428 -9.4469 11.44502 -9.66559 11.37663 -9.87908 11.28964 -10.08569 11.18472 -10.2838 11.06271 -10.47186 10.92456 -10.6484 10.77134 -10.81205 10.60426 -10.96151 10.42462 -11.09561 10.23384 -11.21332 10.0334 -11.31371 9.82487 -11.39599 9.60988 -11.45951 9.39012 -11.50379 9.16731 -11.52847 8.94319 -11.53336 8.71951 -11.51843 8.49803 -11.48378 8.28048 -11.4297 8.06856 -11.3566 7.86393 -11.26506 7.66819 -11.15579 7.48287 -11.02965 7.30942 -10.88762 7.14921 -10.73082 7.00348 -10.56048 6.87338 -10.37792 6.75992 -10.18457 6.664 -9.98196 6.58635 -9.77166 6.5276 -9.55532 6.48819 -9.33464 6.46845 -9.11134 6.46851 -8.88716 6.48839 -8.66387 6.52793 -8.44321 6.58681 -8.22691 6.66458 -8.01665 6.76063 -7.8141 6.8742 -7.62082 7.00441 -7.43834 7.15024 -7.26808 7.31055 -7.11138 7.48407 -6.96945 7.66947 -6.84342 7.86527 -6.73427 8.06996 -6.64285 8.28192 -6.56987 8.49951 -6.51592 8.72101 -6.48141 8.94469 -6.4666 9.16881 -6.47163 9.39161 -6.49644 9.61134 -6.54085 9.82629 -6.6045 10.03477 -6.68691 10.23515 -6.78741 10.42587 -6.90523 10.60542 -7.03945 10.77242 -7.18901 10.92554 -7.35274 11.06359 -7.52936 11.18549 -7.7175 11.29028 -7.91567 11.37715 -8.12233 11.44542 -8.33586 11.49455 -8.55458 11.52415 -8.77679 11.534 -9 11.52402 -9.2247</P>
+<P r="1">-11.35903 -9.09551 -11.35902 -9.70503 -11.34831 -9.82556 -11.28373 -10.01699 -11.16588 -10.18132 -11.13079 -10.28501 -11.18386 -10.33795 -11.23082 -10.39638 -11.2711 -10.4596 -11.30423 -10.52685 -11.32979 -10.59732 -11.3475 -10.67016 -11.35712 -10.74457 -11.35899 -10.80378 -11.35854 -11.42945 -11.35176 -11.50411 -11.33685 -11.57757 -11.31399 -11.64896 -11.28346 -11.71742 -11.24562 -11.78214 -11.20092 -11.84232 -11.14991 -11.89724 -11.09319 -11.94626 -11.03145 -11.98877 -10.96543 -12.02428 -10.89592 -12.05234 -10.82376 -12.07264 -10.74981 -12.08491 -10.67424 -12.08901 -9.70496 -12.08899 -9.65614 -12.08725 -9.58178 -12.07781 -9.50889 -12.06028 -9.43836 -12.03489 -9.37103 -12.00193 -9.30771 -11.96181 -9.24917 -11.91499 -9.19609 -11.86205 -9.14913 -11.80362 -9.10885 -11.7404 -9.07573 -11.67315 -9.05016 -11.60268 -9.03246 -11.52984 -9.02284 -11.45543 -9.02097 -11.39622 -9.02098 -10.79497 -9.02273 -10.74616 -9.03217 -10.67179 -9.04969 -10.59891 -9.07508 -10.52838 -9.10804 -10.46105 -9.14817 -10.39773 -9.19498 -10.33918 -9.24793 -10.28611 -9.22883 -10.19601 -9.10609 -10.03531 -9.05202 -9.909 -8.8279 -9.909 -8.78372 -10.01696 -8.66588 -10.18129 -8.63079 -10.28499 -8.68387 -10.33793 -8.73083 -10.39636 -8.77111 -10.45958 -8.80424 -10.52682 -8.82981 -10.59729 -8.84751 -10.67013 -8.85714 -10.74455 -8.859 -10.80375 -8.859 -11.405 -8.85726 -11.45382 -8.84782 -11.52818 -8.8303 -11.60107 -8.80491 -11.6716 -8.77195 -11.73893 -8.73183 -11.80225 -8.68501 -11.86079 -8.63207 -11.91387 -8.57364 -11.96083 -8.51042 -12.00111 -8.44318 -12.03424 -8.37271 -12.05981 -8.29987 -12.07751 -8.22545 -12.08714 -8.17275 -12.089 -7.18058 -12.08857 -7.10592 -12.08179 -7.03245 -12.06688 -6.96106 -12.04403 -6.8926 -12.0135 -6.82789 -11.97566 -6.76771 -11.93096 -6.71278 -11.87995 -6.66376 -11.82324 -6.62124 -11.7615 -6.58574 -11.69548 -6.55767 -11.62597 -6.53738 -11.5538 -6.5251 -11.47985 -6.521 -11.39625 -6.52099 -10.795 -6.52274 -10.74618 -6.53218 -10.67182 -6.5497 -10.59893 -6.57509 -10.5284 -6.60805 -10.46107 -6.64817 -10.39775 -6.69499 -10.3392 -6.74793 -10.28613 -6.72883 -10.19604 -6.60615 -10.03552 -6.53571 -9.84597 -6.521 -9.70452 -6.521 -9.09574 -6.52368 -9.0345 -6.57107 -8.8381 -6.67391 -8.66399 -6.75031 -8.584 -3.98951 -8.5839 -3.584 -8.98927 -3.60381 -9.0817 -3.63944 -9.10634 -3.79454 -9.22536 -3.84692 -9.27285 -3.87483 -9.3057 -3.99384 -9.4608 -4.03215 -9.52023 -4.0506 -9.55918 -4.12541 -9.73981 -4.14703 -9.80713 -4.15477 -9.84953 -4.18029 -10.04343 -4.184 -10.10037 -4.184 -10.35001 -4.17821 -10.42048 -4.16057 -10.50932 -4.17865 -10.58208 -4.184 -10.65041 -4.184 -10.89848 -4.18029 -10.95665 -4.15277 -11.16408 -4.13433 -11.23676 -4.12528 -11.26053 -4.04514 -11.45344 -4.00852 -11.51887 -3.99362 -11.53948 -3.86629 -11.70509 -3.81398 -11.75881 -3.79425 -11.77486 -3.6284 -11.90187 -3.56397 -11.94022 -3.54076 -11.95062 -3.34768 -12.03037 -3.27552 -12.05074 -3.25041 -12.05478 -3.04328 -12.08184 -2.9683 -12.08284 -2.943 -12.08024 -2.73592 -12.05277 -2.66324 -12.03433 -2.63947 -12.02528 -2.44656 -11.94514 -2.38113 -11.90852 -2.36052 -11.89362 -2.19492 -11.76629 -2.1412 -11.71398 -2.12514 -11.69425 -1.99814 -11.5284 -1.95979 -11.46397 -1.94938 -11.44076 -1.86963 -11.24769 -1.84926 -11.17553 -1.84522 -11.15041 -1.81816 -10.94321 -1.816 -10.89959 -1.81621 -10.63654 -1.82498 -10.56215 -1.83422 -10.47435 -1.816 -10.34963 -1.816 -10.09993 -1.81985 -10.0423 -1.84527 -9.84923 -1.86021 -9.78012 -1.8747 -9.73953 -1.94952 -9.55891 -1.98183 -9.49602 -2.00634 -9.46057 -2.12425 -9.3069 -2.20547 -9.22535 -2.36086 -9.10612 -2.416 -9.0699 -2.416 -8.74804 -2.42201 -8.66389 -2.47788 -8.48587 -2.58705 -8.33455 -2.8378 -8.084 -1.31439 -8.08401 -0.584 -8.81421 -0.584 -8.96208 -0.60398 -9.08183 -0.63943 -9.10634 -0.79454 -9.22536 -0.84692 -9.27285 -0.87482 -9.3057 -0.99384 -9.4608 -1.03214 -9.52023 -1.05059 -9.55919 -1.12541 -9.73981 -1.14703 -9.80713 -1.15477 -9.84953 -1.18029 -10.04343 -1.184 -10.10037 -1.184 -10.22501 -1.18252 -10.38544 -1.16057 -10.50932 -1.17865 -10.58209 -1.184 -10.65041 -1.18379 -10.91353 -1.18015 -10.95769 -1.15277 -11.16408 -1.13433 -11.23675 -1.12527 -11.26053 -1.04514 -11.45344 -1.00852 -11.51886 -0.99362 -11.53948 -0.86629 -11.70508 -0.81398 -11.7588 -0.79425 -11.77486 -0.6284 -11.90186 -0.56397 -11.94021 -0.54076 -11.95062 -0.34769 -12.03036 -0.27553 -12.05073 -0.25041 -12.05478 -0.04328 -12.08184 0.03169 -12.08284 0.057 -12.08024 0.26407 -12.05277 0.33675 -12.03433 0.36053 -12.02527 0.53936 -11.9512 0.57607 -11.93414 0.63921 -11.89384 0.80509 -11.76629 0.85881 -11.71398 0.87486 -11.69425 1.00187 -11.5284 1.04022 -11.46397 1.05062 -11.44076 1.13037 -11.24768 1.15074 -11.17552 1.15478 -11.15041 1.18184 -10.9432 1.184 -10.89959 1.18379 -10.63654 1.17502 -10.56215 1.16578 -10.47435 1.18401 -10.34963 1.184 -10.09993 1.18015 -10.0423 1.15473 -9.84923 1.13979 -9.78012 1.1253 -9.73953 1.05048 -9.55891 1.01817 -9.49602 0.99366 -9.46056 0.87464 -9.30546 0.82715 -9.25308 0.7943 -9.22517 0.6392 -9.10616 0.584 -9.06996 0.584 -8.78542 0.57799 -8.4889 0.52212 -8.31087 0.41295 -8.15955 -0.16263 -7.584 1.36048 -7.58389 2.416 -8.63958 2.416 -8.93292 2.39602 -9.08183 2.36056 -9.10634 2.20546 -9.22536 2.15308 -9.27285 2.12517 -9.3057 2.00616 -9.4608 1.96785 -9.52023 1.9494 -9.55918 1.87459 -9.73981 1.85297 -9.80713 1.84523 -9.84953 1.81971 -10.04343 1.816 -10.10037 1.816 -10.35001 1.82179 -10.42048 1.83943 -10.50932 1.82135 -10.58208 1.816 -10.65041 1.816 -10.89848 1.81971 -10.95665 1.84723 -11.16408 1.86567 -11.23676 1.87472 -11.26053 1.95486 -11.45344 1.99148 -11.51887 2.00638 -11.53948 2.13371 -11.70509 2.18602 -11.75881 2.20575 -11.77486 2.3716 -11.90186 2.43603 -11.94022 2.45924 -11.95062 2.65232 -12.03037 2.72447 -12.05074 2.74959 -12.05478 2.95672 -12.08184 3.03169 -12.08284 3.057 -12.08024 3.26408 -12.05277 3.33675 -12.03433 3.36053 -12.02527 3.55344 -11.94514 3.61887 -11.90852 3.63948 -11.89362 3.80508 -11.76629 3.8588 -11.71398 3.87486 -11.69425 4.00186 -11.5284 4.04021 -11.46397 4.05062 -11.44076 4.13037 -11.24769 4.15073 -11.17553 4.15478 -11.15041 4.18184 -10.94321 4.184 -10.89959 4.18379 -10.63655 4.17502 -10.56215 4.16578 -10.47435 4.184 -10.34963 4.184 -10.09993 4.18015 -10.0423 4.15473 -9.84923 4.13979 -9.78012 4.1253 -9.73953 4.05118 -9.56059 3.99384 -9.46079 3.87465 -9.30546 3.82715 -9.25307 3.7943 -9.22517 3.6392 -9.10616 3.584 -9.07003 3.584 -8.63958 3.57799 -8.3139 3.52212 -8.13587 3.41295 -7.98455 2.06245 -6.634 2.43401 -6.634 2.43397 -6.184 5.13068 -6.184 5.43735 -6.17799 5.61538 -6.12212 5.7667 -6.01295 9.30774 -2.47191 9.51656 -2.25458 9.60294 -2.08919 9.63275 -1.905 9.63272 3.2157 9.66601 3.25408 9.7529 3.44407 9.78275 3.65125 9.75313 3.85765 9.70632 3.97721 9.7529 4.07907 9.78275 4.28625 9.75313 4.49265 9.70632 4.61221 9.7529 4.71407 9.78275 4.92125 9.75313 5.12765 9.66645 5.31774 9.52972 5.4757 9.35403 5.58875 9.15361 5.64772 8.94469 5.64784 8.74421 5.58909 8.56839 5.47624 8.43149 5.31842 8.3446 5.12843 8.31475 4.92166 8.34437 4.71485 8.39118 4.59529 8.3446 4.49343 8.31475 4.28666 8.34437 4.07985 8.39118 3.97719 8.39118 3.96029 8.3446 3.85843 8.31475 3.65166 8.34437 3.44485 8.43105 3.25476 8.46475 3.20663 8.46489 -1.66296 5.11177 -5.016 2.43401 -5.01578 2.43401 -4.566 -2.43399 -4.566 -2.43389 -6.416 -6.25821 -6.41588 -7.01099 -5.66307 -7.01099 -3.76749 -6.86207 -3.48127 -6.83102 -3.29387 -6.83099 -1.55999 -6.85833 -1.38031 -6.92279 -1.23994 -6.90166 -1.219 -4.34295 -1.219 -4.0439 -1.21299 -3.86587 -1.15712 -3.71455 -1.04795 -0.71054 1.956 3.27025 1.956 3.5761 1.96201 3.75413 2.01788 3.90545 2.12705 5.0167 3.2383 5.23031 3.46042 5.31669 3.62581 5.3465 3.81 5.34648 8.01308 6.6042 9.2708 6.81781 9.49292 6.90419 9.65831 6.93262 9.80514 7.05073 9.86487 7.23249 9.99962 7.38886 10.16315 7.51535 10.35075 7.556 10.42981 7.556 10.1 7.56173 10.02968 7.61666 9.87869 7.72276 9.75804 7.86564 9.68423 7.99022 9.666 9.79 9.666 9.86032 9.67173 10.01131 9.72666 10.13196 9.83276 10.20577 9.97564 10.224 10.10022 10.224 11.9 10.21827 11.97032 10.16334 12.12131 10.05724 12.24196 9.91436 12.31577 9.78978 12.334 7.99066 12.334 7.95473 12.33257 7.79977 12.29009 7.67089 12.19415 7.58574 12.0579 7.556 11.9 7.55592 11.55915 7.51385 11.65192 7.38694 11.83924 7.23019 12.00241 7.04812 12.13674 6.84597 12.23838 6.62955 12.30438 6.40508 12.33286 6.17904 12.323 5.95791 12.27508 5.74806 12.19047 5.55553 12.07162 5.38585 11.92194 5.24391 11.74573 5.13379 11.54808 5.08221 11.40156 5.07842 11.40332 5.06729 11.44585 4.97385 11.65192 4.84694 11.83924 4.69019 12.00241 4.50812 12.13674 4.30597 12.23838 4.08955 12.30438 3.86508 12.33286 3.63904 12.323 3.41791 12.27508 3.20806 12.19047 3.01553 12.07162 2.84585 11.92194 2.70391 11.74573 2.59379 11.54808 2.54221 11.40156 2.53842 11.40332 2.52729 11.44585 2.43385 11.65192 2.30694 11.83924 2.15019 12.00241 1.96812 12.13674 1.76597 12.23838 1.54955 12.30438 1.32508 12.33286 1.09904 12.323 0.87791 12.27508 0.66806 12.19047 0.47553 12.07162 0.30585 11.92194 0.16391 11.74573 0.05379 11.54808 0.00221 11.40156 -0.00158 11.40332 -0.01271 11.44585 -0.10615 11.65192 -0.23306 11.83924 -0.38981 12.00241 -0.57188 12.13674 -0.77403 12.23838 -0.99045 12.30438 -1.21492 12.33286 -1.44096 12.323 -1.66209 12.27508 -1.87194 12.19047 -2.06447 12.07162 -2.23415 11.92194 -2.37609 11.74573 -2.48621 11.54808 -2.53779 11.40156 -2.54158 11.40332 -2.55271 11.44585 -2.64615 11.65192 -2.77306 11.83924 -2.92981 12.00241 -3.11188 12.13674 -3.31403 12.23838 -3.53045 12.30438 -3.75492 12.33286 -3.98096 12.323 -4.20209 12.27508 -4.41194 12.19047 -4.60447 12.07162 -4.77415 11.92194 -4.91609 11.74573 -5.02621 11.54808 -5.07779 11.40156 -5.08158 11.40332 -5.09271 11.44585 -5.18615 11.65192 -5.31306 11.83924 -5.46981 12.00241 -5.65188 12.13674 -5.85403 12.23838 -6.07045 12.30438 -6.29492 12.33286 -6.52096 12.323 -6.74209 12.27508 -6.95194 12.19047 -7.14447 12.07162 -7.31415 11.92194 -7.45609 11.74573 -7.56621 11.54808 -7.62027 11.40737 -7.63081 11.44044 -7.65748 11.51035 -7.68804 11.57865 -7.72237 11.64514 -7.76038 11.70959 -7.80195 11.77181 -7.84694 11.83161 -7.8952 11.88878 -7.9466 11.94317 -8.00097 11.99458 -8.05814 12.04286 -8.11792 12.08786 -8.18013 12.12944 -8.24458 12.16747 -8.31105 12.20182 -8.37935 12.23239 -8.44925 12.25909 -8.52055 12.28182 -8.593 12.30052 -8.66639 12.31512 -8.74048 12.32559 -8.81504 12.33189 -8.88984 12.334 -8.96464 12.33191 -9.0392 12.32563 -9.11329 12.31518 -9.18668 12.30059 -9.25914 12.28191 -9.33044 12.25919 -9.40035 12.23252 -9.46865 12.20196 -9.53514 12.16763 -9.59959 12.12962 -9.66181 12.08805 -9.72161 12.04306 -9.77878 11.9948 -9.83317 11.9434 -9.88458 11.88903 -9.93286 11.83186 -9.97786 11.77208 -10.01944 11.70987 -10.05747 11.64542 -10.09182 11.57895 -10.12239 11.51065 -10.14909 11.44075 -10.17182 11.36945 -10.19052 11.297 -10.20512 11.22361 -10.21559 11.14952 -10.22189 11.07496 -10.224 11.00016 -10.22191 10.92536 -10.21563 10.8508 -10.20518 10.77671 -10.19059 10.70332 -10.17191 10.63086 -10.14919 10.55956 -10.12252 10.48965 -10.09196 10.42135 -10.05763 10.35486 -10.01962 10.29041 -9.97805 10.22819 -9.93306 10.16839 -9.8848 10.11122 -9.8334 10.05683 -9.77903 10.00542 -9.72186 9.95714 -9.66208 9.91214 -9.59987 9.87056 -9.53542 9.83253 -9.46895 9.79818 -9.40065 9.76761 -9.33075 9.74091 -9.25945 9.71818 -9.187 9.69948 -9.11361 9.68488 -9.03952 9.67441 -8.96496 9.66811 -8.89016 9.666 -8.81536 9.66809 -8.7408 9.67437 -8.66671 9.68482 -8.59332 9.69941 -8.52086 9.71809 -8.44956 9.74081 -8.37965 9.76748 -8.31135 9.79804 -8.24486 9.83237 -8.18041 9.87038 -8.11819 9.91195 -8.05839 9.95694 -8.00122 10.0052 -7.94683 10.0566 -7.89542 10.11097 -7.84714 10.16814 -7.80214 10.22792 -7.76056 10.29013 -7.72253 10.35458 -7.68818 10.42105 -7.65761 10.48935 -7.63091 10.55925 -7.6179 10.59844 -7.56495 10.44913 -7.45437 10.25172 -7.31203 10.07585 -7.14201 9.92656 -6.9492 9.80815 -6.93382 9.80199 -6.93405 8.49686 -10.54796 4.88294 -10.6384 4.76606 -10.7061 4.592 -10.71901 4.46955 -10.71901 3.72 -10.81661 3.71577 -10.87264 3.76556 -10.93441 3.80801 -11.00096 3.84249 -11.07127 3.86847 -11.14425 3.88553 -11.21886 3.89342 -11.26001 3.89399 -11.58754 3.89357 -11.66212 3.88614 -11.73521 3.86952 -11.80567 3.84398 -11.87243 3.80991 -11.93446 3.76783 -11.9908 3.71839 -12.04058 3.66236 -12.08303 3.60059 -12.11751 3.53404 -12.14349 3.46374 -12.16055 3.39075 -12.16844 3.31614 -12.16902 3.28207 -12.16859 1.53747 -12.16115 1.46288 -12.14454 1.3898 -12.119 1.31933 -12.08493 1.25257 -12.04285 1.19055 -11.99341 1.13421 -11.93738 1.08443 -11.87561 1.04197 -11.80906 1.00749 -11.73875 0.98152 -11.66577 0.96445 -11.61123 0.9577 -11.65088 0.88288 -11.69273 0.6782 -11.67522 0.47002 -11.61757 0.30904 -11.66415 0.20718 -11.694 0.00041 -11.66438 -0.2064 -11.61757 -0.30906 -11.61761 -0.32605 -11.63925 -0.37336 -11.81794 -0.55204 -11.90838 -0.66892 -11.97607 -0.84298 -11.98899 -0.96544 -11.98899 -1.05667 -12.05269 -1.20367 -12.13918 -1.37259 -12.169 -1.56001 -12.16899 -3.29001 -12.14164 -3.46969 -12.05743 -3.63975 -11.98899 -3.72028 -11.98899 -6.30668 -11.98298 -6.61862 -11.92711 -6.79664 -11.81794 -6.94796 -10.77402 -7.99206 -10.77402 -8.29375 -10.79558 -8.42172 -10.987 -8.4863 -11.15121 -8.60399 -11.27388 -8.76451 -11.34432 -8.95406 -11.35903 -9.09551</P>
+<P r="1">-10.96568 -12.475 10.96553 -12.475 11.38065 -12.42034 11.7352 -12.27346 12.03975 -12.03978 12.27345 -11.73524 12.42037 -11.3806 12.47505 -10.96545 12.475 10.96553 12.42035 11.38065 12.27347 11.73519 12.03979 12.03973 11.73526 12.27342 11.38062 12.42032 10.96547 12.47498 -10.96553 12.475 -11.38066 12.42035 -11.73521 12.27346 -12.03975 12.03977 -12.27343 11.73523 -12.42033 11.38058 -12.47499 10.96542 -12.475 -10.96553 -12.42034 -11.38065 -12.27345 -11.73521 -12.03976 -12.03976 -11.73522 -12.27346 -11.38057 -12.42037 -10.96544 -12.47502</P>
+<S>-11.35832 -11.10003 -9.02163 -11.09997 0.3 1 -10.18996 -12.08905 -10.18998 -11.1 0.3 1 -8.85834 -11.1 -6.52166 -11.1 0.3 1 -7.69 -12.08904 -7.69 -11.1 0.3 1 -8.89 12.33312 -8.89 9.66688 0.5 1 -10.22312 11 -8.89 11 0.5 1 3 -12.08334 3 -11.15 0.3 1 4.15482 -11.15 1.84518 -11.15 0.3 1 0 -12.08334 0 -11.15 0.3 1 1.15482 -11.15 -1.15482 -11.15 0.3 1 -3 -12.08334 -3 -11.15 0.3 1 -1.84518 -11.15 -4.15482 -11.15 0.3 1 -11.40501 2.42499 -11.40501 3.89419 0.3 1 -11.40501 2.42499 -12.16933 2.42499 0.3 1</S>
 </Fill>
 </CopperPourFills>
 </Board>

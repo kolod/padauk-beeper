@@ -4,37 +4,43 @@
 <Library Type="DipTrace-PatternLibrary" Version="5.3.5.1" Units="mm">
 <PadStyles>
 <PadStyle Name="PadT0" Type="Through" HoleType="Round" Hole="0">
-<MainStack Shape="D-shape" Width="1.5" Height="1" XOff="0" YOff="0" />
-<MaskPaste CustomSwell="0" CustomShrink="0" />
-</PadStyle>
-<PadStyle Name="PadT1" Type="Through" HoleType="Round" Hole="0">
 <MainStack Shape="Ellipse" Width="0" Height="0" XOff="0" YOff="0" />
 <MaskPaste CustomSwell="0" CustomShrink="0" />
 </PadStyle>
-<PadStyle Name="PadT2" Type="Surface">
+<PadStyle Name="PadT1" Type="Surface">
+<MainStack Shape="Rectangle" Width="1.2" Height="3.99999" Corner="0" />
+</PadStyle>
+<PadStyle Name="PadT2" Type="Through" HoleType="Round" Hole="1.2">
+<MainStack Shape="Obround" Width="1.8" Height="1.8" XOff="0" YOff="0" />
+<Terminals>
+<Terminal Shape="Rectangle" X="0" Y="0" Angle="0" Width="0.64" Height="0.64" Corner="0" />
+</Terminals>
+</PadStyle>
+<PadStyle Name="PadT3" Type="Through" HoleType="Round" Hole="1.2">
+<MainStack Shape="Rectangle" Width="1.8" Height="1.8" XOff="0" YOff="0" Corner="0" />
+<Terminals>
+<Terminal Shape="Rectangle" X="0" Y="0" Angle="0" Width="0.64" Height="0.64" Corner="0" />
+</Terminals>
+</PadStyle>
+<PadStyle Name="PadT4" Type="Through" HoleType="Round" Hole="0">
+<MainStack Shape="D-shape" Width="1.5" Height="1" XOff="0" YOff="0" />
+<MaskPaste CustomSwell="0" CustomShrink="0" />
+</PadStyle>
+<PadStyle Name="PadT5" Type="Surface">
 <MainStack Shape="Rectangle" Width="1.27" Height="5.08" Corner="0" />
 </PadStyle>
-<PadStyle Name="PadT3" Type="Surface">
+<PadStyle Name="PadT6" Type="Surface">
 <MainStack Shape="Ellipse" Width="17.8" Height="17.8" />
 <MaskPaste TopMask="Open" BotMask="Open" TopPaste="No Solder" BotPaste="No Solder" />
 </PadStyle>
-<PadStyle Name="PadT4" Type="Surface">
-<MainStack Shape="Rectangle" Width="1.2" Height="4" Corner="0" />
-</PadStyle>
-<PadStyle Name="PadT5" Type="Surface">
+<PadStyle Name="PadT7" Type="Surface">
 <MainStack Shape="Rectangle" Width="0.66" Height="2.07" Corner="25.75758" />
 <Terminals>
 <Terminal Shape="Rectangle" X="0" Y="-0.1575" Angle="0" Width="0.41" Height="0.835" Corner="0" />
 </Terminals>
 </PadStyle>
-<PadStyle Name="PadT6" Type="Surface">
+<PadStyle Name="PadT8" Type="Surface">
 <MainStack Shape="D-shape" Width="2" Height="1.5" />
-</PadStyle>
-<PadStyle Name="PadT7" Type="Through" HoleType="Round" Hole="1">
-<MainStack Shape="Rectangle" Width="1.7" Height="1.7" XOff="0" YOff="0" Corner="0" />
-</PadStyle>
-<PadStyle Name="PadT8" Type="Through" HoleType="Round" Hole="1">
-<MainStack Shape="Ellipse" Width="1.7" Height="1.7" XOff="0" YOff="0" />
 </PadStyle>
 <PadStyle Name="PadT9" Type="Surface">
 <MainStack Shape="Rectangle" Width="1.11" Height="1.47" Corner="22.5225" />
@@ -54,17 +60,147 @@
 <PadStyle Name="PadT12" Type="Surface">
 <MainStack Shape="Rectangle" Width="1" Height="1.45" Corner="25" />
 </PadStyle>
+<PadStyle Name="PadT13" Type="Surface">
+<MainStack Shape="D-shape" Width="1.5" Height="1" />
+<MaskPaste CustomSwell="0" CustomShrink="0" />
+</PadStyle>
 </PadStyles>
 <Patterns>
-<Pattern PatternStyle="PatType0" Id="0" Mounting="SMD" Width="3.3" Height="2.5" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</Name>
+<Pattern PatternStyle="PatType0" Id="0" Mounting="SMD" Width="12.7" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Name>Buzzer_Murata_PKLCS1212E</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT0" DefStyle="Y" X="-0.65" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT1" DefStyle="N" X="-5.59999" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 </Pad>
-<Pad Id="2" Style="PadT0" DefStyle="Y" X="0.65" Y="0" Angle="4.71239" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT1" DefStyle="N" X="5.59999" Y="0" Angle="0" Locked="N" Side="Top">
+<Number>2</Number>
+</Pad>
+</Pads>
+<Shapes>
+<Shape Id="1" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.11999" AllLayers="N">
+<Points>
+<Point X="-6.35" Y="2.59999" />
+<Point X="-6.35" Y="6.35" />
+<Point X="6.35" Y="6.35" />
+<Point X="6.35" Y="2.59999" />
+</Points>
+</Shape>
+<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.11999" AllLayers="N">
+<Points>
+<Point X="-6.35" Y="-2.59999" />
+<Point X="-6.35" Y="-6.35" />
+<Point X="6.35" Y="-6.35" />
+<Point X="6.35" Y="-2.59999" />
+</Points>
+</Shape>
+<Shape Id="3" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.11999" AllLayers="N">
+<Points>
+<Point X="-5.99999" Y="-5.99999" />
+<Point X="5.99999" Y="5.99999" />
+</Points>
+</Shape>
+<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.11999" AllLayers="N">
+<Points>
+<Point X="-6.35" Y="6.35" />
+<Point X="6.35" Y="-6.35" />
+</Points>
+</Shape>
+</Shapes>
+<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
+<Filename>
+<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Path>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Var>
+</Filename>
+<Rotate X="90" Y="0" Z="0" />
+<Offset X="0" Y="0" Z="-0.00099" />
+<Zoom X="1" Y="1" Z="1" />
+</Model3D>
+</Pattern>
+<Pattern PatternStyle="PatType1" Id="1" Mounting="Through" Width="21.02002" Height="3.67" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
+<Name>HDRV8W74P254_8X1_2032X254H880</Name>
+<Name_Description>Header, Vertical, Non-Shrouded, 8 pin, 0.74mm lead width, 2.54mm in column pitch, 8 columns x 1 rows, 20.32mm body length x 2.54mm body width, 8.8mm height</Name_Description>
+<Origin X="0" Y="-0.21501" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
+<RecoveryCode Generator="Y" Model="Y">[N;Header (Vertical);1;N;Y;0;0;0;Y;Y;Y;Y;101;Default;|0;0;0;0;1;8;1;2.54;;0;;;8.8;;;0.54;0.64;0.74;0.1;-0.1;20.12;20.32;20.52;0.2;-0.2;2.34;2.54;2.74;0.2;-0.2;1.2;1.8|0;2|;;;;0.5||||||||||||||4934475;15461355;16119285;N]</RecoveryCode>
+<DefPad Style="PadT2" />
+<Pads>
+<Pad Id="1" Style="PadT3" DefStyle="N" X="-8.89" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>1</Number>
+</Pad>
+<Pad Id="2" Style="PadT2" DefStyle="Y" X="-6.35" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>2</Number>
+</Pad>
+<Pad Id="3" Style="PadT2" DefStyle="Y" X="-3.81" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>3</Number>
+</Pad>
+<Pad Id="4" Style="PadT2" DefStyle="Y" X="-1.27" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>4</Number>
+</Pad>
+<Pad Id="5" Style="PadT2" DefStyle="Y" X="1.27" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>5</Number>
+</Pad>
+<Pad Id="6" Style="PadT2" DefStyle="Y" X="3.81" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>6</Number>
+</Pad>
+<Pad Id="7" Style="PadT2" DefStyle="Y" X="6.35" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>7</Number>
+</Pad>
+<Pad Id="8" Style="PadT2" DefStyle="Y" X="8.89" Y="-0.21501" Angle="3.14159" Locked="N" Side="Top">
+<Number>8</Number>
+</Pad>
+</Pads>
+<Shapes>
+<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Outline" LineWidth="0.05001" AllLayers="N">
+<Points>
+<Point X="-10.26" Y="1.15499" />
+<Point X="10.26" Y="-1.58501" />
+</Points>
+</Shape>
+<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.11999" AllLayers="N" PadId="0">
+<Points>
+<Point X="-10.26" Y="1.15499" />
+<Point X="10.26" Y="-1.58501" />
+</Points>
+</Shape>
+<Shape Id="3" Type="FillObround" Locked="N" Layer="Top Silk" AllLayers="N" PadId="0">
+<Points>
+<Point X="-9.14001" Y="1.835" />
+<Point X="-8.63999" Y="1.335" />
+</Points>
+</Shape>
+<Shape Id="4" Type="Polyline" Locked="N" Layer="Top Assy" LineWidth="0.11999" AllLayers="N" PadId="0">
+<Points>
+<Point X="-9.34667" Y="1.15499" />
+<Point X="10.26" Y="1.15499" />
+<Point X="10.26" Y="-1.58501" />
+<Point X="-10.26" Y="-1.58501" />
+<Point X="-10.26" Y="0.24168" />
+<Point X="-9.34667" Y="1.15499" />
+</Points>
+</Shape>
+<Shape Id="5" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.05001" AllLayers="N" PadId="0">
+<Points>
+<Point X="-10.51001" Y="1.405" />
+<Point X="10.51001" Y="-1.835" />
+</Points>
+</Shape>
+</Shapes>
+<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="-0.21501" AutoHeight="8.80001" AutoColor="4934475" Type="IPC-7351" KeepPins="N">
+<Rotate X="0" Y="0" Z="0" />
+<Offset X="0" Y="0" Z="-0.05001" />
+<Zoom X="1" Y="1" Z="1" />
+</Model3D>
+</Pattern>
+<Pattern PatternStyle="PatType2" Id="2" Mounting="SMD" Width="3.3" Height="2.5" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Name>SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</Name>
+<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
+<DefPad Style="PadT4" />
+<Pads>
+<Pad Id="1" Style="PadT4" DefStyle="Y" X="-0.65" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Number>1</Number>
+</Pad>
+<Pad Id="2" Style="PadT4" DefStyle="Y" X="0.65" Y="0" Angle="4.71239" Locked="N" Side="Top">
 <Number>2</Number>
 </Pad>
 </Pads>
@@ -88,18 +224,18 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType1" Id="1" Mounting="SMD" Width="23.74" Height="20" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType3" Id="3" Mounting="SMD" Width="23.74" Height="20" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>BatteryHolder_Keystone_3034_1x20mm</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
+<DefPad Style="PadT0" />
 <Pads>
-<Pad Id="1" Style="PadT2" DefStyle="N" X="-10.985" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT5" DefStyle="N" X="-10.985" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 </Pad>
-<Pad Id="2" Style="PadT2" DefStyle="N" X="10.985" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT5" DefStyle="N" X="10.985" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 </Pad>
-<Pad Id="3" Style="PadT3" DefStyle="N" X="0" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="3" Style="PadT6" DefStyle="N" X="0" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>3</Number>
 </Pad>
 </Pads>
@@ -141,87 +277,35 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType2" Id="2" Mounting="SMD" Width="12.9" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>Buzzer_Murata_PKLCS1212E</Name>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
-<Pads>
-<Pad Id="1" Style="PadT4" DefStyle="N" X="-5.6" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT4" DefStyle="N" X="5.6" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6.35" Y="2.6" />
-<Point X="-6.35" Y="6.35" />
-<Point X="6.35" Y="6.35" />
-<Point X="6.35" Y="2.6" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6.35" Y="-2.6" />
-<Point X="-6.35" Y="-6.35" />
-<Point X="6.35" Y="-6.35" />
-<Point X="6.35" Y="-2.6" />
-</Points>
-</Shape>
-<Shape Id="3" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6" Y="-6" />
-<Point X="6" Y="6" />
-</Points>
-</Shape>
-<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6.45" Y="-6.25" />
-<Point X="6.45" Y="6.25" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
-<Filename>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Path>
-<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Var>
-</Filename>
-<Rotate X="90" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="-0.001" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType3" Id="3" Mounting="SMD" Width="5.56" Height="7.32" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
+<Pattern PatternStyle="PatType4" Id="4" Mounting="SMD" Width="5.56" Height="7.32" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
 <Name>SOIC8P127_490X600X175L83X41N</Name>
 <Name_Description>SOIC (Small Outline Integrated Circuit), 8 pin, 1.27mm pitch, 4.9mm body length x 6mm lead span x 1.75mm height, 0.835mm lead length x 0.41mm lead width, nominal density</Name_Description>
 <Origin X="0.08" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <RecoveryCode Generator="Y" Model="Y">[Y;SOP, SOIC;1;N;Y;1;0;0;Y;Y;Y;Y;101;Default;|8;1.27;;;;;1.75;0.175;-0.075;0.075;0.1;0.25;0.41;-0.1;0.1;0.31;0.51;4.9;-0.1;0.1;4.8;5;6;-0.2;0.2;5.8;6.2;3.9;-0.1;0.1;3.8;4;0.835;-0.435;0.435;0.4;1.27;2.78;2.07;0.66|0;|;;;;;;;;;0.5;0.5;0.5||||||||||||||4934475;15461355;16119285;Y]</RecoveryCode>
-<DefPad Style="PadT5" />
+<DefPad Style="PadT7" />
 <Pads>
-<Pad Id="1" Style="PadT5" DefStyle="Y" X="-1.825" Y="-2.425" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT7" DefStyle="Y" X="-1.825" Y="-2.425" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
 </Pad>
-<Pad Id="2" Style="PadT5" DefStyle="Y" X="-0.555" Y="-2.425" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT7" DefStyle="Y" X="-0.555" Y="-2.425" Angle="0" Locked="N" Side="Top">
 <Number>2</Number>
 </Pad>
-<Pad Id="3" Style="PadT5" DefStyle="Y" X="0.715" Y="-2.425" Angle="0" Locked="N" Side="Top">
+<Pad Id="3" Style="PadT7" DefStyle="Y" X="0.715" Y="-2.425" Angle="0" Locked="N" Side="Top">
 <Number>3</Number>
 </Pad>
-<Pad Id="4" Style="PadT5" DefStyle="Y" X="1.985" Y="-2.425" Angle="0" Locked="N" Side="Top">
+<Pad Id="4" Style="PadT7" DefStyle="Y" X="1.985" Y="-2.425" Angle="0" Locked="N" Side="Top">
 <Number>4</Number>
 </Pad>
-<Pad Id="5" Style="PadT5" DefStyle="Y" X="1.985" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
+<Pad Id="5" Style="PadT7" DefStyle="Y" X="1.985" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
 <Number>5</Number>
 </Pad>
-<Pad Id="6" Style="PadT5" DefStyle="Y" X="0.715" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
+<Pad Id="6" Style="PadT7" DefStyle="Y" X="0.715" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
 <Number>6</Number>
 </Pad>
-<Pad Id="7" Style="PadT5" DefStyle="Y" X="-0.555" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
+<Pad Id="7" Style="PadT7" DefStyle="Y" X="-0.555" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
 <Number>7</Number>
 </Pad>
-<Pad Id="8" Style="PadT5" DefStyle="Y" X="-1.825" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
+<Pad Id="8" Style="PadT7" DefStyle="Y" X="-1.825" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
 <Number>8</Number>
 </Pad>
 </Pads>
@@ -288,15 +372,15 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType4" Id="4" Mounting="None" Width="4" Height="2.8" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType5" Id="5" Mounting="None" Width="4" Height="2.8" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>Jumper2</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT6" />
+<DefPad Style="PadT8" />
 <Pads>
-<Pad Id="1" Style="PadT6" DefStyle="Y" X="-0.9" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT8" DefStyle="Y" X="-0.9" Y="0" Angle="1.5708" Locked="N" Side="Top">
 <Number>1</Number>
 </Pad>
-<Pad Id="2" Style="PadT6" DefStyle="Y" X="0.9" Y="0" Angle="4.71239" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT8" DefStyle="Y" X="0.9" Y="0" Angle="4.71239" Locked="N" Side="Top">
 <Number>2</Number>
 </Pad>
 </Pads>
@@ -317,50 +401,6 @@
 <Points>
 <Point X="-2" Y="1.4" />
 <Point X="2" Y="-1.4" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="Wings" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
-<Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="0" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType5" Id="5" RefDes="J" Mounting="Through" Width="15.8" Height="3" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>PinHeader_1x06_P2.54mm</Name>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
-<Pads>
-<Pad Id="1" Style="PadT7" DefStyle="N" X="-6.35" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT8" DefStyle="N" X="-3.81" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-<Pad Id="3" Style="PadT8" DefStyle="N" X="-1.27" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>3</Number>
-</Pad>
-<Pad Id="4" Style="PadT8" DefStyle="N" X="1.27" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>4</Number>
-</Pad>
-<Pad Id="5" Style="PadT8" DefStyle="N" X="3.81" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>5</Number>
-</Pad>
-<Pad Id="6" Style="PadT8" DefStyle="N" X="6.35" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>6</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-7.62" Y="-1.27" />
-<Point X="7.62" Y="1.27" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-7.9" Y="-1.5" />
-<Point X="7.9" Y="1.5" />
 </Points>
 </Shape>
 </Shapes>
@@ -649,7 +689,7 @@
 <Pattern PatternStyle="PatType8" Id="8" RefDes="C" Mounting="SMD" Width="2.96" Height="1.46" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>C_0603_1608Metric</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
+<DefPad Style="PadT0" />
 <Pads>
 <Pad Id="1" Style="PadT11" DefStyle="N" X="-0.775" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
@@ -681,7 +721,7 @@
 <Pattern PatternStyle="PatType9" Id="9" RefDes="C" Mounting="SMD" Width="3.36" Height="1.9" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>C_0805_2012Metric</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
+<DefPad Style="PadT0" />
 <Pads>
 <Pad Id="1" Style="PadT12" DefStyle="N" X="-0.95" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
@@ -713,7 +753,7 @@
 <Pattern PatternStyle="PatType10" Id="10" RefDes="R" Mounting="SMD" Width="2.96" Height="1.46" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>R_0603_1608Metric</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
+<DefPad Style="PadT0" />
 <Pads>
 <Pad Id="1" Style="PadT11" DefStyle="N" X="-0.775" Y="0" Angle="0" Locked="N" Side="Top">
 <Number>1</Number>
@@ -742,302 +782,15 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType11" Id="11" Mounting="SMD" Width="23.74" Height="20" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>BatteryHolder_Keystone_3034_1x20mm</Name>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
-<Pads>
-<Pad Id="1" Style="PadT2" DefStyle="N" X="-10.985" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT2" DefStyle="N" X="10.985" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-<Pad Id="3" Style="PadT3" DefStyle="N" X="0" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>3</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Obround" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-10" Y="-10" />
-<Point X="10" Y="10" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Polygon" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-11.87" Y="-2.79" />
-<Point X="-11.87" Y="2.79" />
-<Point X="-10.88" Y="2.79" />
-<Point X="-10.88" Y="3.64" />
-<Point X="-9.44" Y="7.62" />
-<Point X="9.43" Y="7.63" />
-<Point X="10.88" Y="3.64" />
-<Point X="10.88" Y="2.79" />
-<Point X="11.87" Y="2.79" />
-<Point X="11.87" Y="-2.79" />
-<Point X="10.88" Y="-2.79" />
-<Point X="10.88" Y="-5.5" />
-<Point X="8.74" Y="-7.64" />
-<Point X="-8.74" Y="-7.64" />
-<Point X="-10.88" Y="-5.5" />
-<Point X="-10.88" Y="-2.79" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
-<Filename>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Keystone 3034.STEP</Path>
-<Var>%projectdir%\3d_models\Keystone 3034.STEP</Var>
-</Filename>
-<Rotate X="90" Y="0" Z="-180" />
-<Offset X="0" Y="7.4" Z="-3.85" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType12" Id="12" Mounting="SMD" Width="12.9" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>Buzzer_Murata_PKLCS1212E</Name>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
-<Pads>
-<Pad Id="1" Style="PadT4" DefStyle="N" X="-5.6" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT4" DefStyle="N" X="5.6" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6.35" Y="2.6" />
-<Point X="-6.35" Y="6.35" />
-<Point X="6.35" Y="6.35" />
-<Point X="6.35" Y="2.6" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6.35" Y="-2.6" />
-<Point X="-6.35" Y="-6.35" />
-<Point X="6.35" Y="-6.35" />
-<Point X="6.35" Y="-2.6" />
-</Points>
-</Shape>
-<Shape Id="3" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6" Y="-6" />
-<Point X="6" Y="6" />
-</Points>
-</Shape>
-<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-6.45" Y="-6.25" />
-<Point X="6.45" Y="6.25" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
-<Filename>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\3d_models\Murata PKLCS1212E4001-R1.STEP</Path>
-<Var>%projectdir%\3d_models\Murata PKLCS1212E4001-R1.STEP</Var>
-</Filename>
-<Rotate X="90" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="-0.001" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType13" Id="13" Mounting="SMD" Width="3.22" Height="1.88" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
-<Name>CAP_0805_N</Name>
-<Name_Unique>CAP_0805_INCH</Name_Unique>
-<Category Index="27">
-<Name>Capacitors</Name>
-<CategoryTypes>
-<CategoryType>
-<Type Index="6">'Chip</Type>
-</CategoryType>
-</CategoryTypes>
-</Category>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<RecoveryCode Generator="Y" Model="Y">[Y;Chip;1;N;Y;1;0;0;Y;Y;N;N;101;Default;|1;;;1.1;;;1.8;2;2.2;0.2;-0.2;1.05;1.25;1.45;0.2;-0.2;0.25;0.5;0.75;0.25;-0.25;;;;;;0.59;1.11;1.47;1.11|0;|;;;;;;;;;0.5;0.5;0.5|||||;;;1|||||||||12648447;15461355;16119285;Y]</RecoveryCode>
-<AddFields>
-<AddField Type="Text">
-<Name>Case Info</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Polaring</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>3d Model</Name>
-<Text/>
-</AddField>
-<AddField Type="Link">
-<Name>Comp Datasheet</Name>
-<Text/>
-</AddField>
-<AddField Type="Link">
-<Name>Old Patt Datasheet</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>History</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Old Lib Name</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Old Pattern Name</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 1</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 2</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 3</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 4</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 5</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 6</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 7</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 8</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 9</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 10</Name>
-<Text/>
-</AddField>
-</AddFields>
-<DefPad Style="PadT9" />
-<Pads>
-<Pad Id="1" Style="PadT9" DefStyle="Y" X="-0.85" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT9" DefStyle="Y" X="0.85" Y="0" Angle="3.14159" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Outline" LineWidth="0.05" AllLayers="N">
-<Points>
-<Point X="-1" Y="0.625" />
-<Point X="1" Y="-0.625" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Line" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-0.12" Y="0.73" />
-<Point X="0.12" Y="0.73" />
-</Points>
-</Shape>
-<Shape Id="3" Type="Line" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-0.12" Y="-0.73" />
-<Point X="0.12" Y="-0.73" />
-</Points>
-</Shape>
-<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-1.1" Y="0.73" />
-<Point X="1.1" Y="-0.73" />
-</Points>
-</Shape>
-<Shape Id="5" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.05" AllLayers="N">
-<Points>
-<Point X="-1.61" Y="0.94" />
-<Point X="1.61" Y="-0.94" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="1.1" AutoColor="4934475" Type="IPC-7351" KeepPins="N">
-<Filename>
-<Path>C:\Program Files (x86)\DipTrace\models3d\Cap SMD\cap_0805.step</Path>
-<Var>C:\Program Files (x86)\DipTrace\models3d\Cap SMD\cap_0805.step</Var>
-</Filename>
-<Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="-0.01" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType14" Id="14" Mounting="Through" Width="15.8" Height="3" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>PinHeader_1x06_P2.54mm</Name>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT1" />
-<Pads>
-<Pad Id="1" Style="PadT7" DefStyle="N" X="-6.35" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT8" DefStyle="N" X="-3.81" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-<Pad Id="3" Style="PadT8" DefStyle="N" X="-1.27" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>3</Number>
-</Pad>
-<Pad Id="4" Style="PadT8" DefStyle="N" X="1.27" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>4</Number>
-</Pad>
-<Pad Id="5" Style="PadT8" DefStyle="N" X="3.81" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>5</Number>
-</Pad>
-<Pad Id="6" Style="PadT8" DefStyle="N" X="6.35" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>6</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-7.62" Y="-1.27" />
-<Point X="7.62" Y="1.27" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-7.9" Y="-1.5" />
-<Point X="7.9" Y="1.5" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="Wings" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
-<Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="0" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType15" Id="15" Mounting="SMD" Width="3.3" Height="2.5" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern PatternStyle="PatType11" Id="11" Mounting="SMD" Width="3.3" Height="2.5" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT0" />
+<DefPad Style="PadT13" />
 <Pads>
-<Pad Id="1" Style="PadT0" DefStyle="Y" X="-0.65" Y="0" Angle="1.5708" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT13" DefStyle="Y" X="-0.65" Y="0" Angle="1.5708" Locked="N" Side="Top">
 <Number>1</Number>
 </Pad>
-<Pad Id="2" Style="PadT0" DefStyle="Y" X="0.65" Y="0" Angle="4.71239" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT13" DefStyle="Y" X="0.65" Y="0" Angle="4.71239" Locked="N" Side="Top">
 <Number>2</Number>
 </Pad>
 </Pads>
@@ -1061,251 +814,188 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern PatternStyle="PatType16" Id="16" Mounting="SMD" Width="3.18" Height="1.82" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
-<Name>RES_0805_N</Name>
-<Name_Unique>RES_0805_INCH</Name_Unique>
-<Category Index="27">
-<Name>Capacitors</Name>
-<CategoryTypes>
-<CategoryType>
-<Type Index="6">'Chip</Type>
-</CategoryType>
-</CategoryTypes>
-</Category>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<RecoveryCode Generator="Y" Model="Y">[Y;Chip;1;N;Y;1;0;0;Y;Y;N;N;101;Default;|10;;;0.65;;;1.85;2;2.15;0.15;-0.15;1.1;1.25;1.4;0.15;-0.15;0.15;0.4;0.65;0.25;-0.25;;;;;;0.81;0.98;1.42;0.98|0;|;;;;;;;;;0.5;0.5;0.5|||||;;;1|||||||||4934475;15461355;16119285;Y]</RecoveryCode>
-<AddFields>
-<AddField Type="Text">
-<Name>Case Info</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Polaring</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>3d Model</Name>
-<Text/>
-</AddField>
-<AddField Type="Link">
-<Name>Comp Datasheet</Name>
-<Text/>
-</AddField>
-<AddField Type="Link">
-<Name>Old Patt Datasheet</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>History</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Old Lib Name</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Old Pattern Name</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 1</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 2</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 3</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 4</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 5</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 6</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 7</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 8</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 9</Name>
-<Text/>
-</AddField>
-<AddField Type="Text">
-<Name>Library 10</Name>
-<Text/>
-</AddField>
-</AddFields>
-<DefPad Style="PadT10" />
-<Pads>
-<Pad Id="1" Style="PadT10" DefStyle="Y" X="-0.895" Y="0" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT10" DefStyle="Y" X="0.895" Y="0" Angle="3.14159" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Outline" LineWidth="0.05" AllLayers="N">
-<Points>
-<Point X="-1" Y="0.625" />
-<Point X="1" Y="-0.625" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Line" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-0.23" Y="0.7" />
-<Point X="0.23" Y="0.7" />
-</Points>
-</Shape>
-<Shape Id="3" Type="Line" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-0.23" Y="-0.7" />
-<Point X="0.23" Y="-0.7" />
-</Points>
-</Shape>
-<Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N">
-<Points>
-<Point X="-1.08" Y="0.7" />
-<Point X="1.08" Y="-0.7" />
-</Points>
-</Shape>
-<Shape Id="5" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.05" AllLayers="N">
-<Points>
-<Point X="-1.59" Y="0.91" />
-<Point X="1.59" Y="-0.91" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="0" AutoHeight="0.65" AutoColor="4934475" Type="IPC-7351" KeepPins="N">
-<Filename>
-<Path>C:\Program Files (x86)\DipTrace\models3d\Resistors\res_0805.step</Path>
-<Var>C:\Program Files (x86)\DipTrace\models3d\Resistors\res_0805.step</Var>
-</Filename>
-<Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="-0.01" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
-<Pattern PatternStyle="PatType17" Id="17" Mounting="SMD" Width="5.56" Height="7.32" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
-<Name>SOIC8P127_490X600X175L83X41N</Name>
-<Name_Description>SOIC (Small Outline Integrated Circuit), 8 pin, 1.27mm pitch, 4.9mm body length x 6mm lead span x 1.75mm height, 0.835mm lead length x 0.41mm lead width, nominal density</Name_Description>
-<Origin X="0.08" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<RecoveryCode Generator="Y" Model="Y">[Y;SOP, SOIC;1;N;Y;1;0;0;Y;Y;Y;Y;101;Default;|8;1.27;;;;;1.75;0.175;-0.075;0.075;0.1;0.25;0.41;-0.1;0.1;0.31;0.51;4.9;-0.1;0.1;4.8;5;6;-0.2;0.2;5.8;6.2;3.9;-0.1;0.1;3.8;4;0.835;-0.435;0.435;0.4;1.27;2.78;2.07;0.66|0;|;;;;;;;;;0.5;0.5;0.5||||||||||||||4934475;15461355;16119285;Y]</RecoveryCode>
-<DefPad Style="PadT5" />
-<Pads>
-<Pad Id="1" Style="PadT5" DefStyle="Y" X="-1.825" Y="-2.425" Angle="0" Locked="N" Side="Top">
-<Number>1</Number>
-</Pad>
-<Pad Id="2" Style="PadT5" DefStyle="Y" X="-0.555" Y="-2.425" Angle="0" Locked="N" Side="Top">
-<Number>2</Number>
-</Pad>
-<Pad Id="3" Style="PadT5" DefStyle="Y" X="0.715" Y="-2.425" Angle="0" Locked="N" Side="Top">
-<Number>3</Number>
-</Pad>
-<Pad Id="4" Style="PadT5" DefStyle="Y" X="1.985" Y="-2.425" Angle="0" Locked="N" Side="Top">
-<Number>4</Number>
-</Pad>
-<Pad Id="5" Style="PadT5" DefStyle="Y" X="1.985" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
-<Number>5</Number>
-</Pad>
-<Pad Id="6" Style="PadT5" DefStyle="Y" X="0.715" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
-<Number>6</Number>
-</Pad>
-<Pad Id="7" Style="PadT5" DefStyle="Y" X="-0.555" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
-<Number>7</Number>
-</Pad>
-<Pad Id="8" Style="PadT5" DefStyle="Y" X="-1.825" Y="2.425" Angle="3.14159" Locked="N" Side="Top">
-<Number>8</Number>
-</Pad>
-</Pads>
-<Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Outline" LineWidth="0.05" AllLayers="N">
-<Points>
-<Point X="-2.37" Y="1.95" />
-<Point X="2.53" Y="-1.95" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N" PadId="0">
-<Points>
-<Point X="-2.34" Y="2" />
-<Point X="-2.42" Y="2" />
-<Point X="-2.42" Y="-2" />
-<Point X="-2.34" Y="-2" />
-</Points>
-</Shape>
-<Shape Id="3" Type="Polyline" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N" PadId="0">
-<Points>
-<Point X="2.5" Y="2" />
-<Point X="2.58" Y="2" />
-<Point X="2.58" Y="-2" />
-<Point X="2.5" Y="-2" />
-</Points>
-</Shape>
-<Shape Id="4" Type="FillObround" Locked="N" Layer="Top Silk" AllLayers="N" PadId="0">
-<Points>
-<Point X="-2.78" Y="-2.96" />
-<Point X="-2.28" Y="-3.46" />
-</Points>
-</Shape>
-<Shape Id="5" Type="Polyline" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N" PadId="0">
-<Points>
-<Point X="-2.42" Y="2" />
-<Point X="2.58" Y="2" />
-<Point X="2.58" Y="-2" />
-<Point X="-1.42" Y="-2" />
-<Point X="-2.42" Y="-1" />
-<Point X="-2.42" Y="2" />
-</Points>
-</Shape>
-<Shape Id="6" Type="Polyline" Locked="N" Layer="Top Courtyard" LineWidth="0.05" AllLayers="N" PadId="0">
-<Points>
-<Point X="-2.36" Y="-3.66" />
-<Point X="-2.36" Y="-2.2" />
-<Point X="-2.62" Y="-2.2" />
-<Point X="-2.62" Y="2.2" />
-<Point X="-2.36" Y="2.2" />
-<Point X="-2.36" Y="3.66" />
-<Point X="2.52" Y="3.66" />
-<Point X="2.52" Y="2.2" />
-<Point X="2.78" Y="2.2" />
-<Point X="2.78" Y="-2.2" />
-<Point X="2.52" Y="-2.2" />
-<Point X="2.52" Y="-3.66" />
-<Point X="-2.36" Y="-3.66" />
-</Points>
-</Shape>
-</Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0.08" IPC_YOff="0" AutoHeight="1.75" AutoColor="4934475" Type="IPC-7351" KeepPins="N">
-<Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="-0.05" />
-<Zoom X="1" Y="1" Z="1" />
-</Model3D>
-</Pattern>
 </Patterns>
 </Library>
 <Components>
 <Component ComponentStyle="CompType0" Id="0">
-<Part Id="0" RefDes="JP" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="3.8" LockTypeChange="N">
+<Part Id="0" RefDes="BZ" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="5.08" LockTypeChange="N">
 <Pattern Style="PatType0" />
+<Name>PKLCS1212E4001-R1</Name>
+<PartName>Part 1</PartName>
+<Value>PKLCS1212E4001</Value>
+<LibPath>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
+</LibPath>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="0" Y="2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="90" PadId="1" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>1</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="0" Y="-2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="270" PadId="2" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>2</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-2.54" Y="-2.54" />
+<Point X="2.54" Y="2.54" />
+</Points>
+</Shape>
+<Shape Id="1" Type="Text" FontVector="Y" FontMono="N" FontSize="5" FontSizeFloat="5" FontColor="9830400" TextShow="Any Text" FontWidth="-2" FontScale="1" HorzAlign="Center" VertAlign="Center" TextAlign="Center" LineSpacing="1.2" TextWidth="2.2897" TextHeight="2.4675">
+<TextLines>
+<TextLine>BZ</TextLine>
+</TextLines>
+<Points>
+<Point X="0" Y="0" />
+</Points>
+</Shape>
+</Shapes>
+</Part>
+</Component>
+<Component ComponentStyle="CompType1" Id="1">
+<Part Id="0" RefDes="J" PartType="Normal" Type="IC-2 Sides" Int1="8" Int2="0" Width="12.7" Height="22.86" LockTypeChange="N">
+<Pattern Style="PatType1" />
+<Name>PDK ICP</Name>
+<PartName>Part 1</PartName>
+<Value>PDK ICP</Value>
+<LibPath>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
+</LibPath>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="-6.35" Y="8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="1" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>VDD</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="-6.35" Y="6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="2" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA7</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="2" X="-6.35" Y="3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="3" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA6/ICPDA</Name>
+<PadNumber>3</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="3" X="-6.35" Y="1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="4" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA5/VPP</Name>
+<PadNumber>4</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="4" X="-6.35" Y="-1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="5" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA3/ICPCK</Name>
+<PadNumber>5</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="5" X="-6.35" Y="-3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="6" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA4</Name>
+<PadNumber>6</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="6" X="-6.35" Y="-6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="7" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA0</Name>
+<PadNumber>7</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="7" X="-6.35" Y="-8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="8" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>GND</Name>
+<PadNumber>8</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-6.35" Y="11.43" />
+<Point X="6.35" Y="-11.43" />
+</Points>
+</Shape>
+</Shapes>
+</Part>
+</Component>
+<Component ComponentStyle="CompType2" Id="2">
+<Part Id="0" RefDes="J" PartType="Normal" Type="IC-2 Sides" Int1="8" Int2="0" Width="12.7" Height="22.86" LockTypeChange="N">
+<Pattern Style="PatType1" />
+<Name>PinHeader_1x06 (programming)</Name>
+<PartName>Part 1</PartName>
+<Value>PDK ICP</Value>
+<LibPath>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
+<Var>%projectdir%\beeper_library.elixml</Var>
+</LibPath>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="-6.35" Y="8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="1" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>VDD</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="-6.35" Y="6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="2" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA7</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="2" X="-6.35" Y="3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="3" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA6/ICPDA</Name>
+<PadNumber>3</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="3" X="-6.35" Y="1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="4" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA5/VPP</Name>
+<PadNumber>4</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="4" X="-6.35" Y="-1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="5" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA3/ICPCK</Name>
+<PadNumber>5</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="5" X="-6.35" Y="-3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="6" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA4</Name>
+<PadNumber>6</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="6" X="-6.35" Y="-6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="7" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA0</Name>
+<PadNumber>7</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="7" X="-6.35" Y="-8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="8" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>GND</Name>
+<PadNumber>8</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-6.35" Y="11.43" />
+<Point X="6.35" Y="-11.43" />
+</Points>
+</Shape>
+</Shapes>
+</Part>
+</Component>
+<Component ComponentStyle="CompType3" Id="3">
+<Part Id="0" RefDes="JP" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="3.8" LockTypeChange="N">
+<Pattern Style="PatType2" />
 <Name>SolderJumper_Open</Name>
 <PartName>Part 1</PartName>
 <Value>Open</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
@@ -1337,15 +1027,15 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType1" Id="1">
+<Component ComponentStyle="CompType4" Id="4">
 <Part Id="0" RefDes="BT" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="1.27" LockTypeChange="N">
-<Pattern Style="PatType1" />
+<Pattern Style="PatType3" />
 <Name>Keystone 3034 (CR2032)</Name>
 <PartName>Part 1</PartName>
 <Value>CR2032</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
@@ -1382,57 +1072,15 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType2" Id="2">
-<Part Id="0" RefDes="BZ" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="5.08" LockTypeChange="N">
-<Pattern Style="PatType2" />
-<Name>PKLCS1212E4001-R1</Name>
-<PartName>Part 1</PartName>
-<Value>PKLCS1212E4001</Value>
-<LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
-</LibPath>
-<Origin X="0" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Pins>
-<Pin Id="0" X="0" Y="2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="90" PadId="1" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>1</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="1" X="0" Y="-2.54" Locked="N" Type="Default" ElectricType="Passive" Orientation="270" PadId="2" Length="2.54" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>2</Name>
-<PadNumber>2</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Rectangle" LineWidth="0.25">
-<Points>
-<Point X="-2.54" Y="-2.54" />
-<Point X="2.54" Y="2.54" />
-</Points>
-</Shape>
-<Shape Id="1" Type="Text" FontVector="Y" FontMono="N" FontSize="5" FontSizeFloat="5" FontColor="9830400" TextShow="Any Text" FontWidth="-2" FontScale="1" HorzAlign="Center" VertAlign="Center" TextAlign="Center" LineSpacing="1.2" TextWidth="2.2897" TextHeight="2.4675">
-<TextLines>
-<TextLine>BZ</TextLine>
-</TextLines>
-<Points>
-<Point X="0" Y="0" />
-</Points>
-</Shape>
-</Shapes>
-</Part>
-</Component>
-<Component ComponentStyle="CompType3" Id="3">
+<Component ComponentStyle="CompType5" Id="5">
 <Part Id="0" RefDes="U" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="15.24" Height="15.24" LockTypeChange="N">
-<Pattern Style="PatType3" />
+<Pattern Style="PatType4" />
 <Name>PFS154-S08</Name>
 <PartName>Part 1</PartName>
 <Value>PFS154-S08</Value>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
@@ -1488,9 +1136,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType4" Id="4">
+<Component ComponentStyle="CompType6" Id="6">
 <Part Id="0" RefDes="J" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="2.032" LockTypeChange="Y">
-<Pattern Style="PatType4" />
+<Pattern Style="PatType5" />
 <Name>jumper2</Name>
 <PartName>Part 1</PartName>
 <LibPath>
@@ -1558,61 +1206,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType5" Id="5">
-<Part Id="0" RefDes="J" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="6.35" Height="17.78" LockTypeChange="N">
-<Pattern Style="PatType5" />
-<Name>PinHeader_1x06 (programming)</Name>
-<PartName>Part 1</PartName>
-<Value>PDK ICP</Value>
-<LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
-</LibPath>
-<Origin X="-3.175" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Pins>
-<Pin Id="0" X="-3.175" Y="6.35" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="1" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>VDD</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="1" X="-3.175" Y="3.81" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="2" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA3</Name>
-<PadNumber>2</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="2" X="-3.175" Y="1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="3" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA4</Name>
-<PadNumber>3</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="3" X="-3.175" Y="-3.81" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="5" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA5</Name>
-<PadNumber>5</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="4" X="-3.175" Y="-1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="4" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA6</Name>
-<PadNumber>4</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="5" X="-3.175" Y="-6.35" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="6" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>GND</Name>
-<PadNumber>6</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Rectangle" LineWidth="0.25">
-<Points>
-<Point X="-3.175" Y="-8.89" />
-<Point X="3.175" Y="8.89" />
-</Points>
-</Shape>
-</Shapes>
-</Part>
-</Component>
-<Component ComponentStyle="CompType6" Id="6">
+<Component ComponentStyle="CompType7" Id="7">
 <Part Id="0" RefDes="C" PartType="Normal" ShowNumbers="Show" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.54" LockTypeChange="Y">
 <Pattern Style="PatType6" />
 <Name>CAP_0805_N</Name>
@@ -1669,7 +1263,7 @@
 </AddFields>
 </Part>
 </Component>
-<Component ComponentStyle="CompType7" Id="7">
+<Component ComponentStyle="CompType8" Id="8">
 <Part Id="0" RefDes="R" PartType="Normal" ShowNumbers="Show" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2.54" LockTypeChange="Y">
 <Pattern Style="PatType7" />
 <Name>RES_0805_N</Name>
@@ -1708,7 +1302,7 @@
 </AddFields>
 </Part>
 </Component>
-<Component ComponentStyle="CompType8" Id="8">
+<Component ComponentStyle="CompType9" Id="9">
 <Part Id="0" RefDes="NetPort" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.032" LockTypeChange="Y">
 <Name>GND</Name>
 <PartName>Part 1</PartName>
@@ -1751,7 +1345,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType9" Id="9">
+<Component ComponentStyle="CompType10" Id="10">
 <Part Id="0" RefDes="NetPort" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="5.08" Height="1" LockTypeChange="Y">
 <Name>VDD</Name>
 <PartName>Part 1</PartName>
@@ -1782,7 +1376,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType10" Id="10">
+<Component ComponentStyle="CompType11" Id="11">
 <Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.01" Height="1.27" LockTypeChange="N">
 <Pattern Style="PatType8" />
 <Name>C_0603</Name>
@@ -1818,7 +1412,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType11" Id="11">
+<Component ComponentStyle="CompType12" Id="12">
 <Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.01" Height="1.27" LockTypeChange="N">
 <Pattern Style="PatType9" />
 <Name>C_0805</Name>
@@ -1854,7 +1448,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType12" Id="12">
+<Component ComponentStyle="CompType13" Id="13">
 <Part Id="0" RefDes="R" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="1.8" Height="5.08" LockTypeChange="N">
 <Pattern Style="PatType10" />
 <Name>R_0603</Name>
@@ -1884,7 +1478,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType13" Id="13">
+<Component ComponentStyle="CompType14" Id="14">
 <Part Id="0" RefDes="NL" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2" LockTypeChange="N">
 <Name>NetLabelR</Name>
 <PartName>Part 1</PartName>
@@ -1916,7 +1510,7 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType14" Id="14">
+<Component ComponentStyle="CompType15" Id="15">
 <Part Id="0" RefDes="NL" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2" LockTypeChange="N">
 <Name>NetLabelL</Name>
 <PartName>Part 1</PartName>
@@ -1948,9 +1542,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType15" Id="15">
+<Component ComponentStyle="CompType16" Id="16">
 <Part Id="0" RefDes="BT" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="1.27" LockTypeChange="N">
-<Pattern Style="PatType11" />
+<Pattern Style="PatType3" />
 <Name>Keystone 3034 (CR2032)</Name>
 <PartName>Part 1</PartName>
 <Value>CR2032</Value>
@@ -1989,9 +1583,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType16" Id="16">
+<Component ComponentStyle="CompType17" Id="17">
 <Part Id="0" RefDes="BZ" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="5.08" Height="5.08" LockTypeChange="N">
-<Pattern Style="PatType12" />
+<Pattern Style="PatType0" />
 <Name>PKLCS1212E4001-R1</Name>
 <PartName>Part 1</PartName>
 <Value>PKLCS1212E4001</Value>
@@ -2010,7 +1604,7 @@
 </Pin>
 </Pins>
 <Shapes>
-<Shape Id="0" Type="Rectangle" LineWidth="0.25">
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
 <Points>
 <Point X="-2.54" Y="-2.54" />
 <Point X="2.54" Y="2.54" />
@@ -2027,66 +1621,12 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType17" Id="17">
+<Component ComponentStyle="CompType18" Id="18">
 <Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.54" LockTypeChange="N">
-<Pattern Style="PatType13" />
+<Pattern Style="PatType6" />
 <Name>CAP_0805_N</Name>
 <PartName>Part 1</PartName>
 <Value>100nF</Value>
-<Origin X="0" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Pins>
-<Pin Id="0" X="0" Y="1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="90" PadId="2" Length="3.81" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>1</Name>
-<PadNumber>2</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="1" X="0" Y="-1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="270" PadId="1" Length="3.81" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>2</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="-1.905" Y="0.3175" />
-<Point X="1.905" Y="0.3175" />
-</Points>
-</Shape>
-<Shape Id="1" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="-1.905" Y="-0.3175" />
-<Point X="1.905" Y="-0.3175" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="0" Y="-0.3178" />
-<Point X="0" Y="-1.27" />
-</Points>
-</Shape>
-<Shape Id="3" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="0" Y="1.27" />
-<Point X="0" Y="0.3172" />
-</Points>
-</Shape>
-</Shapes>
-<AddFields>
-<AddField Type="Text">
-<Name>Unique Name</Name>
-<Text>CAP_0805_INCH</Text>
-</AddField>
-</AddFields>
-</Part>
-</Component>
-<Component ComponentStyle="CompType18" Id="18">
-<Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.54" LockTypeChange="N">
-<Pattern Style="PatType13" />
-<Name>CAP_0805_N</Name>
-<PartName>Part 1</PartName>
-<Value>10uF</Value>
 <Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
 <Pins>
@@ -2136,58 +1676,122 @@
 </Part>
 </Component>
 <Component ComponentStyle="CompType19" Id="19">
-<Part Id="0" RefDes="J" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="6.35" Height="17.78" LockTypeChange="N">
-<Pattern Style="PatType14" />
-<Name>PinHeader_1x06 (programming)</Name>
+<Part Id="0" RefDes="C" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.54" LockTypeChange="N">
+<Pattern Style="PatType6" />
+<Name>CAP_0805_N</Name>
 <PartName>Part 1</PartName>
-<Value>PDK ICP</Value>
-<Origin X="-3.175" Y="0" />
+<Value>10uF</Value>
+<Origin X="0" Y="0" />
 <SpiceModel Type="SubCkt" />
 <Pins>
-<Pin Id="0" X="-3.175" Y="6.35" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="1" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>VDD</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="1" X="-3.175" Y="3.81" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="2" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA3</Name>
+<Pin Id="0" X="0" Y="1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="90" PadId="2" Length="3.81" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>1</Name>
 <PadNumber>2</PadNumber>
 <NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
 </Pin>
-<Pin Id="2" X="-3.175" Y="1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="3" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA4</Name>
-<PadNumber>3</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="3" X="-3.175" Y="-3.81" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="5" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA5</Name>
-<PadNumber>5</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="4" X="-3.175" Y="-1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="4" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>PA6</Name>
-<PadNumber>4</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-<Pin Id="5" X="-3.175" Y="-6.35" Locked="N" Type="Default" ElectricType="Passive" Orientation="0" PadId="6" Length="5.08" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>GND</Name>
-<PadNumber>6</PadNumber>
+<Pin Id="1" X="0" Y="-1.27" Locked="N" Type="Default" ElectricType="Passive" Orientation="270" PadId="1" Length="3.81" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>2</Name>
+<PadNumber>1</PadNumber>
 <NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
 </Pin>
 </Pins>
 <Shapes>
-<Shape Id="0" Type="Rectangle" LineWidth="0.25">
+<Shape Id="0" Type="Line" LineWidth="0.25">
 <Points>
-<Point X="-3.175" Y="-8.89" />
-<Point X="3.175" Y="8.89" />
+<Point X="-1.905" Y="0.3175" />
+<Point X="1.905" Y="0.3175" />
+</Points>
+</Shape>
+<Shape Id="1" Type="Line" LineWidth="0.25">
+<Points>
+<Point X="-1.905" Y="-0.3175" />
+<Point X="1.905" Y="-0.3175" />
+</Points>
+</Shape>
+<Shape Id="2" Type="Line" LineWidth="0.25">
+<Points>
+<Point X="0" Y="-0.3178" />
+<Point X="0" Y="-1.27" />
+</Points>
+</Shape>
+<Shape Id="3" Type="Line" LineWidth="0.25">
+<Points>
+<Point X="0" Y="1.27" />
+<Point X="0" Y="0.3172" />
+</Points>
+</Shape>
+</Shapes>
+<AddFields>
+<AddField Type="Text">
+<Name>Unique Name</Name>
+<Text>CAP_0805_INCH</Text>
+</AddField>
+</AddFields>
+</Part>
+</Component>
+<Component ComponentStyle="CompType20" Id="20">
+<Part Id="0" RefDes="J" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="12.7" Height="22.86" LockTypeChange="N">
+<Pattern Style="PatType1" />
+<Name>PDK ICP</Name>
+<PartName>Part 1</PartName>
+<Value>PDK ICP</Value>
+<Origin X="0" Y="0" />
+<SpiceModel Type="SubCkt" />
+<Pins>
+<Pin Id="0" X="-6.35" Y="8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="1" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>VDD</Name>
+<PadNumber>1</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="1" X="-6.35" Y="1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="4" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA7</Name>
+<PadNumber>4</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="2" X="-6.35" Y="3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="3" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA6/ICPDA</Name>
+<PadNumber>3</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="3" X="-6.35" Y="6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="2" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA5/VPP</Name>
+<PadNumber>2</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="4" X="-6.35" Y="-1.27" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="5" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA3/ICPCK</Name>
+<PadNumber>5</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="5" X="-6.35" Y="-3.81" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="6" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA4</Name>
+<PadNumber>6</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="6" X="-6.35" Y="-6.35" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="7" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>PA0</Name>
+<PadNumber>7</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+<Pin Id="7" X="-6.35" Y="-8.89" Locked="N" Type="Default" ElectricType="Undefined" Orientation="0" PadId="8" Length="3.81" ShowName="Y" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
+<Name>GND</Name>
+<PadNumber>8</PadNumber>
+<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
+</Pin>
+</Pins>
+<Shapes>
+<Shape Id="0" Type="Rectangle" LineWidth="0.25001">
+<Points>
+<Point X="-6.35" Y="11.43" />
+<Point X="6.35" Y="-11.43" />
 </Points>
 </Shape>
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType20" Id="20">
+<Component ComponentStyle="CompType21" Id="21">
 <Part Id="0" RefDes="JP" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="3.8" LockTypeChange="N">
-<Pattern Style="PatType15" />
+<Pattern Style="PatType11" />
 <Name>SolderJumper_Open</Name>
 <PartName>Part 1</PartName>
 <Value>S0</Value>
@@ -2221,9 +1825,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType21" Id="21">
+<Component ComponentStyle="CompType22" Id="22">
 <Part Id="0" RefDes="JP" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="3.8" LockTypeChange="N">
-<Pattern Style="PatType15" />
+<Pattern Style="PatType11" />
 <Name>SolderJumper_Open</Name>
 <PartName>Part 1</PartName>
 <Value>S1</Value>
@@ -2257,9 +1861,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType22" Id="22">
+<Component ComponentStyle="CompType23" Id="23">
 <Part Id="0" RefDes="JP" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="2.54" Height="3.8" LockTypeChange="N">
-<Pattern Style="PatType15" />
+<Pattern Style="PatType11" />
 <Name>SolderJumper_Open</Name>
 <PartName>Part 1</PartName>
 <Value>S2</Value>
@@ -2293,83 +1897,9 @@
 </Shapes>
 </Part>
 </Component>
-<Component ComponentStyle="CompType23" Id="23">
-<Part Id="0" RefDes="NetPort" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="5.08" Height="1" LockTypeChange="Y">
-<Name>VDD</Name>
-<PartName>Part 1</PartName>
-<Origin X="0" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Category Index="0">
-<Name>Symbols</Name>
-<CategoryTypes>
-<CategoryType>
-<Type Index="0">Net Ports</Type>
-</CategoryType>
-</CategoryTypes>
-</Category>
-<Pins>
-<Pin Id="0" X="0" Y="0" Locked="N" Type="Default" ElectricType="Power" Orientation="270" PadId="-1" Length="3.81" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>VDD</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="-2.54" Y="0" />
-<Point X="2.54" Y="0" />
-</Points>
-</Shape>
-</Shapes>
-</Part>
-</Component>
 <Component ComponentStyle="CompType24" Id="24">
-<Part Id="0" RefDes="NetPort" PartType="Net Port" ShowNumbers="Hide" Type="Free" Int1="0" Int2="0" Width="3.81" Height="2.032" LockTypeChange="Y">
-<Name>GND</Name>
-<PartName>Part 1</PartName>
-<Origin X="0" Y="0" />
-<SpiceModel Type="SubCkt" />
-<Category Index="0">
-<Name>Symbols</Name>
-<CategoryTypes>
-<CategoryType>
-<Type Index="0">Net Ports</Type>
-</CategoryType>
-</CategoryTypes>
-</Category>
-<Pins>
-<Pin Id="0" X="0" Y="1.016" Locked="N" Type="Default" ElectricType="Power" Orientation="90" PadId="-1" Length="3.81" ShowName="N" NumXShift="0" NumYShift="0" NameXShift="0" NameYShift="0" SignalDelay="0" NumOrientation="0" NameOrientation="0">
-<Name>GND</Name>
-<PadNumber>1</PadNumber>
-<NameFont Size="5" FontSizeFloat="5" Width="-2" Scale="1" FontMono="N" />
-</Pin>
-</Pins>
-<Shapes>
-<Shape Id="0" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="-1.905" Y="1.016" />
-<Point X="1.905" Y="1.016" />
-</Points>
-</Shape>
-<Shape Id="1" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="-1.27" Y="0" />
-<Point X="1.27" Y="0" />
-</Points>
-</Shape>
-<Shape Id="2" Type="Line" LineWidth="0.25">
-<Points>
-<Point X="-0.508" Y="-1.016" />
-<Point X="0.508" Y="-1.016" />
-</Points>
-</Shape>
-</Shapes>
-</Part>
-</Component>
-<Component ComponentStyle="CompType25" Id="25">
 <Part Id="0" RefDes="R" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="7.62" Height="2.54" LockTypeChange="N">
-<Pattern Style="PatType16" />
+<Pattern Style="PatType7" />
 <Name>RES_0805_N</Name>
 <PartName>Part 1</PartName>
 <Value>680</Value>
@@ -2403,9 +1933,9 @@
 </AddFields>
 </Part>
 </Component>
-<Component ComponentStyle="CompType26" Id="26">
+<Component ComponentStyle="CompType25" Id="25">
 <Part Id="0" RefDes="U" PartType="Normal" Type="Free" Int1="0" Int2="0" Width="15.24" Height="15.24" LockTypeChange="N">
-<Pattern Style="PatType17" />
+<Pattern Style="PatType4" />
 <Name>PFS154-S08</Name>
 <PartName>Part 1</PartName>
 <Value>PFS154-S08</Value>
@@ -2475,9 +2005,9 @@
 <Id>0</Id>
 <Name>Beeper</Name>
 <Type>Normal</Type>
-<XPos>-86.41934</XPos>
-<YPos>17.71973</YPos>
-<Scale>1.82603</Scale>
+<XPos>-41.90257</XPos>
+<YPos>8.26293</YPos>
+<Scale>2.43044</Scale>
 <SheetWidth>297</SheetWidth>
 <SheetHeight>210</SheetHeight>
 <LeftMargin>5</LeftMargin>
@@ -2549,17 +2079,21 @@
 <PinNumbers Visible="Y" Font="4" FontSizeFloat="4" />
 <NetName FontSize="4" FontSizeFloat="4" />
 <HidePower>N</HidePower>
-<ProjectDir>C:\Users\alexa\Projects\aram\beeper\soft\hardware</ProjectDir>
+<ProjectDir>C:\Users\alexa\Projects\aram\beeper\hardware</ProjectDir>
 </Settings>
 <ProjectLibs Sorted="N">
 <Libs>
 <Lib>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
+</Lib>
+<Lib>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
 <Var>%projectdir%\beeper_library.elixml</Var>
 </Lib>
 </Libs>
 </ProjectLibs>
-<DesignCache Count="15" />
+<DesignCache Count="16" />
 <NetClasses>
 <NetClass Id="0" UpdateId="0" Type="Normal">
 <Name>Default</Name>
@@ -2570,7 +2104,7 @@
 <GNDTemplate>GND*</GNDTemplate>
 </ERC>
 <Components>
-<Part Id="0" UpdateId="1" ComponentStyle="CompType15" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-86.36" Y="40.64" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="0" UpdateId="1" ComponentStyle="CompType16" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-86.36" Y="40.64" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>BT1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2581,7 +2115,7 @@
 <Datasheet/>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Common" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 <NameMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2594,7 +2128,7 @@
 <Pin Id="2" NetId="1" />
 </Pins>
 </Part>
-<Part Id="1" UpdateId="5" ComponentStyle="CompType16" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-7.62" Y="5.08" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="1" UpdateId="5" ComponentStyle="CompType17" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-7.62" Y="5.08" MarkingFontSize="6" MarkingFontSizeFloat="6" Selected="Y">
 <RefDes>BZ1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2604,7 +2138,7 @@
 <Manufacturer/>
 <Datasheet/>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
 <Var>%projectdir%\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Common" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2617,7 +2151,7 @@
 <Pin Id="1" NetId="2" />
 </Pins>
 </Part>
-<Part Id="2" UpdateId="3" ComponentStyle="CompType17" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="40.64" Angle="3.1416" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="2" UpdateId="3" ComponentStyle="CompType18" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="40.64" Angle="3.14159" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>C1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2646,7 +2180,7 @@
 <Pin Id="1" NetId="8" />
 </Pins>
 </Part>
-<Part Id="3" UpdateId="2" ComponentStyle="CompType18" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-50.8" Y="40.64" Angle="3.1416" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="3" UpdateId="2" ComponentStyle="CompType19" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-50.8" Y="40.64" Angle="3.14159" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>C2</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2675,17 +2209,17 @@
 <Pin Id="1" NetId="8" />
 </Pins>
 </Part>
-<Part Id="4" UpdateId="9" ComponentStyle="CompType19" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-24.765" Y="41.91" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="4" UpdateId="9" ComponentStyle="CompType20" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-20.32" Y="41.91" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>J1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
 <Value>PDK ICP</Value>
-<Name>PinHeader_1x06 (programming)</Name>
+<Name>PDK ICP</Name>
 <BaseName>PinHeader_1x06 (programming)</BaseName>
 <Manufacturer/>
 <Datasheet/>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
+<Path>C:\Users\alexa\Projects\aram\beeper\hardware\beeper_library.elixml</Path>
 <Var>%projectdir%\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Common" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2695,14 +2229,16 @@
 <DatasheetMarking Show="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 <Pins>
 <Pin Id="0" NetId="8" />
-<Pin Id="1" NetId="3" />
-<Pin Id="2" NetId="4" />
+<Pin Id="1" NetId="7" />
+<Pin Id="2" NetId="6" />
 <Pin Id="3" NetId="5" />
-<Pin Id="4" NetId="6" />
-<Pin Id="5" NetId="1" />
+<Pin Id="4" NetId="3" />
+<Pin Id="5" NetId="4" />
+<Pin Id="6" NetId="2" />
+<Pin Id="7" NetId="1" />
 </Pins>
 </Part>
-<Part Id="5" UpdateId="6" ComponentStyle="CompType20" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-88.9" Y="-12.7" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="5" UpdateId="6" ComponentStyle="CompType21" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-88.9" Y="-12.7" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>JP1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2712,8 +2248,8 @@
 <Manufacturer/>
 <Datasheet/>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 <NameMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2725,7 +2261,7 @@
 <Pin Id="1" NetId="1" />
 </Pins>
 </Part>
-<Part Id="6" UpdateId="7" ComponentStyle="CompType21" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-78.74" Y="-12.7" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="6" UpdateId="7" ComponentStyle="CompType22" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-78.74" Y="-12.7" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>JP2</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2735,8 +2271,8 @@
 <Manufacturer/>
 <Datasheet/>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 <NameMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2748,7 +2284,7 @@
 <Pin Id="1" NetId="1" />
 </Pins>
 </Part>
-<Part Id="7" UpdateId="8" ComponentStyle="CompType22" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="-12.7" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="7" UpdateId="8" ComponentStyle="CompType23" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="-12.7" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>JP3</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -2758,8 +2294,8 @@
 <Manufacturer/>
 <Datasheet/>
 <LibPath>
-<Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Path>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Path>
+<Var>C:\Users\alexa\Projects\aram\padauk-programmer\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 <NameMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -2771,7 +2307,7 @@
 <Pin Id="1" NetId="1" />
 </Pins>
 </Part>
-<Part Id="8" UpdateId="41" ComponentStyle="CompType23" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="8" UpdateId="41" ComponentStyle="CompType10" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort1</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2801,7 +2337,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="9" UpdateId="42" ComponentStyle="CompType23" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-50.8" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="9" UpdateId="42" ComponentStyle="CompType10" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-50.8" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort2</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2831,7 +2367,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="10" UpdateId="43" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-50.8" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="10" UpdateId="43" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-50.8" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort3</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2861,7 +2397,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="11" UpdateId="44" ComponentStyle="CompType23" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-86.36" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="11" UpdateId="44" ComponentStyle="CompType10" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-86.36" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort4</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2891,7 +2427,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="12" UpdateId="45" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-86.36" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="12" UpdateId="45" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-86.36" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort5</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2921,7 +2457,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="13" UpdateId="35" ComponentStyle="CompType23" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-58.42" Y="2.54" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="13" UpdateId="35" ComponentStyle="CompType10" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-58.42" Y="2.54" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort8</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2951,7 +2487,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="14" UpdateId="36" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-22.86" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="14" UpdateId="36" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-22.86" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort9</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -2981,7 +2517,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="15" UpdateId="37" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-88.9" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="15" UpdateId="37" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-88.9" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort10</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -3011,7 +2547,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="16" UpdateId="38" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-78.74" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="16" UpdateId="38" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-78.74" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort11</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -3041,7 +2577,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="17" UpdateId="39" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="17" UpdateId="39" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="-25.146" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort12</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -3071,7 +2607,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="18" UpdateId="40" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="18" UpdateId="40" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-68.58" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort13</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -3101,7 +2637,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="19" UpdateId="33" ComponentStyle="CompType23" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-35.56" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="19" UpdateId="33" ComponentStyle="CompType10" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-35.56" Y="54.61" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort18</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -3131,7 +2667,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="20" UpdateId="34" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-35.56" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="20" UpdateId="34" ComponentStyle="CompType9" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-35.56" Y="25.654" ShowNumbers="Hide" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>NetPort24</RefDes>
 <PartRefDes>1</PartRefDes>
 <PartName>Part 1</PartName>
@@ -3161,7 +2697,7 @@
 </CategoryTypes>
 </Category>
 </Part>
-<Part Id="21" UpdateId="4" ComponentStyle="CompType25" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-7.62" Y="30.48" Angle="4.7124" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="21" UpdateId="4" ComponentStyle="CompType24" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-7.62" Y="30.48" Angle="4.71239" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>R1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -3190,7 +2726,7 @@
 <Pin Id="1" NetId="3" />
 </Pins>
 </Part>
-<Part Id="22" UpdateId="0" ComponentStyle="CompType26" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-43.18" Y="-11.43" MarkingFontSize="6" MarkingFontSizeFloat="6">
+<Part Id="22" UpdateId="0" ComponentStyle="CompType25" ComponentPart="0" AllowParts="N" PartNumber="0" Sheet="0" X="-43.18" Y="-11.43" MarkingFontSize="6" MarkingFontSizeFloat="6">
 <RefDes>U1</RefDes>
 <PartRefDes/>
 <PartName>Part 1</PartName>
@@ -3201,7 +2737,7 @@
 <Datasheet/>
 <LibPath>
 <Path>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Path>
-<Var>%projectdir%\beeper_library.elixml</Var>
+<Var>C:\Users\alexa\Projects\aram\beeper\soft\hardware\beeper_library.elixml</Var>
 </LibPath>
 <RefDesMarking Show="Common" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
 <NameMarking Show="Hide" ShowPart="Common" Align="Common" Horz="Center" Vert="Center" X="0" Y="0" Angle="0" />
@@ -3239,6 +2775,8 @@
 <Net Id="1" NetClass="0" HiddenId="1">
 <Name>GND</Name>
 <Pins>
+<Item Part="20" Pin="0" />
+<Item Part="4" Pin="7" />
 <Item Part="12" Pin="0" />
 <Item Part="0" Pin="2" />
 <Item Part="10" Pin="0" />
@@ -3253,58 +2791,56 @@
 <Item Part="5" Pin="1" />
 <Item Part="14" Pin="0" />
 <Item Part="22" Pin="1" />
-<Item Part="20" Pin="0" />
-<Item Part="4" Pin="5" />
 </Pins>
 <Wires>
-<Wire Id="0" Sheet="0" Connected1="Pin" Bus1="-1" Object1="20" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="4" SubObject2="5" HiddenPower="N" CanUnhide="N">
-<Points>
-<Point X="-35.56" Y="30.48" Dir="-1" />
-<Point X="-35.56" Y="35.56" Dir="1" />
-<Point X="-33.02" Y="35.56" Dir="0" />
-</Points>
-</Wire>
-<Wire Id="1" Sheet="0" Connected1="Pin" Bus1="-1" Object1="14" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="22" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="0" Sheet="0" Connected1="Pin" Bus1="-1" Object1="14" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="22" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-22.86" Y="-20.32" Dir="-1" />
 <Point X="-22.86" Y="-7.62" Dir="1" />
 <Point X="-30.48" Y="-7.62" Dir="0" />
 </Points>
 </Wire>
-<Wire Id="2" Sheet="0" Connected1="Pin" Bus1="-1" Object1="15" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="5" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="1" Sheet="0" Connected1="Pin" Bus1="-1" Object1="15" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="5" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-88.9" Y="-20.32" Dir="-1" />
 <Point X="-88.9" Y="-17.78" Dir="1" />
 </Points>
 </Wire>
-<Wire Id="3" Sheet="0" Connected1="Pin" Bus1="-1" Object1="16" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="6" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="2" Sheet="0" Connected1="Pin" Bus1="-1" Object1="16" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="6" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-78.74" Y="-20.32" Dir="-1" />
 <Point X="-78.74" Y="-17.78" Dir="1" />
 </Points>
 </Wire>
-<Wire Id="4" Sheet="0" Connected1="Pin" Bus1="-1" Object1="17" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="7" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="3" Sheet="0" Connected1="Pin" Bus1="-1" Object1="17" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="7" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-68.58" Y="-20.32" Dir="-1" />
 <Point X="-68.58" Y="-17.78" Dir="1" />
 </Points>
 </Wire>
-<Wire Id="5" Sheet="0" Connected1="Pin" Bus1="-1" Object1="18" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="2" SubObject2="0" HiddenPower="N" CanUnhide="N">
+<Wire Id="4" Sheet="0" Connected1="Pin" Bus1="-1" Object1="18" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="2" SubObject2="0" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-68.58" Y="30.48" Dir="-1" />
 <Point X="-68.58" Y="35.56" Dir="1" />
 </Points>
 </Wire>
-<Wire Id="6" Sheet="0" Connected1="Pin" Bus1="-1" Object1="10" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="3" SubObject2="0" HiddenPower="N" CanUnhide="N">
+<Wire Id="5" Sheet="0" Connected1="Pin" Bus1="-1" Object1="10" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="3" SubObject2="0" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-50.8" Y="30.48" Dir="-1" />
 <Point X="-50.8" Y="35.56" Dir="1" />
 </Points>
 </Wire>
-<Wire Id="7" Sheet="0" Connected1="Pin" Bus1="-1" Object1="12" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="0" SubObject2="2" HiddenPower="N" CanUnhide="N">
+<Wire Id="6" Sheet="0" Connected1="Pin" Bus1="-1" Object1="12" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="0" SubObject2="2" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="-86.36" Y="30.48" Dir="-1" />
 <Point X="-86.36" Y="35.56" Dir="1" />
+</Points>
+</Wire>
+<Wire Id="7" Sheet="0" Connected1="Pin" Bus1="-1" Object1="20" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="4" SubObject2="7" HiddenPower="N" CanUnhide="N">
+<Points>
+<Point X="-35.56" Y="30.48" Dir="-1" />
+<Point X="-35.56" Y="33.02" Dir="1" />
+<Point X="-30.48" Y="33.02" Dir="0" />
 </Points>
 </Wire>
 </Wires>
@@ -3312,6 +2848,7 @@
 <Net Id="2" NetClass="0" HiddenId="8">
 <Name>PA0</Name>
 <Pins>
+<Item Part="4" Pin="6" />
 <Item Part="22" Pin="7" />
 <Item Part="1" Pin="1" />
 </Pins>
@@ -3322,12 +2859,18 @@
 <Point X="-7.62" Y="0" Dir="0" />
 </Points>
 </Wire>
+<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="6" Connected2="Wire" Bus2="2" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Points>
+<Point X="0" Y="0" Dir="0" />
+<Point X="0" Y="0" Dir="0" />
+</Points>
+</Wire>
 </Wires>
 </Net>
 <Net Id="3" NetClass="0" HiddenId="2">
 <Name>PA3</Name>
 <Pins>
-<Item Part="4" Pin="1" />
+<Item Part="4" Pin="4" />
 <Item Part="22" Pin="2" />
 <Item Part="21" Pin="1" />
 </Pins>
@@ -3338,10 +2881,10 @@
 <Point X="20.32" Y="-10.16" Dir="0" />
 </Points>
 </Wire>
-<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="1" Connected2="Wire" Bus2="3" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="4" Connected2="Wire" Bus2="3" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="0" Y="0" Dir="0" />
-<Point X="0" Y="0" Dir="1" />
+<Point X="0" Y="0" Dir="0" />
 </Points>
 </Wire>
 </Wires>
@@ -3349,14 +2892,20 @@
 <Net Id="4" NetClass="0" HiddenId="4">
 <Name>PA4</Name>
 <Pins>
-<Item Part="4" Pin="2" />
+<Item Part="4" Pin="5" />
 <Item Part="22" Pin="3" />
 </Pins>
 <Wires>
-<Wire Id="0" Sheet="-1" Connected1="Pin" Bus1="-1" Object1="4" SubObject1="2" Connected2="Pin" Bus2="-1" Object2="22" SubObject2="3" HiddenPower="N" CanUnhide="Y">
+<Wire Id="0" Sheet="-1" Connected1="Free" Bus1="-1" Object1="-1" SubObject1="-1" Connected2="Pin" Bus2="-1" Object2="22" SubObject2="3" HiddenPower="N" CanUnhide="Y">
 <Points>
 <Point X="-30.48" Y="43.18" Dir="-1" />
 <Point X="-30.48" Y="-12.7" Dir="1" />
+</Points>
+</Wire>
+<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="5" Connected2="Wire" Bus2="4" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Points>
+<Point X="0" Y="0" Dir="0" />
+<Point X="0" Y="0" Dir="0" />
 </Points>
 </Wire>
 </Wires>
@@ -3364,18 +2913,19 @@
 <Net Id="5" NetClass="0" HiddenId="5">
 <Name>PA5</Name>
 <Pins>
+<Item Part="4" Pin="3" />
 <Item Part="22" Pin="4" />
 <Item Part="5" Pin="0" />
-<Item Part="4" Pin="3" />
 </Pins>
 <Wires>
-<Wire Id="0" Sheet="-1" Connected1="Pin" Bus1="0" Object1="5" SubObject1="0" Connected2="Pin" Bus2="0" Object2="4" SubObject2="3" HiddenPower="N" CanUnhide="N">
+<Wire Id="0" Sheet="-1" Connected1="Pin" Bus1="0" Object1="22" SubObject1="4" Connected2="Pin" Bus2="0" Object2="5" SubObject2="0" HiddenPower="N" CanUnhide="N">
 <Points>
+<Point X="0" Y="0" Dir="0" />
 <Point X="0" Y="0" Dir="1" />
 <Point X="0" Y="0" Dir="0" />
 </Points>
 </Wire>
-<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="22" SubObject1="4" Connected2="Wire" Bus2="5" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="3" Connected2="Wire" Bus2="5" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="0" Y="0" Dir="0" />
 <Point X="0" Y="0" Dir="0" />
@@ -3386,7 +2936,7 @@
 <Net Id="6" NetClass="0" HiddenId="6">
 <Name>PA6</Name>
 <Pins>
-<Item Part="4" Pin="4" />
+<Item Part="4" Pin="2" />
 <Item Part="22" Pin="5" />
 <Item Part="6" Pin="0" />
 </Pins>
@@ -3398,10 +2948,10 @@
 <Point X="-45.72" Y="-8.89" Dir="1" />
 </Points>
 </Wire>
-<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="4" Connected2="Wire" Bus2="6" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="2" Connected2="Wire" Bus2="6" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
 <Points>
 <Point X="0" Y="0" Dir="0" />
-<Point X="0" Y="0" Dir="1" />
+<Point X="0" Y="0" Dir="0" />
 </Points>
 </Wire>
 </Wires>
@@ -3409,6 +2959,7 @@
 <Net Id="7" NetClass="0" HiddenId="7">
 <Name>PA7</Name>
 <Pins>
+<Item Part="4" Pin="1" />
 <Item Part="22" Pin="6" />
 <Item Part="7" Pin="0" />
 </Pins>
@@ -3418,6 +2969,12 @@
 <Point X="-25.4" Y="-1.27" Dir="-1" />
 <Point X="-66.04" Y="-1.27" Dir="0" />
 <Point X="-66.04" Y="-8.89" Dir="1" />
+</Points>
+</Wire>
+<Wire Id="1" Sheet="-1" Connected1="Pin" Bus1="0" Object1="4" SubObject1="1" Connected2="Wire" Bus2="7" Object2="0" SubObject2="1" HiddenPower="N" CanUnhide="N">
+<Points>
+<Point X="0" Y="0" Dir="0" />
+<Point X="0" Y="0" Dir="0" />
 </Points>
 </Wire>
 </Wires>
@@ -3473,9 +3030,8 @@
 </Wire>
 <Wire Id="5" Sheet="0" Connected1="Pin" Bus1="-1" Object1="19" SubObject1="0" Connected2="Pin" Bus2="-1" Object2="4" SubObject2="0" HiddenPower="N" CanUnhide="N">
 <Points>
-<Point X="-35.56" Y="50.8" Dir="-1" />
-<Point X="-35.56" Y="48.26" Dir="1" />
-<Point X="-33.02" Y="48.26" Dir="0" />
+<Point X="-35.56" Y="50.8" Dir="1" />
+<Point X="-30.48" Y="50.8" Dir="0" />
 </Points>
 </Wire>
 </Wires>

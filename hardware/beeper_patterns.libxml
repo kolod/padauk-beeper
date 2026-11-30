@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Library Type="DipTrace-PatternLibrary" Version="5.3.5.1" Name="Beeper" Hint="Padauk beeper footprints" UID32="1602939175" Units="mm">
+<Library Type="DipTrace-PatternLibrary" Version="5.3.5.1" Name="Beeper" Hint="Padauk beeper footprints" UID32="142967525" Units="mm">
 <PadStyles>
 <PadStyle Name="PadT0" Type="Through" HoleType="Round" Hole="0">
 <MainStack Shape="Ellipse" Width="0" Height="0" XOff="0" YOff="0" />
@@ -21,14 +21,20 @@
 <Terminal Shape="Rectangle" X="0.1" Y="0" Angle="0" Width="0.5" Height="1.25" Corner="0" />
 </Terminals>
 </PadStyle>
-<PadStyle Name="PadT5" Type="Through" HoleType="Round" Hole="1">
-<MainStack Shape="Rectangle" Width="1.7" Height="1.7" XOff="0" YOff="0" Corner="0" />
+<PadStyle Name="PadT5" Type="Through" HoleType="Round" Hole="1.2">
+<MainStack Shape="Obround" Width="1.8" Height="1.8" XOff="0" YOff="0" />
+<Terminals>
+<Terminal Shape="Rectangle" X="0" Y="0" Angle="0" Width="0.64" Height="0.64" Corner="0" />
+</Terminals>
 </PadStyle>
-<PadStyle Name="PadT6" Type="Through" HoleType="Round" Hole="1">
-<MainStack Shape="Ellipse" Width="1.7" Height="1.7" XOff="0" YOff="0" />
+<PadStyle Name="PadT6" Type="Through" HoleType="Round" Hole="1.2">
+<MainStack Shape="Rectangle" Width="1.8" Height="1.8" XOff="0" YOff="0" Corner="0" />
+<Terminals>
+<Terminal Shape="Rectangle" X="0" Y="0" Angle="0" Width="0.64" Height="0.64" Corner="0" />
+</Terminals>
 </PadStyle>
-<PadStyle Name="PadT7" Type="Through" HoleType="Round" Hole="0">
-<MainStack Shape="D-shape" Width="1.5" Height="1" XOff="0" YOff="0" />
+<PadStyle Name="PadT7" Type="Surface">
+<MainStack Shape="D-shape" Width="1.5" Height="1" />
 <MaskPaste CustomSwell="0" CustomShrink="0" />
 </PadStyle>
 <PadStyle Name="PadT8" Type="Surface">
@@ -109,7 +115,7 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern Id="1" Mounting="SMD" Width="12.9" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
+<Pattern Id="1" Mounting="SMD" Width="12.7" Height="12.7" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
 <Name>Buzzer_Murata_PKLCS1212E</Name>
 <Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
 <DefPad Style="PadT0" />
@@ -146,8 +152,8 @@
 </Shape>
 <Shape Id="4" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
 <Points>
-<Point X="-6.45" Y="-6.25" />
-<Point X="6.45" Y="6.25" />
+<Point X="-6.35" Y="6.35" />
+<Point X="6.35" Y="-6.35" />
 </Points>
 </Shape>
 </Shapes>
@@ -299,47 +305,77 @@
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
-<Pattern Id="3" Mounting="Through" Width="15.8" Height="3" Orientation="0" LockTypeChange="N" Type="Free" Float1="0" Float2="0" Float3="0" Int1="0" Int2="0">
-<Name>PinHeader_1x06_P2.54mm</Name>
-<Origin X="0" Y="0" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
-<DefPad Style="PadT0" />
+<Pattern Id="3" Mounting="Through" Width="21.02" Height="3.67" Orientation="0" LockTypeChange="Y" Type="IPC-7351" Float1="0" Float2="0" Float3="0" Int1="1" Int2="0">
+<Name>HDRV8W74P254_8X1_2032X254H880</Name>
+<Name_Description>Header, Vertical, Non-Shrouded, 8 pin, 0.74mm lead width, 2.54mm in column pitch, 8 columns x 1 rows, 20.32mm body length x 2.54mm body width, 8.8mm height</Name_Description>
+<Origin X="0" Y="-0.215" Cross="Y" Circle="Y" Common="Hide" Courtyard="Show" />
+<RecoveryCode Generator="Y" Model="Y">[N;Header (Vertical);1;N;Y;0;0;0;Y;Y;Y;Y;101;Default;|0;0;0;0;1;8;1;2.54;;0;;;8.8;;;0.54;0.64;0.74;0.1;-0.1;20.12;20.32;20.52;0.2;-0.2;2.34;2.54;2.74;0.2;-0.2;1.2;1.8|0;2|;;;;0.5||||||||||||||4934475;15461355;16119285;N]</RecoveryCode>
+<DefPad Style="PadT5" />
 <Pads>
-<Pad Id="1" Style="PadT5" DefStyle="N" X="-6.35" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="1" Style="PadT6" DefStyle="N" X="-8.89" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
 <Number>1</Number>
 </Pad>
-<Pad Id="2" Style="PadT6" DefStyle="N" X="-3.81" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="2" Style="PadT5" DefStyle="Y" X="-6.35" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
 <Number>2</Number>
 </Pad>
-<Pad Id="3" Style="PadT6" DefStyle="N" X="-1.27" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="3" Style="PadT5" DefStyle="Y" X="-3.81" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
 <Number>3</Number>
 </Pad>
-<Pad Id="4" Style="PadT6" DefStyle="N" X="1.27" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="4" Style="PadT5" DefStyle="Y" X="-1.27" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
 <Number>4</Number>
 </Pad>
-<Pad Id="5" Style="PadT6" DefStyle="N" X="3.81" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="5" Style="PadT5" DefStyle="Y" X="1.27" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
 <Number>5</Number>
 </Pad>
-<Pad Id="6" Style="PadT6" DefStyle="N" X="6.35" Y="0" Angle="0" Locked="N" Side="Top">
+<Pad Id="6" Style="PadT5" DefStyle="Y" X="3.81" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
 <Number>6</Number>
+</Pad>
+<Pad Id="7" Style="PadT5" DefStyle="Y" X="6.35" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
+<Number>7</Number>
+</Pad>
+<Pad Id="8" Style="PadT5" DefStyle="Y" X="8.89" Y="-0.215" Angle="3.14159" Locked="N" Side="Top">
+<Number>8</Number>
 </Pad>
 </Pads>
 <Shapes>
-<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N">
+<Shape Id="1" Type="Rectangle" Locked="N" Layer="Top Outline" LineWidth="0.05" AllLayers="N">
 <Points>
-<Point X="-7.62" Y="-1.27" />
-<Point X="7.62" Y="1.27" />
+<Point X="-10.26" Y="1.155" />
+<Point X="10.26" Y="-1.585" />
 </Points>
 </Shape>
-<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.12" AllLayers="N">
+<Shape Id="2" Type="Rectangle" Locked="N" Layer="Top Silk" LineWidth="0.12" AllLayers="N" PadId="0">
 <Points>
-<Point X="-7.9" Y="-1.5" />
-<Point X="7.9" Y="1.5" />
+<Point X="-10.26" Y="1.155" />
+<Point X="10.26" Y="-1.585" />
+</Points>
+</Shape>
+<Shape Id="3" Type="FillObround" Locked="N" Layer="Top Silk" AllLayers="N" PadId="0">
+<Points>
+<Point X="-9.14" Y="1.835" />
+<Point X="-8.64" Y="1.335" />
+</Points>
+</Shape>
+<Shape Id="4" Type="Polyline" Locked="N" Layer="Top Assy" LineWidth="0.12" AllLayers="N" PadId="0">
+<Points>
+<Point X="-9.34667" Y="1.155" />
+<Point X="10.26" Y="1.155" />
+<Point X="10.26" Y="-1.585" />
+<Point X="-10.26" Y="-1.585" />
+<Point X="-10.26" Y="0.24167" />
+<Point X="-9.34667" Y="1.155" />
+</Points>
+</Shape>
+<Shape Id="5" Type="Rectangle" Locked="N" Layer="Top Courtyard" LineWidth="0.05" AllLayers="N" PadId="0">
+<Points>
+<Point X="-10.51" Y="1.405" />
+<Point X="10.51" Y="-1.835" />
 </Points>
 </Shape>
 </Shapes>
-<Model3D Mirror="N" NoSearch="N" Units="Wings" IPC_XOff="0" IPC_YOff="0" AutoHeight="0" AutoColor="4934475" Type="File" KeepPins="N">
+<Model3D Mirror="N" NoSearch="N" Units="mm" IPC_XOff="0" IPC_YOff="-0.215" AutoHeight="8.8" AutoColor="4934475" Type="IPC-7351" KeepPins="N">
 <Rotate X="0" Y="0" Z="0" />
-<Offset X="0" Y="0" Z="0" />
+<Offset X="0" Y="0" Z="-0.05" />
 <Zoom X="1" Y="1" Z="1" />
 </Model3D>
 </Pattern>
