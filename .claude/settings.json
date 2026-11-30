@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/c/Program Files/DipTrace/Docs/plugin_sdk\"; grep -n \"^#\" 60_common_mistakes.md 50_common_operations.md)",
+      "Read(//c/Program Files/DipTrace/Docs/plugin_sdk/**)",
+      "Bash(cd \"/c/Program Files/DipTrace/Docs/plugin_sdk\"; sed -n 1,80p 60_common_mistakes.md; sed -n 300,360p 60_common_mistakes.md; sed -n 9,36p 50_common_operations.md)"
+    ]
+  }
+}
